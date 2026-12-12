@@ -1,0 +1,1300 @@
+{
+  "MedicalIndustries": {
+    "templateComponents": {
+      "template-1": {
+        "shared": {
+          "Header": "MedicalHeader1",
+          "Footer": "MedicalFooter1"
+        },
+        "pages": {
+          "home": {
+            "components": [
+              {
+                "key": "Banner",
+                "component": "MedicalBanner1"
+              },
+              {
+                "key": "Stats",
+                "component": "MedicalStats1"
+              },
+              {
+                "key": "AboutPage",
+                "component": "MedicalAboutPage1"
+              },
+              {
+                "key": "Service",
+                "component": "MedicalService1"
+              },
+              {
+                "key": "WhyChooseUs",
+                "component": "MedicalWhyChooseUs1"
+              },
+              {
+                "key": "Facilities",
+                "component": "MedicalFacilities1"
+              },
+              {
+                "key": "Research",
+                "component": "MedicalResearch1"
+              },
+              {
+                "key": "Testimonial",
+                "component": "MedicalTestimonial1"
+              },
+              {
+                "key": "Blog",
+                "component": "MedicalBlog1"
+              },
+              {
+                "key": "CtaBanner",
+                "component": "MedicalCtaBanner1"
+              }
+            ]
+          },
+          "about-us": {
+            "components": [
+              {
+                "key": "PageBanner",
+                "component": "PageBanner"
+              },
+              {
+                "key": "AboutSection",
+                "component": "AboutSection"
+              },
+              {
+                "key": "WhyChooseUs",
+                "component": "Choose"
+              },
+              {
+                "key": "CtaBanner",
+                "component": "CtaBanner"
+              }
+            ]
+          },
+          "service": {
+            "components": [
+              {
+                "key": "PageBanner",
+                "component": "PageBanner"
+              },
+              {
+                "key": "ServiceTitle",
+                "component": "SectionHeader"
+              },
+              {
+                "key": "ServiceGrid",
+                "component": "ScrollReveal"
+              },
+              {
+                "key": "CtaBanner",
+                "component": "CtaBanner"
+              }
+            ]
+          },
+          "team": {
+            "components": [
+              {
+                "key": "PageBanner",
+                "component": "PageBanner"
+              },
+              {
+                "key": "TeamTitle",
+                "component": "SectionHeader"
+              },
+              {
+                "key": "TeamGrid",
+                "component": "ScrollReveal"
+              }
+            ]
+          },
+          "gallery": {
+            "components": [
+              {
+                "key": "PageBanner",
+                "component": "PageBanner"
+              },
+              {
+                "key": "GalleryTitle",
+                "component": "SectionHeader"
+              },
+              {
+                "key": "GalleryGrid",
+                "component": "ScrollReveal"
+              }
+            ]
+          },
+          "research": {
+            "components": [
+              {
+                "key": "PageBanner",
+                "component": "PageBanner"
+              },
+              {
+                "key": "ResearchTitle",
+                "component": "SectionHeader"
+              },
+              {
+                "key": "ResearchContent",
+                "component": "ScrollReveal"
+              },
+              {
+                "key": "CtaBanner",
+                "component": "CtaBanner"
+              }
+            ]
+          },
+          "blog": {
+            "components": [
+              {
+                "key": "PageBanner",
+                "component": "PageBanner"
+              },
+              {
+                "key": "BlogSection",
+                "component": "BlogSection"
+              },
+              {
+                "key": "ScrollReveal",
+                "component": "ScrollReveal"
+              }
+            ]
+          },
+          "faq": {
+            "components": [
+              {
+                "key": "PageBanner",
+                "component": "PageBanner"
+              },
+              {
+                "key": "FaqTitle",
+                "component": "SectionHeader"
+              },
+              {
+                "key": "FaqAccordion",
+                "component": "ScrollReveal"
+              },
+              {
+                "key": "CtaBanner",
+                "component": "CtaBanner"
+              }
+            ]
+          },
+          "contact-us": {
+            "components": [
+              {
+                "key": "PageBanner",
+                "component": "PageBanner"
+              },
+              {
+                "key": "ContactTitle",
+                "component": "SectionHeader"
+              },
+              {
+                "key": "ContactContent",
+                "component": "ScrollReveal"
+              }
+            ]
+          },
+          "privacy-policy": {
+            "components": [
+              {
+                "key": "PageBanner",
+                "component": "PageBanner"
+              },
+              {
+                "key": "LegalTitle",
+                "component": "SectionHeader"
+              },
+              {
+                "key": "LegalContent",
+                "component": "ScrollReveal"
+              }
+            ]
+          },
+          "terms": {
+            "components": [
+              {
+                "key": "PageBanner",
+                "component": "PageBanner"
+              },
+              {
+                "key": "LegalTitle",
+                "component": "SectionHeader"
+              },
+              {
+                "key": "LegalContent",
+                "component": "ScrollReveal"
+              }
+            ]
+          },
+          "sitemap": {
+            "components": [
+              {
+                "key": "PageBanner",
+                "component": "PageBanner"
+              },
+              {
+                "key": "SitemapGrid",
+                "component": "ScrollReveal"
+              }
+            ]
+          },
+          "facilities": {
+            "components": [
+              {
+                "key": "PageBanner",
+                "component": "PageBanner"
+              },
+              {
+                "key": "FacilitiesTitle",
+                "component": "SectionHeader"
+              },
+              {
+                "key": "FacilitiesGrid",
+                "component": "ScrollReveal"
+              },
+              {
+                "key": "CtaBanner",
+                "component": "CtaBanner"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "sections": {
+      "Header": {
+        "variants": {
+          "MedicalHeader1": {
+            "site": {
+              "siteName": "MediVanta",
+              "tagline": "Live Healthier, Live Better",
+              "logo": {
+                "light": "/logo-light.png",
+                "dark": "/logo.png"
+              },
+              "searchIcon": "search",
+              "ctaButton": {
+                "label": "Book Appointment",
+                "href": "/contact-us",
+                "icon": "arrow-right"
+              }
+            },
+            "nav": [
+              {
+                "label": "Home",
+                "href": "/"
+              },
+              {
+                "label": "About",
+                "href": "#",
+                "children": [
+                  {
+                    "label": "About Us",
+                    "href": "/about-us"
+                  },
+                  {
+                    "label": "Why Choose Us",
+                    "href": "/choose"
+                  },
+                  {
+                    "label": "Mission & Vision",
+                    "href": "/mission"
+                  }
+                ]
+              },
+              {
+                "label": "Services",
+                "href": "/service"
+              },
+              {
+                "label": "Facilities",
+                "href": "/facilities"
+              },
+              {
+                "label": "Research",
+                "href": "/research"
+              },
+              {
+                "label": "Blog",
+                "href": "/blog"
+              }
+            ]
+          }
+        }
+      },
+      "Footer": {
+        "variants": {
+          "MedicalFooter1": {
+            "logoImage": "/logo-light.png",
+            "tagline": "Live Healthier, Live Better",
+            "columns": [
+              {
+                "title": "Quick Links",
+                "links": [
+                  {
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  {
+                    "label": "Testimonial",
+                    "href": "/testimonial"
+                  },
+                  {
+                    "label": "Team",
+                    "href": "/team"
+                  },
+                  {
+                    "label": "Gallery",
+                    "href": "/gallery"
+                  }
+                ]
+              },
+              {
+                "title": "Resources",
+                "links": [
+                  {
+                    "label": "Career",
+                    "href": "/research"
+                  },
+                  {
+                    "label": "Enquiry",
+                    "href": "/enquiry"
+                  },
+                  {
+                    "label": "Faq",
+                    "href": "/faq"
+                  },
+                  {
+                    "label": "Thank You",
+                    "href": "/thankyou"
+                  }
+                ]
+              }
+            ],
+            "footerContact": {
+              "title": "Contact Us",
+              "address": {
+                "icon": "map-pin",
+                "value": "123 Healthcare Avenue, New Delhi, India"
+              },
+              "phone": {
+                "icon": "phone",
+                "value": "+91 98765 43210",
+                "href": "tel:+919876543210"
+              },
+              "email": {
+                "icon": "mail",
+                "value": "info@medivanta.com",
+                "href": "mailto:info@medivanta.com"
+              }
+            },
+            "socialTitle": "Follow Us",
+            "socialLinks": [
+              {
+                "label": "facebook",
+                "icon": "facebook",
+                "href": "https://www.facebook.com/"
+              },
+              {
+                "label": "x",
+                "icon": "twitter",
+                "href": "https://www.x.com/"
+              },
+              {
+                "label": "linkedin",
+                "icon": "linkedin",
+                "href": "https://www.linkedin.com/"
+              },
+              {
+                "label": "youtube",
+                "icon": "youtube",
+                "href": "https://www.youtube.com/"
+              }
+            ],
+            "copyright": "© 2025 MediVanta. All rights reserved. Powered by",
+            "suffix": "Lestow",
+            "href": "https://www.lestow.com",
+            "legalLinks": [
+              {
+                "label": "Privacy Policy",
+                "href": "/privacy-policy"
+              },
+              {
+                "label": "Terms & Conditions",
+                "href": "/terms"
+              }
+            ]
+          }
+        }
+      },
+      "Banner": {
+        "variants": {
+          "MedicalBanner1": [
+            {
+              "badge": "Trusted Healthcare Partner",
+              "title": "Live Healthier,",
+              "highlightedTitle": "Live Better",
+              "desc": "Quality healthcare, innovative solutions and compassionate care – all under one roof.",
+              "buttons": [
+                {
+                  "label": "Get Started",
+                  "href": "/contact-us",
+                  "variant": "primary",
+                  "icon": "arrow-right"
+                },
+                {
+                  "label": "Explore",
+                  "href": "/about-us",
+                  "variant": "secondary",
+                  "icon": "play"
+                }
+              ],
+              "bgImageUrl": "/img2.webp",
+              "videoUrl": "https://youtu.be/P3m-g-aXz50?si=mR6zd4cx44F8-Ds6"
+            }
+          ]
+        }
+      },
+      "Stats": {
+        "variants": {
+          "MedicalStats1": [
+            {
+              "id": 1,
+              "icon": "shield-check",
+              "number": "25",
+              "suffix": "+",
+              "label": "Years of Excellence"
+            },
+            {
+              "id": 2,
+              "icon": "user-round",
+              "number": "500",
+              "suffix": "+",
+              "label": "Healthcare Experts"
+            },
+            {
+              "id": 3,
+              "icon": "heart-handshake",
+              "number": "25,000",
+              "suffix": "+",
+              "label": "Happy Patients"
+            },
+            {
+              "id": 4,
+              "icon": "globe",
+              "number": "50",
+              "suffix": "+",
+              "label": "Global Presence"
+            }
+          ]
+        }
+      },
+      "AboutPage": {
+        "variants": {
+          "MedicalAboutPage1": {
+            "breadcrumb": {
+              "title": "About Us",
+              "current": "About Us",
+              "bgImage": "/img5.webp"
+            },
+            "badge": "About Us",
+            "title": "Committed to Better Healthcare",
+            "desc": "We are a leading healthcare and pharmaceutical company dedicated to improving lives through innovation, quality and care.",
+            "image": "/img3.webp",
+            "highlights": [
+              {
+                "icon": "microscope",
+                "title": "Advanced Clinical Research & Formulations"
+              },
+              {
+                "icon": "shield-check",
+                "title": "Strict Quality & Safety Compliance"
+              },
+              {
+                "icon": "heart-pulse",
+                "title": "Patient-First Compassionate Care"
+              },
+              {
+                "icon": "globe",
+                "title": "Reliable Global Healthcare Reach"
+              }
+            ],
+            "floatingBadge": {
+              "icon": "shield-check",
+              "title": "Quality & Safety",
+              "desc": "Our Top Priority"
+            },
+            "button": {
+              "label": "Know More",
+              "href": "/about-us",
+              "icon": "arrow-right"
+            }
+          }
+        }
+      },
+      "MissionVision": {
+        "variants": {
+          "MedicalMissionVision1": {
+            "breadcrumb": {
+              "title": "Mission & Vision",
+              "current": "Mission & Vision",
+              "bgImage": "/img5.webp"
+            },
+            "mission": {
+              "eyebrow": "ABOUT US",
+              "title": "Our Mission",
+              "description": "At MediVanta, our mission is to deliver compassionate, accessible and high-quality healthcare through patient-centered services, modern medical practices and a dedicated team of healthcare professionals. We strive to make every patient feel valued, supported and cared for at every step of their health journey.",
+              "image": "/img8.webp",
+              "imageAlt": "Healthcare professionals providing compassionate medical care",
+              "buttonText": "LEARN MORE",
+              "buttonLink": "/about-us",
+              "icon": "heart-pulse"
+            },
+            "vision": {
+              "eyebrow": "OUR FUTURE",
+              "title": "Our Vision",
+              "description": "We envision a healthier future where everyone has access to reliable medical care, advanced treatments and preventive healthcare. Through innovation, medical excellence and genuine compassion, we aim to build healthier communities and make a lasting difference in people's lives.",
+              "images": [
+                {
+                  "src": "/img10.webp",
+                  "alt": "Doctor consulting with a patient"
+                },
+                {
+                  "src": "/img3.webp",
+                  "alt": "Medical professionals working together"
+                },
+                {
+                  "src": "/img11.webp",
+                  "alt": "Healthcare professional providing patient support"
+                }
+              ],
+              "buttonText": "LEARN MORE",
+              "buttonLink": "/about-us",
+              "icon": "eye"
+            }
+          }
+        }
+      },
+      "Service": {
+        "variants": {
+          "MedicalService1": {
+            "badge": "Our Services",
+            "title": "Comprehensive Healthcare Solutions",
+            "description": "From preventive care to advanced treatments, we provide complete healthcare solutions for you and your family.",
+            "linkIcon": "arrow-right",
+            "services": [
+              {
+                "id": "general-healthcare",
+                "slug": "/general-healthcare",
+                "icon": "heart-pulse",
+                "title": "General Healthcare",
+                "description": "Routine checkups, preventive screenings, and personalized wellness plans designed to keep you and your family healthy at every stage of life."
+              },
+              {
+                "id": "pharmaceutical-products",
+                "slug": "/pharmaceutical-products",
+                "icon": "pill",
+                "title": "Pharmaceutical Products",
+                "description": "Clinically tested, safe, and effective medicines manufactured under strict quality standards to ensure reliable treatment and faster recovery."
+              },
+              {
+                "id": "advanced-research",
+                "slug": "/advanced-research",
+                "icon": "flask-conical",
+                "title": "Advanced Research",
+                "description": "Pioneering medical breakthroughs and next-generation therapies driven by modern laboratories and dedicated scientific innovation."
+              },
+              {
+                "id": "diagnostics-testing",
+                "slug": "/diagnostics-testing",
+                "icon": "microscope",
+                "title": "Diagnostics & Testing",
+                "description": "High-precision laboratory testing and advanced imaging services delivering fast, accurate results for early detection and confident care."
+              },
+              {
+                "id": "emergency-care",
+                "slug": "/emergency-care",
+                "icon": "ambulance",
+                "title": "Emergency Care",
+                "description": "Round-the-clock rapid response and critical medical support staffed by experienced specialists ready when every second counts."
+              },
+              {
+                "id": "preventive-wellness",
+                "slug": "/preventive-wellness",
+                "icon": "heart-pulse",
+                "title": "Preventive Wellness",
+                "description": "Personalized wellness programs, health screenings, and lifestyle guidance to help you prevent illness and stay healthy long-term."
+              },
+              {
+                "id": "surgical-care",
+                "slug": "/surgical-care",
+                "icon": "stethoscope",
+                "title": "Surgical Care",
+                "description": "Advanced surgical procedures performed by experienced specialists using modern techniques for safer outcomes and faster recovery."
+              },
+              {
+                "id": "telemedicine",
+                "slug": "/telemedicine",
+                "icon": "monitor-smartphone",
+                "title": "Telemedicine",
+                "description": "Connect with trusted doctors from anywhere through secure virtual consultations for convenient, timely medical advice."
+              }
+            ],
+            "breadcrumb": {
+              "title": "Our Services",
+              "current": "Services",
+              "bgImage": "/img5.webp"
+            }
+          }
+        }
+      },
+      "WhyChooseUs": {
+        "variants": {
+          "MedicalWhyChooseUs1": {
+            "breadcrumb": {
+              "title": "Why Choose Us",
+              "current": "Why Choose Us",
+              "bgImage": "/img5.webp"
+            },
+            "badge": "Why Choose Us",
+            "title": "Your Health, Our Mission",
+            "description": "We combine advanced technology, expertise and a patient-first approach to deliver the best healthcare experience.",
+            "button": {
+              "label": "Discover More",
+              "href": "/about-us",
+              "icon": "arrow-right"
+            },
+            "sideImage": "/img6.webp",
+            "features": [
+              {
+                "id": "expert-doctors",
+                "icon": "stethoscope",
+                "title": "Expert Doctors & Specialists"
+              },
+              {
+                "id": "cutting-edge-technology",
+                "icon": "cpu",
+                "title": "Cutting-Edge Technology"
+              },
+              {
+                "id": "trusted-certified",
+                "icon": "badge-check",
+                "title": "Trusted & Certified"
+              },
+              {
+                "id": "personalized-care-plans",
+                "icon": "clipboard-list",
+                "title": "Personalized Care Plans"
+              },
+              {
+                "id": "medical-support",
+                "icon": "headset",
+                "title": "24/7 Medical Support"
+              },
+              {
+                "id": "global-standards",
+                "icon": "globe",
+                "title": "Global Standards"
+              }
+            ]
+          }
+        }
+      },
+      "Research": {
+        "variants": {
+          "MedicalResearch1": {
+            "badge": "Research & Innovation",
+            "title": "Advancing Medicine Through Clinical Science",
+            "description": "Our dedicated research laboratories combine molecular science, clinical trials, and precision diagnostics to develop safer, more effective therapies for complex health conditions.",
+            "subDescription": "From early-stage drug discovery to rigorous multi-phase validation, every formulation is backed by peer-reviewed protocols and global safety standards.",
+            "highlights": [
+              {
+                "value": "45+",
+                "label": "Active Clinical Studies"
+              },
+              {
+                "value": "120+",
+                "label": "Research Scientists"
+              },
+              {
+                "value": "ISO & GMP",
+                "label": "Certified R&D Labs"
+              }
+            ],
+            "image": "/img4.webp",
+            "button": {
+              "label": "Explore Our Research",
+              "href": "/research"
+            },
+            "pageContent": {
+              "breadcrumb": {
+                "title": "Our Research",
+                "current": "Research",
+                "bgImage": "/img5.webp"
+              },
+              "focus": {
+                "badge": "OUR FOCUS",
+                "title": "Our Research Focus Areas",
+                "description": "Driving innovation across key areas of healthcare to build a healthier and brighter future.",
+                "areas": [
+                  {
+                    "icon": "dna",
+                    "title": "Clinical Trials",
+                    "description": "Evaluating new treatments for better patient outcomes.",
+                    "image": "/img6.webp"
+                  },
+                  {
+                    "icon": "atom",
+                    "title": "Molecular Medicine",
+                    "description": "Exploring the science behind better therapies.",
+                    "image": "/img11.webp"
+                  },
+                  {
+                    "icon": "crosshair",
+                    "title": "Precision Diagnostics",
+                    "description": "Advanced testing for early and accurate detection.",
+                    "image": "/img12.webp"
+                  },
+                  {
+                    "icon": "pill",
+                    "title": "Therapeutic Development",
+                    "description": "Innovative solutions for long-term wellness.",
+                    "image": "/img9.webp"
+                  }
+                ]
+              },
+              "process": {
+                "badge": "OUR PROCESS",
+                "title": "Our Research Process",
+                "description": "From discovery to real-world impact, our research follows a rigorous process.",
+                "steps": [
+                  { "icon": "search", "label": "Discovery" },
+                  { "icon": "flask-conical", "label": "Laboratory Testing" },
+                  { "icon": "users", "label": "Clinical Trials" },
+                  { "icon": "shield-check", "label": "Validation" },
+                  { "icon": "heart-pulse", "label": "Medical Application" }
+                ]
+              },
+              "facilities": {
+                "badge": "OUR INFRASTRUCTURE",
+                "title": "Research & Development Facilities",
+                "description": "State-of-the-art laboratories and advanced research infrastructure to support groundbreaking medical innovations.",
+                "image": "/img11.webp",
+                "highlights": [
+                  "Advanced Labs",
+                  "Genomic Research",
+                  "Clinical Research Units",
+                  "Innovation Center"
+                ]
+              }
+            }
+          }
+        }
+      },
+      "Team": {
+        "variants": {
+          "MedicalTeam1": {
+            "badge": "Our Team",
+            "title": "Meet Our Expert Team",
+            "description": "Our team of dedicated professionals is committed to providing the best healthcare services.",
+            "members": [
+              {
+                "slug": "rajesh-sharma",
+                "name": "Dr. Rajesh Sharma",
+                "specialty": "Cardiologist",
+                "image": "/people/person-1.webp",
+                "socialLinks": [
+                  {
+                    "platform": "facebook",
+                    "href": "https://www.facebook.com/"
+                  },
+                  {
+                    "platform": "twitter",
+                    "href": "https://x.com/"
+                  },
+                  {
+                    "platform": "linkedin",
+                    "href": "https://www.linkedin.com/"
+                  }
+                ]
+              },
+              {
+                "slug": "priya-mehta",
+                "name": "Dr. Priya Mehta",
+                "specialty": "Neurologist",
+                "image": "/people/person-3.webp",
+                "socialLinks": [
+                  {
+                    "platform": "facebook",
+                    "href": "https://www.facebook.com/"
+                  },
+                  {
+                    "platform": "twitter",
+                    "href": "https://x.com/"
+                  },
+                  {
+                    "platform": "linkedin",
+                    "href": "https://www.linkedin.com/"
+                  }
+                ]
+              },
+              {
+                "slug": "amit-verma",
+                "name": "Dr. Amit Verma",
+                "specialty": "Orthopedic",
+                "image": "/people/person-2.webp",
+                "socialLinks": [
+                  {
+                    "platform": "facebook",
+                    "href": "https://www.facebook.com/"
+                  },
+                  {
+                    "platform": "twitter",
+                    "href": "https://x.com/"
+                  },
+                  {
+                    "platform": "linkedin",
+                    "href": "https://www.linkedin.com/"
+                  }
+                ]
+              },
+              {
+                "slug": "neha-kapoor",
+                "name": "Dr. Neha Kapoor",
+                "specialty": "Pediatrician",
+                "image": "/people/person-4.webp",
+                "socialLinks": [
+                  {
+                    "platform": "facebook",
+                    "href": "https://www.facebook.com/"
+                  },
+                  {
+                    "platform": "twitter",
+                    "href": "https://x.com/"
+                  },
+                  {
+                    "platform": "linkedin",
+                    "href": "https://www.linkedin.com/"
+                  }
+                ]
+              }
+            ],
+            "breadcrumb": {
+              "title": "Meet Our Expert Team",
+              "current": "Team",
+              "bgImage": "/img5.webp"
+            }
+          }
+        }
+      },
+      "Contact": {
+        "variants": {
+          "MedicalContact1": {
+            "title": "Get in Touch With Us",
+            "description": "We're here to help. Whether you have a question about our services, products, or anything else — feel free to reach out!",
+            "contactItems": [
+              {
+                "icon": "phone",
+                "title": "Call Us",
+                "value": "+91 98765 43210",
+                "detail": "Mon - Sat, 9AM - 6PM",
+                "href": "tel:+919876543210"
+              },
+              {
+                "icon": "mail",
+                "title": "Email Us",
+                "value": "info@medivanta.com",
+                "detail": "We reply within 24hrs",
+                "href": "mailto:info@medivanta.com"
+              },
+              {
+                "icon": "map-pin",
+                "title": "Visit Us",
+                "value": "123 Healthcare Avenue, New Delhi, India",
+                "detail": "New Delhi, India",
+                "href": "https://maps.google.com/?q=123%20Healthcare%20Avenue%2C%20New%20Delhi%2C%20India"
+              }
+            ],
+            "form": {
+              "title": "Send Us a Message",
+              "recipient": "info@medivanta.com",
+              "nameLabel": "Your Name",
+              "emailLabel": "Your Email",
+              "subjectLabel": "Select Subject",
+              "subjects": [
+                "General Inquiry",
+                "Appointments",
+                "Medical Services",
+                "Feedback"
+              ],
+              "messageLabel": "Your Message",
+              "buttonLabel": "Send Message",
+              "agreement": {
+                "prefix": "I agree to the",
+                "termsLabel": "Terms & Conditions",
+                "termsHref": "/terms",
+                "connector": "and",
+                "privacyLabel": "Privacy Policy",
+                "privacyHref": "/privacy"
+              }
+            },
+            "map": {
+              "title": "Find us in New Delhi",
+              "embedUrl": "https://www.google.com/maps?q=123%20Healthcare%20Avenue%2C%20New%20Delhi%2C%20India&output=embed"
+            },
+            "breadcrumb": {
+              "title": "Contact Us",
+              "current": "Contact Us",
+              "bgImage": "/img5.webp"
+            }
+          }
+        }
+      },
+      "Faq": {
+        "variants": {
+          "MedicalFaq1": {
+            "badge": "FAQ",
+            "title": "Frequently Asked Questions",
+            "description": "Find answers to common questions about our services, products and more.",
+            "image": "/img9.webp",
+            "questions": [
+              {
+                "question": "What services do you offer?",
+                "answer": "MediVanta offers general healthcare, specialist consultations, diagnostics, preventive wellness, and a range of other medical services."
+              },
+              {
+                "question": "How can I book an appointment?",
+                "answer": "Call our team at +91 98765 43210 or send a request through the contact form. Our staff can help you find an appointment time."
+              },
+              {
+                "question": "Do you provide home delivery for medicines?",
+                "answer": "Medicine delivery availability depends on your location and prescription. Contact our team and we can confirm the options available to you."
+              },
+              {
+                "question": "What are your working hours?",
+                "answer": "Our team is available Monday through Saturday, 9:00 AM to 6:00 PM. Emergency services may have separate hours."
+              },
+              {
+                "question": "How can I contact support?",
+                "answer": "You can call +91 98765 43210 or email info@medivanta.com. We aim to reply to email inquiries within 24 hours."
+              }
+            ],
+            "breadcrumb": {
+              "title": "Frequently Asked Questions",
+              "current": "FAQ",
+              "bgImage": "/img5.webp"
+            }
+          }
+        }
+      },
+      "Gallery": {
+        "variants": {
+          "MedicalGallery1": {
+            "badge": "OUR GALLERY",
+            "title": "Explore Our Healthcare",
+            "description": "Take a look inside our facilities, research spaces, and the people dedicated to your health.",
+            "categories": [
+              { "id": "all", "label": "All" },
+              { "id": "hospital", "label": "Hospital" },
+              { "id": "research", "label": "Research" },
+              { "id": "pharmaceutical", "label": "Pharmaceutical" },
+              { "id": "events", "label": "Events" }
+            ],
+            "images": [
+              {
+                "id": "clinical-care",
+                "category": "hospital",
+                "src": "/img6.webp",
+                "alt": "Medical professionals providing clinical care"
+              },
+              {
+                "id": "research-laboratory",
+                "category": "research",
+                "src": "/img11.webp",
+                "alt": "Healthcare research laboratory"
+              },
+              {
+                "id": "medical-facility",
+                "category": "hospital",
+                "src": "/img12.webp",
+                "alt": "Modern healthcare facility"
+              },
+              {
+                "id": "pharmaceutical-care",
+                "category": "pharmaceutical",
+                "src": "/img9.webp",
+                "alt": "Pharmaceutical products and patient care"
+              },
+              {
+                "id": "medical-team",
+                "category": "events",
+                "src": "/img8.webp",
+                "alt": "Healthcare team working together"
+              },
+              {
+                "id": "patient-services",
+                "category": "hospital",
+                "src": "/img5.webp",
+                "alt": "Patient services in a modern medical center"
+              }
+            ],
+            "breadcrumb": {
+              "title": "Our Gallery",
+              "current": "Gallery",
+              "bgImage": "/img5.webp"
+            }
+          }
+        }
+      },
+      "Testimonial": {
+        "variants": {
+          "MedicalTestimonial1": {
+            "title": "What Our Patients Say",
+            "description": "Real stories from real patients and families who trust us with their everyday wellness, diagnostics, and specialized medical care.",
+            "quoteIcon": "quote",
+            "prevIcon": "chevron-left",
+            "nextIcon": "chevron-right",
+            "testimonialItems": [
+              {
+                "id": 1,
+                "name": "Priya Sharma",
+                "role": "Happy Patient",
+                "image": "/people/person-3.webp",
+                "quote": "Exceptional care and support at every step! From routine checkups to follow-up consultations, I completely trust MediVanta for my family's health.",
+                "rating": 5
+              },
+              {
+                "id": 2,
+                "name": "Rahul Mehta",
+                "role": "Happy Patient",
+                "image": "/people/person-1.webp",
+                "quote": "Professional, compassionate, and truly dedicated to their patients. The doctors took time to explain every detail clearly and made me feel completely at ease.",
+                "rating": 5
+              },
+              {
+                "id": 3,
+                "name": "Sneha Verma",
+                "role": "Happy Patient",
+                "image": "/people/person-5.webp",
+                "quote": "A truly world-class healthcare experience with modern facilities and warm, attentive staff. Every visit feels organized, reassuring, and stress-free.",
+                "rating": 5
+              },
+              {
+                "id": 4,
+                "name": "Vikram Nair",
+                "role": "Cardiac Care Patient",
+                "image": "/people/person-2.webp",
+                "quote": "Quick diagnostics and accurate treatment planning made all the difference in my recovery. The medical team monitored my progress closely from day one.",
+                "rating": 5
+              },
+              {
+                "id": 5,
+                "name": "Ananya Iyer",
+                "role": "Wellness Member",
+                "image": "/people/person-4.webp",
+                "quote": "Their preventive health screening caught an issue early before it became serious. I appreciate how proactive, thorough, and caring the entire team is.",
+                "rating": 5
+              },
+              {
+                "id": 6,
+                "name": "Arjun Malhotra",
+                "role": "Happy Patient",
+                "image": "/people/person-6.webp",
+                "quote": "Zero long waiting times, clean modern labs, and fast digital reports. MediVanta sets a high benchmark for patient-centered healthcare.",
+                "rating": 5
+              }
+            ],
+            "breadcrumb": {
+              "title": "Testimonials",
+              "current": "Testimonials",
+              "bgImage": "/img5.webp"
+            },
+            "badge": "Testimonials"
+          }
+        }
+      },
+      "Blog": {
+        "variants": {
+          "MedicalBlog1": {
+            "badge": "Latest Updates",
+            "title": "Health Tips & Insights",
+            "description": "Stay informed with the latest health tips, medical news and wellness advice.",
+            "viewAll": {
+              "label": "View All Blogs",
+              "href": "/blog",
+              "icon": "arrow-right"
+            },
+            "posts": [
+              {
+                "id": 1,
+                "slug": "blogs/healthy-eating-tips-for-a-stronger-immune-system",
+                "image": "/img5.webp",
+                "date": "Dec 10, 2025",
+                "title": "Healthy Eating Tips for a Stronger Immune System",
+                "readMoreText": "Read More",
+                "readMoreIcon": "arrow-right",
+                "excerpt": "Discover simple, nutritious eating habits that can strengthen your immune system and keep you feeling energetic every day."
+              },
+              {
+                "id": 2,
+                "slug": "blogs/simple-exercises-for-a-healthier-heart",
+                "image": "/img6.webp",
+                "date": "Dec 8, 2025",
+                "title": "Simple Exercises for a Healthier Heart",
+                "readMoreText": "Read More",
+                "readMoreIcon": "arrow-right",
+                "excerpt": "Learn easy, effective exercises you can do at home to support heart health, improve circulation, and boost overall fitness."
+              },
+              {
+                "id": 3,
+                "slug": "blogs/understanding-generic-medicines",
+                "image": "/img8.webp",
+                "date": "Dec 5, 2025",
+                "title": "Understanding Generic Medicines",
+                "readMoreText": "Read More",
+                "readMoreIcon": "arrow-right",
+                "excerpt": "Get clear answers about generic medicines, how they work, and why they are a safe and affordable choice for your treatment."
+              },
+              {
+                "id": 4,
+                "slug": "blogs/managing-stress-for-better-mental-wellbeing",
+                "image": "/img9.webp",
+                "date": "Dec 2, 2025",
+                "title": "Managing Stress for Better Mental Wellbeing",
+                "readMoreText": "Read More",
+                "readMoreIcon": "arrow-right",
+                "excerpt": "Explore practical ways to manage daily stress, improve your mood, and build healthier habits for long-term mental wellbeing."
+              },
+              {
+                "id": 5,
+                "slug": "blogs/importance-of-regular-health-checkups",
+                "image": "/img10.webp",
+                "date": "Nov 28, 2025",
+                "title": "The Importance of Regular Health Checkups",
+                "readMoreText": "Read More",
+                "readMoreIcon": "arrow-right",
+                "excerpt": "Learn why routine health checkups matter, what screenings to prioritize, and how early detection can protect your health."
+              },
+              {
+                "id": 6,
+                "slug": "blogs/staying-hydrated-and-healthy-every-day",
+                "image": "/img11.webp",
+                "date": "Nov 24, 2025",
+                "title": "Staying Hydrated and Healthy Every Day",
+                "readMoreText": "Read More",
+                "readMoreIcon": "arrow-right",
+                "excerpt": "Understand the benefits of proper hydration and get simple tips to drink enough water throughout your busy day."
+              }
+            ],
+            "breadcrumb": {
+              "title": "Health Tips & Insights",
+              "current": "Blog",
+              "bgImage": "/img5.webp"
+            }
+          }
+        }
+      },
+      "CtaBanner": {
+        "variants": {
+          "MedicalCtaBanner1": {
+            "title": "Take the First Step Towards Better Health",
+            "desc": "Book an appointment or explore our services today.",
+            "decorIcon": "heart-pulse",
+            "button": {
+              "label": "Book an Appointment",
+              "href": "/contact-us",
+              "icon": "arrow-right"
+            }
+          }
+        }
+      },
+      "Facilities": {
+        "variants": {
+          "MedicalFacilities1": {
+            "badge": "OUR FACILITIES",
+            "title": "Healthcare Facilities Designed Around You",
+            "description": "Discover our modern healthcare facilities and advanced medical infrastructure, thoughtfully designed to support accurate diagnosis, effective treatment and comfortable patient experiences.",
+            "image": "/img12.webp",
+            "categories": [
+              {
+                "id": "advanced-diagnostic-imaging",
+                "icon": "scan",
+                "image": "/img12.webp",
+                "title": "Advanced Diagnostic Imaging",
+                "description": "Modern imaging facilities equipped to support accurate diagnosis and effective treatment planning through advanced medical technology.",
+                "slug": "/facilities/advanced-diagnostic-imaging"
+              },
+              {
+                "id": "intensive-care-unit",
+                "icon": "heart-pulse",
+                "image": "/img8.webp",
+                "title": "Intensive Care Unit",
+                "description": "Dedicated critical care facilities with advanced monitoring systems and specialized medical support for patients requiring continuous attention.",
+                "slug": "/facilities/intensive-care-unit"
+              },
+              {
+                "id": "operation-theatres",
+                "icon": "activity",
+                "image": "/img6.webp",
+                "title": "Advanced Operation Theatres",
+                "description": "Well-equipped surgical environments designed to support safe procedures, precision and high standards of medical care.",
+                "slug": "/facilities/operation-theatres"
+              },
+              {
+                "id": "clinical-laboratory",
+                "icon": "flask-conical",
+                "image": "/img11.webp",
+                "title": "Clinical Laboratory",
+                "description": "Modern laboratory facilities supporting essential diagnostic tests, medical investigations and reliable clinical evaluations.",
+                "slug": "/facilities/clinical-laboratory"
+              },
+              {
+                "id": "emergency-care",
+                "icon": "ambulance",
+                "image": "/img3.webp",
+                "title": "Emergency Care Unit",
+                "description": "Dedicated emergency facilities designed to provide prompt medical assessment, urgent attention and essential critical support.",
+                "slug": "/facilities/emergency-care"
+              },
+              {
+                "id": "patient-rooms",
+                "icon": "bed",
+                "image": "/img5.webp",
+                "title": "Comfortable Patient Rooms",
+                "description": "Clean, well-maintained patient accommodation designed to provide comfort, privacy and a supportive environment throughout recovery.",
+                "slug": "/facilities/patient-rooms"
+              },
+              {
+                "id": "hospital-pharmacy",
+                "icon": "pill",
+                "image": "/img9.webp",
+                "title": "Hospital Pharmacy",
+                "description": "Convenient access to prescribed medications, essential medical supplies and pharmaceutical support for patient healthcare needs.",
+                "slug": "/facilities/hospital-pharmacy"
+              },
+              {
+                "id": "rehabilitation-physiotherapy",
+                "icon": "accessibility",
+                "image": "/img10.webp",
+                "title": "Rehabilitation & Physiotherapy",
+                "description": "Dedicated rehabilitation spaces and therapeutic equipment supporting physical recovery, improved mobility and long-term wellness.",
+                "slug": "/facilities/rehabilitation-physiotherapy"
+              }
+            ],
+            "button": {
+              "label": "Explore All Facilities",
+              "href": "/facilities",
+              "icon": "arrow-right"
+            },
+            "breadcrumb": {
+              "title": "Our Healthcare Facilities",
+              "current": "Facilities",
+              "bgImage": "/img5.webp"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,37 @@
+
+@keyframes mv-float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+/* Heartbeat line drawing itself (CTA banner) */
+@keyframes mv-ecg {
+  from {
+    stroke-dashoffset: 760;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.mv-float {
+  animation: mv-float 5s ease-in-out infinite;
+}
+
+.mv-ecg {
+  stroke-dasharray: 760;
+  animation: mv-ecg 3.5s ease-in-out infinite alternate;
+}
+
+/* Respect users who prefer reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  .mv-float,
+  .mv-ecg {
+    animation: none;
+  }
+}
