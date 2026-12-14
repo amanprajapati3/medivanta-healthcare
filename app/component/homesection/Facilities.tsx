@@ -69,7 +69,7 @@ function MedicalButton({ href, label }: { href: string; label: string }) {
   return (
     <Link
       href={href}
-      className="inline-flex h-[52px] items-center gap-2.5 rounded-full bg-[#0B2A6F] px-7 text-[16px] font-semibold text-white shadow-[0_10px_30px_rgba(11,42,111,0.35)] transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#1D6BFF]"
+      className="inline-flex h-[52px] items-center gap-2.5 rounded-full bg-[#1D6BFF] px-7 text-[16px] font-semibold text-white shadow-[0_10px_30px_rgba(29,107,255,0.45)] transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#0F58E6]"
     >
       {label}
       <ArrowRight className="h-4 w-4" />
@@ -95,7 +95,9 @@ export default function Facilities({
   const data = site.facilities;
   const categoriesAll = data.categories as FacilityCategory[];
   const categories =
-    layout === "home" ? categoriesAll.slice(0, 4) : categoriesAll;
+    layout === "home"
+      ? categoriesAll.slice(0, data.homeCount ?? categoriesAll.length)
+      : categoriesAll;
   const sliderRef = useRef<HTMLDivElement>(null);
   const [activeIndex, setActiveIndex] = useState(0);
 
@@ -203,7 +205,7 @@ export default function Facilities({
                     {/* Bottom action */}
                     <div className="mt-1 flex items-center justify-between border-t border-[#EAF0F8] pt-4">
                       <span className="text-[15px] font-bold tracking-wide text-[#0B2A6F] transition-colors duration-300 group-hover/card:text-[#1D6BFF]">
-                        Explore Facility
+                        {data.exploreLabel}
                       </span>
 
                       <span className="flex h-9 w-9 items-center justify-center rounded-full bg-[#EEF4FF] text-[#1D6BFF] transition-all duration-300 group-hover/card:translate-x-1 group-hover/card:bg-[#1D6BFF] group-hover/card:text-white group-hover/card:shadow-[0_5px_15px_rgba(29,107,255,0.3)]">
@@ -327,7 +329,7 @@ export default function Facilities({
           <ScrollReveal
             direction="up"
             delay={540}
-            className="mt-7 flex w-full justify-center"
+            className="mt-7 flex w-full justify-start"
           >
             <MedicalButton href={data.button.href} label={data.button.label} />
           </ScrollReveal>

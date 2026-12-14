@@ -73,7 +73,7 @@ export default function Services({
     typeof limit === "number" && limit > 0
       ? limit
       : layout === "home"
-        ? 5
+        ? (data.homeCount ?? data.services.length)
         : data.services.length;
   const services = data.services.slice(0, max);
   const sliderRef = useRef<HTMLDivElement>(null);

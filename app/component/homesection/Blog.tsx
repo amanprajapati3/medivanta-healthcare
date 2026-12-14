@@ -46,7 +46,10 @@ export default function Blog({
 }: { layout?: "home" | "page" } = {}) {
   const data = site.blog;
   const allPosts = data.posts as BlogPost[];
-  const posts = layout === "home" ? allPosts.slice(0, 3) : allPosts;
+  const posts =
+    layout === "home"
+      ? allPosts.slice(0, data.homeCount ?? allPosts.length)
+      : allPosts;
   const featuredPost = posts[0];
   const secondaryPosts = posts.slice(1, 3);
   const extraPosts = posts.slice(3);
@@ -142,7 +145,7 @@ export default function Blog({
                       {post.date}
                     </span>
 
-                    <div className="relative z-10 flex h-full flex-col justify-end p-5 sm:p-6">
+                    <div className="absolute inset-0 z-10 flex flex-col justify-end p-5 sm:p-6">
                       <h3 className="text-[19px] font-bold leading-snug text-white transition-colors duration-300 group-hover:text-[#9EC5FF] sm:text-[20px]">
                         {post.title}
                       </h3>
@@ -154,7 +157,7 @@ export default function Blog({
                       </div>
 
                       <div className="mt-4 flex items-center gap-1.5 text-[14px] font-semibold text-white transition-all duration-300 group-hover:gap-2.5 group-hover:text-[#9EC5FF]">
-                        <span>Read More</span>
+                        <span>{post.readMoreText}</span>
                         <ArrowRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
                       </div>
                     </div>

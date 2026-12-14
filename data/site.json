@@ -274,6 +274,12 @@
                 "dark": "/logo.png"
               },
               "searchIcon": "search",
+              "ariaLabels": {
+                "openMenu": "Open menu",
+                "closeMenu": "Close menu",
+                "mainNav": "Main navigation",
+                "mobileNav": "Menu"
+              },
               "ctaButton": {
                 "label": "Book Appointment",
                 "href": "/contact-us",
@@ -326,6 +332,7 @@
       "Footer": {
         "variants": {
           "MedicalFooter1": {
+            "siteName": "MediVanta",
             "logoImage": "/logo-light.png",
             "tagline": "Live Healthier, Live Better",
             "columns": [
@@ -355,7 +362,7 @@
                 "links": [
                   {
                     "label": "Career",
-                    "href": "/research"
+                    "href": "/career"
                   },
                   {
                     "label": "Enquiry",
@@ -582,6 +589,7 @@
             "badge": "Our Services",
             "title": "Comprehensive Healthcare Solutions",
             "description": "From preventive care to advanced treatments, we provide complete healthcare solutions for you and your family.",
+            "homeCount": 5,
             "linkIcon": "arrow-right",
             "services": [
               {
@@ -641,9 +649,109 @@
                 "description": "Connect with trusted doctors from anywhere through secure virtual consultations for convenient, timely medical advice."
               }
             ],
+            "details": [
+              {
+                "id": "general-healthcare",
+                "image": "/img1.webp",
+                "highlights": ["Experienced primary-care doctors", "Personalized care plans", "Preventive screenings", "Convenient follow-up visits"],
+                "offers": [
+                  { "title": "Health check-ups", "description": "Routine assessments tailored to your age, health history and goals." },
+                  { "title": "Consultations", "description": "One-to-one guidance from compassionate healthcare professionals." },
+                  { "title": "Preventive care", "description": "Practical screening and wellness plans to help you stay ahead." }
+                ]
+              },
+              {
+                "id": "pharmaceutical-products",
+                "image": "/img2.webp",
+                "highlights": ["Quality-assured medicines", "Carefully selected suppliers", "Clear product guidance", "Reliable access to essentials"],
+                "offers": [
+                  { "title": "Prescription support", "description": "Help understanding prescriptions and accessing the medicines you need." },
+                  { "title": "Quality products", "description": "Products sourced with patient safety and quality standards in mind." },
+                  { "title": "Medication guidance", "description": "Clear information to help you use medicines as directed by your clinician." }
+                ]
+              },
+              {
+                "id": "advanced-research",
+                "image": "/img13.webp",
+                "highlights": ["Modern research facilities", "Collaborative clinical teams", "Ethical study practices", "Evidence-led innovation"],
+                "offers": [
+                  { "title": "Clinical studies", "description": "Research designed to evaluate promising treatments responsibly." },
+                  { "title": "Scientific collaboration", "description": "Multidisciplinary teams working together on meaningful discoveries." },
+                  { "title": "Research insights", "description": "Turning reliable evidence into better-informed healthcare decisions." }
+                ]
+              },
+              {
+                "id": "diagnostics-testing",
+                "image": "/img11.webp",
+                "highlights": ["Modern diagnostic equipment", "Careful sample handling", "Timely, clear results", "Patient-focused support"],
+                "offers": [
+                  { "title": "Laboratory testing", "description": "A broad range of tests to support your clinician's assessment." },
+                  { "title": "Diagnostic imaging", "description": "Imaging services that help care teams understand your health." },
+                  { "title": "Results support", "description": "Straightforward guidance on receiving and discussing your results." }
+                ]
+              },
+              {
+                "id": "emergency-care",
+                "image": "/img3.webp",
+                "highlights": ["24-hour emergency response", "Rapid initial assessment", "Experienced clinical teams", "Coordinated follow-up care"],
+                "offers": [
+                  { "title": "Urgent assessment", "description": "Prompt evaluation to help determine the right next step in care." },
+                  { "title": "Emergency stabilization", "description": "Immediate clinical support for patients with urgent medical needs." },
+                  { "title": "Care coordination", "description": "Connected support across diagnostics, specialists and follow-up." }
+                ]
+              },
+              {
+                "id": "preventive-wellness",
+                "image": "/img10.webp",
+                "highlights": ["Individual wellness planning", "Age-appropriate screenings", "Healthy-lifestyle coaching", "Ongoing progress reviews"],
+                "offers": [
+                  { "title": "Wellness assessments", "description": "Understand your health priorities and plan achievable next steps." },
+                  { "title": "Screening programs", "description": "Evidence-informed screening recommendations for every life stage." },
+                  { "title": "Lifestyle guidance", "description": "Support for building sustainable nutrition, movement and sleep habits." }
+                ]
+              },
+              {
+                "id": "surgical-care",
+                "image": "/img6.webp",
+                "highlights": ["Skilled surgical specialists", "Modern operating facilities", "Personalized pre-op guidance", "Recovery-focused follow-up"],
+                "offers": [
+                  { "title": "Surgical consultations", "description": "Discuss treatment options and prepare for the procedure ahead." },
+                  { "title": "Modern procedures", "description": "Care delivered by experienced teams using current clinical practices." },
+                  { "title": "Recovery planning", "description": "Clear aftercare guidance to support a safe, confident recovery." }
+                ]
+              },
+              {
+                "id": "telemedicine",
+                "image": "/img14.webp",
+                "highlights": ["Secure virtual appointments", "Convenient access from home", "Experienced clinicians", "Clear next-step guidance"],
+                "offers": [
+                  { "title": "Virtual consultations", "description": "Connect with a clinician without travelling to the clinic." },
+                  { "title": "Follow-up visits", "description": "Convenient check-ins to review progress and care plans." },
+                  { "title": "Care navigation", "description": "Get help understanding referrals, prescriptions and next steps." }
+                ]
+              }
+            ],
+            "detailContent": {
+              "careBadge": "Care that fits your needs",
+              "offerTitle": "What we offer",
+              "allServicesTitle": "All Services",
+              "contactCard": {
+                "title": "Contact Us",
+                "phoneLabel": "+91 98765 43210",
+                "phoneHref": "tel:+919876543210",
+                "description": "We are here to help you choose the right care."
+              },
+              "adviceCard": {
+                "title": "Need expert advice?",
+                "description": "Talk to our healthcare team and find the support that is right for you.",
+                "buttonLabel": "Book an appointment",
+                "buttonHref": "/contact-us"
+              }
+            },
             "breadcrumb": {
               "title": "Our Services",
               "current": "Services",
+              "home": "Home",
               "bgImage": "/img5.webp"
             }
           }
@@ -892,6 +1000,7 @@
         "variants": {
           "MedicalContact1": {
             "title": "Get in Touch With Us",
+            "badge": "Contact Us",
             "description": "We're here to help. Whether you have a question about our services, products, or anything else — feel free to reach out!",
             "contactItems": [
               {
@@ -930,6 +1039,7 @@
               ],
               "messageLabel": "Your Message",
               "buttonLabel": "Send Message",
+              "subjectSuffix": " - Website inquiry",
               "agreement": {
                 "prefix": "I agree to the",
                 "termsLabel": "Terms & Conditions",
@@ -958,6 +1068,7 @@
             "title": "Frequently Asked Questions",
             "description": "Find answers to common questions about our services, products and more.",
             "image": "/img9.webp",
+            "imageAlt": "Healthcare products and pharmacy services",
             "questions": [
               {
                 "question": "What services do you offer?",
@@ -1120,6 +1231,7 @@
             "badge": "Latest Updates",
             "title": "Health Tips & Insights",
             "description": "Stay informed with the latest health tips, medical news and wellness advice.",
+            "homeCount": 3,
             "viewAll": {
               "label": "View All Blogs",
               "href": "/blog",
@@ -1187,9 +1299,109 @@
                 "excerpt": "Understand the benefits of proper hydration and get simple tips to drink enough water throughout your busy day."
               }
             ],
+            "details": [
+              {
+                "id": "healthy-eating-tips-for-a-stronger-immune-system",
+                "author": "MediVanta Editorial Team",
+                "readTime": "4 min read",
+                "category": "Health Tips",
+                "intro": "Small, consistent food choices can support your body's natural defenses. A varied, balanced diet gives your body the nutrients it needs to function at its best.",
+                "sections": [
+                  { "title": "Eat a balanced, colourful diet", "body": "Include a variety of vegetables, fruits, whole grains and protein sources. Different colours often provide different beneficial nutrients." },
+                  { "title": "Choose nourishing whole foods", "body": "Beans, nuts, seeds and minimally processed foods can add useful fibre and nutrients to everyday meals." },
+                  { "title": "Stay active every day", "body": "Regular movement supports overall wellbeing. Choose activities you enjoy and build them gradually into your routine." },
+                  { "title": "Sleep seven to eight hours", "body": "A steady sleep routine helps your body rest and recover. Keep a consistent bedtime where possible." },
+                  { "title": "Keep regular check-ups", "body": "A healthcare professional can help you make nutrition choices that fit your needs, especially if you have a medical condition." }
+                ],
+                "quote": "Health is built one good habit at a time."
+              },
+              {
+                "id": "simple-exercises-for-a-healthier-heart",
+                "author": "MediVanta Editorial Team",
+                "readTime": "3 min read",
+                "category": "Heart Care",
+                "intro": "Movement does not need to be complicated to support heart health. Start with activities that fit your routine and build consistency at a comfortable pace.",
+                "sections": [
+                  { "title": "Begin with a brisk walk", "body": "Walking is easy to adapt to your schedule. Start with a manageable duration and gradually increase it as you feel comfortable." },
+                  { "title": "Try cycling or swimming", "body": "Low-impact aerobic activities can make it easier to stay active while being gentle on your joints." },
+                  { "title": "Add light strength exercises", "body": "Simple body-weight movements can complement aerobic activity. Ask a clinician before starting if you have health concerns." },
+                  { "title": "Build activity into your day", "body": "Short movement breaks, taking the stairs and active errands all contribute to a more active routine." },
+                  { "title": "Listen to your body", "body": "Stop and seek medical advice if you experience chest pain, unusual breathlessness or dizziness during exercise." }
+                ],
+                "quote": "A little more movement today can support a healthier tomorrow."
+              },
+              {
+                "id": "understanding-generic-medicines",
+                "author": "MediVanta Editorial Team",
+                "readTime": "5 min read",
+                "category": "Medicines",
+                "intro": "Generic medicines contain the same active ingredient as their brand-name equivalents and are reviewed for quality, safety and effectiveness by the relevant regulators.",
+                "sections": [
+                  { "title": "The active ingredient matters", "body": "The active ingredient is the part of a medicine that produces its intended effect. Your pharmacist can help you compare products." },
+                  { "title": "Quality standards still apply", "body": "Approved generic medicines must meet applicable standards for identity, strength, quality and performance." },
+                  { "title": "Appearance may be different", "body": "A generic product can have a different colour, shape or packaging while containing the same active ingredient." },
+                  { "title": "Ask before changing medicines", "body": "Some medicines need special consideration. Speak with your doctor or pharmacist before changing how you take a prescription." },
+                  { "title": "Use medicines as directed", "body": "Follow the label and your clinician's instructions, and ask a healthcare professional if anything is unclear." }
+                ],
+                "quote": "When in doubt, your pharmacist is a trusted source of medicine information."
+              },
+              {
+                "id": "managing-stress-for-better-mental-wellbeing",
+                "author": "MediVanta Editorial Team",
+                "readTime": "4 min read",
+                "category": "Wellbeing",
+                "intro": "Stress is a normal response to life's demands, but small, supportive routines can help you manage difficult moments and protect your overall wellbeing.",
+                "sections": [
+                  { "title": "Pause and breathe", "body": "Slow breathing and brief mindfulness breaks can help you feel more grounded during a busy day." },
+                  { "title": "Protect time for rest", "body": "Make room for regular sleep, breaks and activities that help you recharge." },
+                  { "title": "Stay connected", "body": "Talking with someone you trust can make challenges feel more manageable and help you feel supported." },
+                  { "title": "Take one step at a time", "body": "Breaking a difficult task into smaller actions can reduce overwhelm and make progress easier to see." },
+                  { "title": "Reach out for support", "body": "If stress is persistent or affecting daily life, a qualified healthcare professional can help you explore support options." }
+                ],
+                "quote": "Asking for support is a positive step toward feeling better."
+              },
+              {
+                "id": "importance-of-regular-health-checkups",
+                "author": "MediVanta Editorial Team",
+                "readTime": "4 min read",
+                "category": "Health Tips",
+                "intro": "Regular health check-ups give you and your healthcare team a chance to review your wellbeing, discuss concerns and make informed decisions about preventive care.",
+                "sections": [
+                  { "title": "Get to know your health history", "body": "Share changes in your health, medicines and family history so your clinician can give relevant guidance." },
+                  { "title": "Discuss recommended screenings", "body": "Screening needs vary by age, health history and other factors. Ask which checks are appropriate for you." },
+                  { "title": "Bring your questions", "body": "Writing down questions before your visit can help you make the most of your appointment." },
+                  { "title": "Review medicines together", "body": "A medication review can help clarify how and when to take medicines and identify questions for your care team." },
+                  { "title": "Plan your next steps", "body": "Before leaving, confirm any follow-up, test results or lifestyle recommendations with your healthcare professional." }
+                ],
+                "quote": "A conversation today can help you plan for a healthier future."
+              },
+              {
+                "id": "staying-hydrated-and-healthy-every-day",
+                "author": "MediVanta Editorial Team",
+                "readTime": "3 min read",
+                "category": "Nutrition",
+                "intro": "Water helps your body carry out essential functions. Your hydration needs can change with activity, weather and health, so make drinking regularly part of your day.",
+                "sections": [
+                  { "title": "Keep water within reach", "body": "Having a reusable bottle nearby can make it easier to remember to drink throughout the day." },
+                  { "title": "Pair water with daily routines", "body": "A glass of water with meals or after a walk can help turn hydration into a simple habit." },
+                  { "title": "Choose water-rich foods", "body": "Many fruits and vegetables contribute to fluid intake while adding variety to meals." },
+                  { "title": "Adjust for your day", "body": "Hot weather and physical activity may increase fluid needs. Follow any fluid guidance from your clinician." },
+                  { "title": "Ask for personal advice", "body": "Some health conditions require specific fluid limits or recommendations. Check with your healthcare professional if unsure." }
+                ],
+                "quote": "Simple hydration habits can make a meaningful difference to your daily wellbeing."
+              }
+            ],
+            "recentPostsTitle": "Recent Posts",
+            "detailCta": {
+              "title": "Need expert advice?",
+              "description": "Our care team can help you take the next step toward better health.",
+              "buttonLabel": "Book an appointment",
+              "buttonHref": "/contact-us"
+            },
             "breadcrumb": {
               "title": "Health Tips & Insights",
               "current": "Blog",
+              "home": "Home",
               "bgImage": "/img5.webp"
             }
           }
@@ -1215,6 +1427,15 @@
             "badge": "OUR FACILITIES",
             "title": "Healthcare Facilities Designed Around You",
             "description": "Discover our modern healthcare facilities and advanced medical infrastructure, thoughtfully designed to support accurate diagnosis, effective treatment and comfortable patient experiences.",
+            "homeCount": 4,
+            "exploreLabel": "Explore Facility",
+            "galleryImages": ["/img7.webp", "/img8.webp"],
+            "detailActions": {
+              "enquireLabel": "Enquire now",
+              "enquireHref": "/contact-us",
+              "infoLabel": "Request information",
+              "infoHref": "/contact-us"
+            },
             "image": "/img12.webp",
             "categories": [
               {
@@ -1282,6 +1503,88 @@
                 "slug": "/facilities/rehabilitation-physiotherapy"
               }
             ],
+            "details": [
+              {
+                "id": "advanced-diagnostic-imaging",
+                "badge": "Diagnostic Imaging",
+                "features": ["Digital imaging systems", "Comfortable patient preparation", "Experienced imaging team"],
+                "tabs": [
+                  { "label": "Overview", "description": "Modern imaging services help clinicians investigate health concerns and plan appropriate care.", "specs": [["Facility", "Diagnostic imaging suite"], ["Support", "Qualified imaging professionals"], ["Access", "By appointment or clinical referral"]] },
+                  { "label": "Equipment", "description": "Imaging equipment is maintained to support reliable examinations and a comfortable patient experience.", "specs": [["Technology", "Digital imaging systems"], ["Quality", "Routine equipment checks"], ["Results", "Reviewed by qualified clinicians"]] },
+                  { "label": "Patient care", "description": "Our team explains each step and helps patients feel informed before, during and after their visit.", "specs": [["Preparation", "Clear appointment guidance"], ["Comfort", "Patient-centred assistance"], ["Follow-up", "Results shared with your care team"]] }
+                ]
+              },
+              {
+                "id": "intensive-care-unit",
+                "badge": "Critical Care",
+                "features": ["Continuous patient monitoring", "Specialist-led clinical care", "Coordinated family updates"],
+                "tabs": [
+                  { "label": "Overview", "description": "A specialist environment for patients who need close observation and advanced clinical support.", "specs": [["Facility", "Intensive care unit"], ["Care", "Dedicated critical-care team"], ["Monitoring", "Continuous clinical observation"]] },
+                  { "label": "Equipment", "description": "Modern monitoring and life-support equipment helps the care team respond to changing patient needs.", "specs": [["Monitoring", "Bedside patient monitoring"], ["Support", "Advanced clinical equipment"], ["Readiness", "Regular safety checks"]] },
+                  { "label": "Patient care", "description": "Care is coordinated across specialists, nurses and families, with communication tailored to each situation.", "specs": [["Team", "Multidisciplinary specialists"], ["Updates", "Family communication"], ["Planning", "Individual care plans"]] }
+                ]
+              },
+              {
+                "id": "operation-theatres",
+                "badge": "Surgical Care",
+                "features": ["Modern operating rooms", "Strict infection-control practices", "Experienced surgical teams"],
+                "tabs": [
+                  { "label": "Overview", "description": "Purpose-built operating theatres support a range of procedures in a carefully controlled setting.", "specs": [["Facility", "Modern operating theatres"], ["Teams", "Experienced surgical staff"], ["Planning", "Coordinated pre-operative care"]] },
+                  { "label": "Equipment", "description": "Surgical equipment is selected and maintained to support safe, precise procedures.", "specs": [["Technology", "Procedure-ready equipment"], ["Standards", "Routine equipment checks"], ["Safety", "Clinical protocols followed"]] },
+                  { "label": "Patient care", "description": "Patients receive clear preparation information and coordinated support throughout their surgical journey.", "specs": [["Before surgery", "Pre-operative assessment"], ["During care", "Specialist-led support"], ["After surgery", "Recovery and follow-up planning"]] }
+                ]
+              },
+              {
+                "id": "clinical-laboratory",
+                "badge": "Laboratory Services",
+                "features": ["Modern diagnostic analysers", "Careful sample handling", "Quality-focused procedures"],
+                "tabs": [
+                  { "label": "Overview", "description": "The clinical laboratory supports diagnosis and treatment planning with a range of medical investigations.", "specs": [["Facility", "Clinical testing laboratory"], ["Services", "Routine diagnostic tests"], ["Quality", "Documented testing processes"]] },
+                  { "label": "Equipment", "description": "Laboratory instruments are maintained and checked to support consistent, reliable testing.", "specs": [["Technology", "Modern laboratory analysers"], ["Handling", "Tracked sample workflow"], ["Review", "Qualified laboratory staff"]] },
+                  { "label": "Patient care", "description": "Clear instructions and efficient sample collection help make testing straightforward for patients.", "specs": [["Preparation", "Test-specific guidance"], ["Collection", "Trained collection team"], ["Results", "Communicated through your clinician"]] }
+                ]
+              },
+              {
+                "id": "emergency-care",
+                "badge": "Emergency Services",
+                "features": ["Rapid initial assessment", "Round-the-clock clinical response", "Coordinated specialist support"],
+                "tabs": [
+                  { "label": "Overview", "description": "Emergency services provide prompt assessment and appropriate care for urgent medical needs.", "specs": [["Availability", "24-hour emergency response"], ["Assessment", "Initial clinical triage"], ["Coordination", "Access to specialist support"]] },
+                  { "label": "Equipment", "description": "Emergency teams have access to essential clinical equipment to assess and stabilize patients.", "specs": [["Readiness", "Emergency response equipment"], ["Monitoring", "Clinical observation tools"], ["Safety", "Routine readiness checks"]] },
+                  { "label": "Patient care", "description": "Care teams prioritize urgent needs and keep patients and families informed as care progresses.", "specs": [["Response", "Prompt assessment"], ["Team", "Experienced clinicians"], ["Next steps", "Referral and follow-up coordination"]] }
+                ]
+              },
+              {
+                "id": "patient-rooms",
+                "badge": "Inpatient Care",
+                "features": ["Comfortable private spaces", "Accessible patient support", "Clean and welcoming environment"],
+                "tabs": [
+                  { "label": "Overview", "description": "Patient rooms provide a calm, supportive place to rest while receiving hospital care.", "specs": [["Facility", "Comfortable inpatient rooms"], ["Environment", "Clean and quiet spaces"], ["Support", "Care team available on the ward"]] },
+                  { "label": "Amenities", "description": "Thoughtful room features help patients and visitors feel more comfortable during a stay.", "specs": [["Room", "Comfort-focused furnishings"], ["Access", "Patient-friendly layout"], ["Visitors", "Guidance from ward staff"]] },
+                  { "label": "Patient care", "description": "Ward teams coordinate daily care and help patients understand their treatment and recovery plan.", "specs": [["Care", "Nursing and clinical support"], ["Planning", "Individual inpatient care"], ["Discharge", "Transition and follow-up guidance"]] }
+                ]
+              },
+              {
+                "id": "hospital-pharmacy",
+                "badge": "Pharmacy Services",
+                "features": ["Prescribed medicine access", "Pharmacist guidance", "Safe medication handling"],
+                "tabs": [
+                  { "label": "Overview", "description": "The hospital pharmacy supports patients and care teams with prescribed medicines and medication information.", "specs": [["Facility", "On-site hospital pharmacy"], ["Support", "Qualified pharmacy staff"], ["Access", "Prescription-led dispensing"]] },
+                  { "label": "Services", "description": "Pharmacy services help ensure medicines are prepared and dispensed according to clinical instructions.", "specs": [["Dispensing", "Prescription medicines"], ["Review", "Medication checks"], ["Information", "Clear usage guidance"]] },
+                  { "label": "Patient care", "description": "Patients can ask the pharmacy team questions about safe medicine use and their prescriptions.", "specs": [["Guidance", "Pharmacist consultations"], ["Safety", "Use medicines as directed"], ["Coordination", "Support for care teams"]] }
+                ]
+              },
+              {
+                "id": "rehabilitation-physiotherapy",
+                "badge": "Rehabilitation Care",
+                "features": ["Purpose-built therapy spaces", "Individual recovery programs", "Progress-focused clinical support"],
+                "tabs": [
+                  { "label": "Overview", "description": "Rehabilitation services help patients work toward improved movement, strength and everyday independence.", "specs": [["Facility", "Rehabilitation and physiotherapy"], ["Programs", "Individual therapy plans"], ["Focus", "Functional recovery goals"]] },
+                  { "label": "Equipment", "description": "Therapy spaces include equipment to support supervised exercises and progressive rehabilitation.", "specs": [["Space", "Dedicated therapy area"], ["Equipment", "Rehabilitation exercise tools"], ["Support", "Clinician-supervised sessions"]] },
+                  { "label": "Patient care", "description": "Therapists work with patients to set realistic goals and adapt exercises as recovery progresses.", "specs": [["Assessment", "Personalized evaluation"], ["Planning", "Goal-based therapy"], ["Progress", "Regular plan reviews"]] }
+                ]
+              }
+            ],
             "button": {
               "label": "Explore All Facilities",
               "href": "/facilities",
@@ -1290,8 +1593,375 @@
             "breadcrumb": {
               "title": "Our Healthcare Facilities",
               "current": "Facilities",
+              "home": "Home",
               "bgImage": "/img5.webp"
             }
+          }
+        }
+      },
+      "Enquiry": {
+        "variants": {
+          "MedicalEnquiry1": {
+            "breadcrumb": {
+              "title": "Enquiry",
+              "current": "Enquiry",
+              "bgImage": "/img5.webp"
+            },
+            "badge": "ENQUIRY",
+            "title": "We are here to help you",
+            "description": "Have a question about our services or products? Send an enquiry and our team will reply within one business day.",
+            "highlights": [
+              {
+                "id": "quick-response",
+                "title": "Quick Response",
+                "description": "Every enquiry is answered within one business day."
+              },
+              {
+                "id": "trusted-care",
+                "title": "Trusted Care",
+                "description": "Reliable, certified and patient-first support."
+              },
+              {
+                "id": "expert-support",
+                "title": "Expert Support",
+                "description": "Specialists ready to guide you to the right solution."
+              }
+            ],
+            "form": {
+              "heading": "Send Us an Enquiry",
+              "fields": {
+                "fullName": {
+                  "label": "Full Name",
+                  "placeholder": "Your name",
+                  "required": true
+                },
+                "email": {
+                  "label": "Email",
+                  "placeholder": "you@email.com",
+                  "required": true
+                },
+                "phone": {
+                  "label": "Phone",
+                  "placeholder": "+1",
+                  "required": true
+                },
+                "service": {
+                  "label": "Service",
+                  "placeholder": "Select a service",
+                  "options": [
+                    "Diagnostic & Lab Care",
+                    "Cardiology Consultation",
+                    "Preventive Health Checkup",
+                    "Medical Equipment & Products",
+                    "General Healthcare Enquiry"
+                  ],
+                  "required": true
+                },
+                "message": {
+                  "label": "Message",
+                  "placeholder": "How can we help?",
+                  "required": true
+                }
+              },
+              "agreement": {
+                "prefix": "I agree with the",
+                "termsLabel": "Terms & Conditions",
+                "termsHref": "/terms",
+                "connector": "and",
+                "privacyLabel": "Privacy Policy",
+                "privacyHref": "/privacy-policy"
+              },
+              "submitLabel": "Submit Enquiry",
+              "successMessage": "Thank you! Your enquiry has been received. Our team will respond within one business day.",
+              "agreementError": "Please agree to the Terms & Conditions and Privacy Policy."
+            }
+          }
+        }
+      },
+      "Career": {
+        "variants": {
+          "MedicalCareer1": {
+            "breadcrumb": {
+              "title": "Career",
+              "current": "Career",
+              "home": "Home",
+              "bgImage": "/img5.webp"
+            },
+            "badge": "OPEN POSITIONS",
+            "title": "Find your role",
+            "emptyState": {
+              "messagePrefix": "No open roles in",
+              "messageSuffix": "right now.",
+              "resetLabel": "Show All Positions"
+            },
+            "detailLabels": {
+              "overview": "Overview",
+              "responsibilities": "Key responsibilities",
+              "requirements": "Requirements",
+              "experienceSuffix": " Experience"
+            },
+            "applicationForm": {
+              "title": "Apply for this job",
+              "recipient": "info@medivanta.com",
+              "fields": {
+                "fullName": { "label": "Full name", "placeholder": "Your name" },
+                "email": { "label": "Email", "placeholder": "you@email.com" },
+                "phone": { "label": "Phone", "placeholder": "+91" }
+              },
+              "resumeLabel": "Upload your resume (PDF, DOC or DOCX)",
+              "coverLetterLabel": "Cover letter",
+              "coverLetterPlaceholder": "Tell us about yourself",
+              "submitLabel": "Submit application",
+              "successMessage": "Your email app should open with the application details. Please attach your resume before sending.",
+              "note": "Submitting opens your email app; attach your selected resume to the message before sending."
+            },
+            "filters": ["All", "Research", "Pharma", "Support"],
+            "jobs": [
+              {
+                "id": "clinical-research-associate",
+                "slug": "career/clinical-research-associate",
+                "category": "Research",
+                "title": "Clinical Research Associate",
+                "location": "Austin, TX",
+                "type": "Full-time",
+                "experience": "3-5 Years",
+                "ctaLabel": "View Job"
+              },
+              {
+                "id": "pharmacist",
+                "slug": "career/pharmacist",
+                "category": "Pharma",
+                "title": "Pharmacist",
+                "location": "Austin, TX",
+                "type": "Full-time",
+                "experience": "1-3 Years",
+                "ctaLabel": "View Job"
+              },
+              {
+                "id": "lab-technician",
+                "slug": "career/lab-technician",
+                "category": "Research",
+                "title": "Lab Technician",
+                "location": "Austin, TX",
+                "type": "Full-time",
+                "experience": "1-2 Years",
+                "ctaLabel": "View Job"
+              },
+              {
+                "id": "quality-analyst",
+                "slug": "career/quality-analyst",
+                "category": "Pharma",
+                "title": "Quality Analyst",
+                "location": "Austin, TX",
+                "type": "Full-time",
+                "experience": "2-4 Years",
+                "ctaLabel": "View Job"
+              },
+              {
+                "id": "customer-care-executive",
+                "slug": "career/customer-care-executive",
+                "category": "Support",
+                "title": "Customer Care Executive",
+                "location": "Austin, TX",
+                "type": "Full-time",
+                "experience": "1-2 Years",
+                "ctaLabel": "View Job"
+              },
+              {
+                "id": "medical-representative",
+                "slug": "career/medical-representative",
+                "category": "Pharma",
+                "title": "Medical Representative",
+                "location": "Austin, TX",
+                "type": "Full-time",
+                "experience": "2-3 Years",
+                "ctaLabel": "View Job"
+              }
+            ],
+            "details": [
+              {
+                "id": "clinical-research-associate",
+                "overview": "Join our research team to run clinical studies that bring safe, effective medicines to patients faster.",
+                "responsibilities": ["Monitor clinical trial sites and ensure protocol compliance.", "Prepare and review study documentation and reports.", "Coordinate with investigators and internal teams."],
+                "requirements": ["Degree in life sciences, pharmacy or a related field.", "3-5 years of clinical research experience.", "Strong communication and analytical skills."]
+              },
+              {
+                "id": "pharmacist",
+                "overview": "Support safe, informed medicine use by providing accurate dispensing and thoughtful guidance to patients and care teams.",
+                "responsibilities": ["Review prescriptions and dispense medicines accurately.", "Advise patients on safe use, storage and possible interactions.", "Maintain pharmacy records and support inventory quality."],
+                "requirements": ["Degree in Pharmacy and current professional registration.", "1-3 years of pharmacy experience.", "Strong attention to detail and patient communication."]
+              },
+              {
+                "id": "lab-technician",
+                "overview": "Help deliver dependable diagnostic results by preparing samples and supporting daily laboratory testing workflows.",
+                "responsibilities": ["Receive, label and prepare patient samples carefully.", "Operate laboratory equipment according to procedures.", "Record results and maintain a clean, organized work area."],
+                "requirements": ["Diploma or degree in medical laboratory technology.", "1-2 years of laboratory experience preferred.", "Careful documentation and quality-control habits."]
+              },
+              {
+                "id": "quality-analyst",
+                "overview": "Help maintain high product and process standards through careful analysis, documentation and continuous improvement.",
+                "responsibilities": ["Review quality records and identify process deviations.", "Support audits, investigations and corrective actions.", "Prepare clear reports for internal quality reviews."],
+                "requirements": ["Degree in pharmacy, chemistry or a related discipline.", "2-4 years of quality or regulated-industry experience.", "Strong analytical and documentation skills."]
+              },
+              {
+                "id": "customer-care-executive",
+                "overview": "Make every interaction helpful by guiding patients to the right information, services and next steps.",
+                "responsibilities": ["Respond to patient questions by phone and email.", "Coordinate appointments and route enquiries to the right team.", "Maintain accurate interaction records and follow up promptly."],
+                "requirements": ["Excellent spoken and written communication.", "1-2 years of customer support experience.", "Empathetic, organized and comfortable using digital tools."]
+              },
+              {
+                "id": "medical-representative",
+                "overview": "Build trusted professional relationships and share clear, accurate information about our healthcare products and services.",
+                "responsibilities": ["Develop professional relationships across an assigned territory.", "Present product information accurately and responsibly.", "Plan visits and report market feedback to internal teams."],
+                "requirements": ["Degree in life sciences, pharmacy or a related field.", "2-3 years of medical sales experience preferred.", "Strong presentation, planning and relationship-building skills."]
+              }
+            ]
+          }
+        }
+      },
+      "ThankYou": {
+        "variants": {
+          "MedicalThankYou1": {
+            "title": "Thank You!",
+            "description": "Your enquiry has been received. Our care team will contact you within one business day.",
+            "primaryButton": {
+              "label": "Back to Home",
+              "href": "/"
+            },
+            "secondaryButton": {
+              "label": "Explore Services",
+              "href": "/service"
+            }
+          }
+        }
+      },
+      "Legal": {
+        "variants": {
+          "Privacy": {
+            "breadcrumb": {
+              "title": "Privacy Policy",
+              "current": "Privacy Policy",
+              "bgImage": "/img5.webp"
+            },
+            "badge": "LEGAL",
+            "title": "Privacy Policy",
+            "description": "Your trust matters to us. This policy explains what information MediVanta collects, how we use it, and the choices you have over your personal data.",
+            "lastUpdated": "Last updated: December 2026",
+            "contactLabel": "Questions about your data?",
+            "contactButton": {
+              "label": "Contact Us",
+              "href": "/contact-us"
+            },
+            "sections": [
+              {
+                "id": "information-we-collect",
+                "title": "Information We Collect",
+                "description": "We collect the details you share through enquiry forms, appointments and newsletters, including your name, email, phone number and health concerns."
+              },
+              {
+                "id": "how-we-use-your-data",
+                "title": "How We Use Your Data",
+                "description": "Your information helps us respond to enquiries, schedule care, improve our services and send updates you have asked to receive."
+              },
+              {
+                "id": "cookies-and-tracking",
+                "title": "Cookies & Tracking",
+                "description": "We use essential and analytics cookies to keep the site secure, remember preferences and understand how visitors use our pages."
+              },
+              {
+                "id": "sharing-your-information",
+                "title": "Sharing Your Information",
+                "description": "We never sell your data. We share it only with trusted clinical and service partners who help us deliver your care."
+              },
+              {
+                "id": "data-security",
+                "title": "Data Security",
+                "description": "We apply encryption, access controls and regular reviews to protect your records against loss, misuse and unauthorised access."
+              },
+              {
+                "id": "your-privacy-rights",
+                "title": "Your Privacy Rights",
+                "description": "You may access, correct or delete your personal data, or opt out of marketing, by contacting our privacy team at any time."
+              },
+              {
+                "id": "data-retention",
+                "title": "Data Retention",
+                "description": "We keep personal records only as long as needed for care, legal and regulatory purposes, then securely delete or anonymise them."
+              },
+              {
+                "id": "childrens-privacy",
+                "title": "Children's Privacy",
+                "description": "Our services are not directed to children under 13, and we do not knowingly collect their data without guardian consent."
+              },
+              {
+                "id": "policy-updates",
+                "title": "Policy Updates",
+                "description": "We may update this policy to reflect new practices; changes will be posted here with a revised last updated date."
+              }
+            ]
+          },
+          "Terms": {
+            "breadcrumb": {
+              "title": "Terms & Conditions",
+              "current": "Terms & Conditions",
+              "bgImage": "/img5.webp"
+            },
+            "badge": "LEGAL",
+            "title": "Terms & Conditions",
+            "description": "Please read these terms carefully. They explain the rules for using the MediVanta website and services, and the rights and responsibilities of every visitor.",
+            "lastUpdated": "Last updated: December 2026",
+            "contactLabel": "Need help with these terms?",
+            "contactButton": {
+              "label": "Contact Us",
+              "href": "/contact-us"
+            },
+            "sections": [
+              {
+                "id": "acceptance-of-terms",
+                "title": "Acceptance of Terms",
+                "description": "By using this website or our services, you agree to these terms. If you disagree, please discontinue use of the site."
+              },
+              {
+                "id": "use-of-our-services",
+                "title": "Use of Our Services",
+                "description": "Our content and services are provided for personal, lawful healthcare information and must not be misused or misrepresented."
+              },
+              {
+                "id": "medical-disclaimer",
+                "title": "Medical Disclaimer",
+                "description": "Information here is for general guidance only and is not a substitute for professional medical advice, diagnosis or treatment."
+              },
+              {
+                "id": "appointments-and-payments",
+                "title": "Appointments & Payments",
+                "description": "Bookings are subject to availability, and fees, cancellations and refunds follow the policy shared at the time of appointment."
+              },
+              {
+                "id": "intellectual-property",
+                "title": "Intellectual Property",
+                "description": "All logos, text, images and designs on this site belong to MediVanta and may not be copied or reused without permission."
+              },
+              {
+                "id": "user-responsibilities",
+                "title": "User Responsibilities",
+                "description": "You agree to provide accurate information and to use the site in a way that does not harm others or disrupt our services."
+              },
+              {
+                "id": "limitation-of-liability",
+                "title": "Limitation of Liability",
+                "description": "We are not liable for indirect losses arising from use of the site, to the fullest extent permitted by applicable law."
+              },
+              {
+                "id": "third-party-links",
+                "title": "Third-Party Links",
+                "description": "Links to external websites are provided for convenience; we do not control and are not responsible for their content or policies."
+              },
+              {
+                "id": "changes-to-terms",
+                "title": "Changes to Terms",
+                "description": "We may update these terms from time to time, and continued use of the site means you accept the revised terms."
+              }
+            ]
           }
         }
       }

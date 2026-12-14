@@ -29,7 +29,7 @@ export default function ContactSection() {
     const body = `Name: ${name}\nEmail: ${email}\nSubject: ${subject}\n\n${message}`;
 
     window.location.href = `mailto:${data.form.recipient}?subject=${encodeURIComponent(
-      `${subject} - Website inquiry`,
+      `${subject}${data.form.subjectSuffix}`,
     )}&body=${encodeURIComponent(body)}`;
   };
 
@@ -43,7 +43,7 @@ export default function ContactSection() {
           <ScrollReveal direction="up" className="w-full min-w-0">
             <div className="flex w-full min-w-0 flex-col justify-start">
               <span className="inline-flex w-fit rounded-full border border-[#BBD3FF] bg-[#E6EFFF] px-4 py-1.5 text-[12px] font-semibold tracking-wide text-[#1D6BFF] sm:text-[13px]">
-                Contact Us
+                {data.badge}
               </span>
               <h2 className="mt-3.5 break-words text-[26px] font-extrabold leading-[1.18] tracking-tight text-[#0B2A6F] sm:mt-4 sm:text-[36px] lg:text-[40px]">
                 {data.title}

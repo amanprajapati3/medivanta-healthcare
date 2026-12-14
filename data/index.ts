@@ -45,6 +45,10 @@ export type MedicalCtaBannerData =
   typeof siteData.MedicalIndustries.sections.CtaBanner.variants.MedicalCtaBanner1;
 export type MedicalMissionVisionData =
   typeof siteData.MedicalIndustries.sections.MissionVision.variants.MedicalMissionVision1;
+export type MedicalEnquiryData = typeof sec.Enquiry.variants.MedicalEnquiry1;
+export type MedicalCareerData = typeof sec.Career.variants.MedicalCareer1;
+export type MedicalThankYouData = typeof sec.ThankYou.variants.MedicalThankYou1;
+export type MedicalLegalData = typeof sec.Legal.variants.Privacy;
 
 const sec = siteData.MedicalIndustries.sections;
 
@@ -66,6 +70,11 @@ export const site = {
   blog: sec.Blog.variants.MedicalBlog1,
   ctaBanner: sec.CtaBanner.variants.MedicalCtaBanner1,
   missionVision: sec.MissionVision.variants.MedicalMissionVision1,
+  enquiry: sec.Enquiry.variants.MedicalEnquiry1,
+  career: sec.Career.variants.MedicalCareer1,
+  thankYou: sec.ThankYou.variants.MedicalThankYou1,
+  privacy: sec.Legal.variants.Privacy,
+  terms: sec.Legal.variants.Terms,
 };
 
 export default siteData;

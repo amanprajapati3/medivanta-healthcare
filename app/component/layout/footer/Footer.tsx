@@ -29,10 +29,10 @@ export default function Footer() {
         <div className="grid grid-cols-1 gap-10 md:grid-cols-2 lg:grid-cols-[1.45fr_1.8fr_1.45fr] lg:gap-8">
           {/* Brand + Tagline + Social Icons */}
           <div>
-            <Link href="/" aria-label="MediVanta" className="inline-block">
+            <Link href="/" aria-label={data.siteName} className="inline-block">
               <Image
                 src={data.logoImage}
-                alt="MediVanta"
+                alt={data.siteName}
                 width={200}
                 height={50}
                 className="h-11 w-auto sm:h-12"

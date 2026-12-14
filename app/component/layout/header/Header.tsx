@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import React, { useEffect, useState } from "react";
 import Image from "next/image";
@@ -126,7 +126,7 @@ export default function Header() {
           <button
             type="button"
             onClick={() => setOpen(true)}
-            aria-label="Open menu"
+            aria-label={siteInfo.ariaLabels.openMenu}
             aria-expanded={open}
             aria-controls="mobile-drawer"
             className="flex h-11 w-11 items-center justify-center rounded-full text-white transition hover:bg-white/10 lg:hidden"
@@ -137,7 +137,7 @@ export default function Header() {
           <Logo siteName={siteInfo.siteName} src={siteInfo.logo.light} />
 
           <nav
-            aria-label="Main navigation"
+            aria-label={siteInfo.ariaLabels.mainNav}
             className="ml-auto mr-auto hidden items-center gap-8 lg:flex xl:gap-10"
           >
             {nav.map((item) => {
@@ -216,7 +216,7 @@ export default function Header() {
           <div className="ml-auto flex items-center gap-3 lg:ml-0 lg:gap-5">
             <Link
               href={siteInfo.ctaButton.href}
-              className="hidden items-center rounded-full bg-white px-2 py-2 text-[11px] font-semibold text-[#0B2A6F] shadow-lg transition hover:bg-[#E6EFFF] sm:inline-flex sm:h-[50px] sm:gap-2.5 sm:px-6 sm:text-[15px]"
+              className="h-[52px] hidden sm:sm:inline-flex items-center gap-2.5 rounded-full bg-[#1D6BFF] px-7 text-[16px] font-semibold text-white shadow-[0_10px_30px_rgba(29,107,255,0.45)] transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#0F58E6]"
             >
               {siteInfo.ctaButton.label}
               <ArrowRight className="hidden h-4 w-4 sm:block" />
@@ -242,7 +242,7 @@ export default function Header() {
           id="mobile-drawer"
           role="dialog"
           aria-modal="true"
-          aria-label="Menu"
+          aria-label={siteInfo.ariaLabels.mobileNav}
           className={`absolute left-0 top-0 flex h-full w-[310px] max-w-[85%] flex-col bg-[#0B2A6F] shadow-2xl transition-transform duration-300 ease-out ${
             open ? "translate-x-0" : "-translate-x-full"
           }`}
@@ -252,7 +252,7 @@ export default function Header() {
             <button
               type="button"
               onClick={closeMenu}
-              aria-label="Close menu"
+              aria-label={siteInfo.ariaLabels.closeMenu}
               className="flex h-10 w-10 items-center justify-center rounded-full text-white transition hover:bg-white/10"
             >
               <X className="h-6 w-6" />
@@ -284,7 +284,6 @@ export default function Header() {
                     }`}
                   >
                     {item.label}
-                    <ArrowRight className="h-4 w-4 opacity-60" />
                   </Link>
                 );
               }
@@ -338,7 +337,6 @@ export default function Header() {
                               }`}
                             >
                               <span>{child.label}</span>
-                              <ArrowRight className="h-3.5 w-3.5 opacity-70" />
                             </Link>
                           );
                         })}

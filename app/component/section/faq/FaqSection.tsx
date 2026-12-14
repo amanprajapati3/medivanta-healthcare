@@ -121,7 +121,7 @@ export default function FaqSection() {
             <div className="group relative h-full min-h-[260px] w-full overflow-hidden rounded-[24px] bg-[#EAF2FF] shadow-[0_18px_40px_rgba(11,42,111,0.13)]">
               <Image
                 src={data.image}
-                alt="Healthcare products and pharmacy services"
+                alt={data.imageAlt}
                 fill
                 sizes="(max-width: 768px) 100vw, 40vw"
                 className="object-cover transition-transform duration-700 group-hover:scale-105"

@@ -41,7 +41,7 @@ function MedicalButton({
   return (
     <Link
       href={href}
-      className={`inline-flex h-[52px] items-center gap-2.5 rounded-full bg-[#0B2A6F] px-7 text-[16px] font-semibold text-white shadow-[0_10px_30px_rgba(11,42,111,0.35)] transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#1D6BFF] ${className}`}
+      className={`inline-flex h-[52px] items-center gap-2.5 rounded-full bg-[#1D6BFF] px-7 text-[16px] font-semibold text-white shadow-[0_10px_30px_rgba(29,107,255,0.45)] transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#0F58E6] ${className}`}
     >
       {label}
       <ArrowRight className="h-4 w-4" />
