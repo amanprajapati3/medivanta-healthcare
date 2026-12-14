@@ -204,7 +204,7 @@ export default function Facilities({
 
                     {/* Bottom action */}
                     <div className="mt-1 flex items-center justify-between border-t border-[#EAF0F8] pt-4">
-                      <span className="text-[15px] font-bold tracking-wide text-[#0B2A6F] transition-colors duration-300 group-hover/card:text-[#1D6BFF]">
+                      <span className="font-heading text-[15px] font-bold tracking-wide text-[#0B2A6F] transition-colors duration-300 group-hover/card:text-[#1D6BFF]">
                         {data.exploreLabel}
                       </span>
 
@@ -318,7 +318,7 @@ export default function Facilities({
                       </span>
                     )}
                   </span>
-                  <span className="text-[15px]  min-h-[60px] font-bold leading-snug text-[#0B2A6F]">
+                    <span className="font-heading text-[15px]  min-h-[60px] font-bold leading-snug text-[#0B2A6F]">
                     {cat.title}
                   </span>
                 </Link>

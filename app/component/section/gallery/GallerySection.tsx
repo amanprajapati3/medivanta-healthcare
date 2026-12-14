@@ -175,7 +175,7 @@ export default function GallerySection() {
                 />
                 <span className="absolute inset-0 bg-gradient-to-t from-[#061846]/65 via-[#061846]/5 to-transparent opacity-60 transition-opacity duration-300 group-hover:opacity-90" />
                 <span className="absolute bottom-3 left-3 right-3 flex items-end justify-between gap-2 text-white">
-                  <span className="text-[13px] font-semibold leading-snug">
+                  <span className="font-heading text-[13px] font-semibold leading-snug">
                     {image.alt}
                   </span>
                   <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-white/20 text-white opacity-0 backdrop-blur transition-all duration-300 group-hover:scale-100 group-hover:opacity-100">
@@ -234,7 +234,7 @@ export default function GallerySection() {
                 />
                 <span className="absolute inset-0 bg-gradient-to-t from-[#061846]/65 via-[#061846]/5 to-transparent opacity-60 transition-opacity duration-300 group-hover:opacity-90" />
                 <span className="absolute bottom-3 left-3 right-3 flex items-end justify-between gap-2 text-white sm:bottom-4 sm:left-4">
-                  <span className="text-[12px] font-semibold leading-snug sm:text-[14px]">
+                  <span className="font-heading text-[12px] font-semibold leading-snug sm:text-[14px]">
                     {image.alt}
                   </span>
                   <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-white/20 text-white opacity-0 backdrop-blur transition-all duration-300 group-hover:scale-100 group-hover:opacity-100">

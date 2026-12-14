@@ -146,7 +146,7 @@ export default function ResearchPageContent() {
                       className="h-7 w-7 transition-transform duration-300 ease-out group-hover:scale-105 sm:h-8 sm:w-8"
                     />
                   </span>
-                  <p className="mt-2.5 max-w-[135px] text-[13.5px] font-semibold leading-snug text-[#0B2A6F] transition-colors duration-300 group-hover:text-[#1767E8] sm:text-[14px]">
+                  <p className="mt-2.5 max-w-[135px] font-heading text-[13.5px] font-semibold leading-snug text-[#0B2A6F] transition-colors duration-300 group-hover:text-[#1767E8] sm:text-[14px]">
                     {step.label}
                   </p>
                 </div>

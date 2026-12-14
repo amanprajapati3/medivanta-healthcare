@@ -112,7 +112,7 @@ export default function About({ showButton = true }: { showButton?: boolean }) {
                     <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-[#E6EFFF] text-[#1D6BFF] transition-all duration-300 group-hover/item:scale-105 group-hover/item:bg-[#1D6BFF] group-hover/item:text-white">
                       <MedicalIcon name={item.icon} className="h-6 w-6" />
                     </span>
-                    <span className="text-[14.5px] font-semibold leading-snug text-[#0B2A6F] transition-colors duration-300 group-hover/item:text-[#1D6BFF] sm:text-[15px]">
+                    <span className="font-heading text-[14.5px] font-semibold leading-snug text-[#0B2A6F] transition-colors duration-300 group-hover/item:text-[#1D6BFF] sm:text-[15px]">
                       {item.title}
                     </span>
                   </li>
@@ -152,7 +152,7 @@ export default function About({ showButton = true }: { showButton?: boolean }) {
                 />
               </div>
               <div className="flex flex-col">
-                <span className="text-[16px] font-bold leading-tight text-[#0B2A6F]">
+                <span className="font-heading text-[16px] font-bold leading-tight text-[#0B2A6F]">
                   {data.floatingBadge.title}
                 </span>
                 <span className="text-[14px] text-slate-500">

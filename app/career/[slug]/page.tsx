@@ -2,6 +2,8 @@ import { notFound } from "next/navigation";
 import { site } from "@/data";
 import CareerDetail from "../../component/section/details/CareerDetail";
 
+export const instant = false;
+
 export function generateStaticParams() {
   return site.career.jobs.map((job) => ({
     slug: job.slug.split("/").pop() ?? job.id,

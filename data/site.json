@@ -58,8 +58,12 @@
                 "component": "PageBanner"
               },
               {
-                "key": "AboutSection",
-                "component": "AboutSection"
+                "key": "AboutPage",
+                "component": "About"
+              },
+              {
+                "key": "Stats",
+                "component": "Stats"
               },
               {
                 "key": "WhyChooseUs",
@@ -78,12 +82,8 @@
                 "component": "PageBanner"
               },
               {
-                "key": "ServiceTitle",
-                "component": "SectionHeader"
-              },
-              {
-                "key": "ServiceGrid",
-                "component": "ScrollReveal"
+                "key": "Service",
+                "component": "Services"
               },
               {
                 "key": "CtaBanner",
@@ -98,12 +98,12 @@
                 "component": "PageBanner"
               },
               {
-                "key": "TeamTitle",
-                "component": "SectionHeader"
+                "key": "Team",
+                "component": "Team"
               },
               {
-                "key": "TeamGrid",
-                "component": "ScrollReveal"
+                "key": "CtaBanner",
+                "component": "CtaBanner"
               }
             ]
           },
@@ -114,12 +114,12 @@
                 "component": "PageBanner"
               },
               {
-                "key": "GalleryTitle",
-                "component": "SectionHeader"
+                "key": "Gallery",
+                "component": "GallerySection"
               },
               {
-                "key": "GalleryGrid",
-                "component": "ScrollReveal"
+                "key": "CtaBanner",
+                "component": "CtaBanner"
               }
             ]
           },
@@ -130,16 +130,12 @@
                 "component": "PageBanner"
               },
               {
-                "key": "ResearchTitle",
-                "component": "SectionHeader"
+                "key": "Research",
+                "component": "Research"
               },
               {
                 "key": "ResearchContent",
-                "component": "ScrollReveal"
-              },
-              {
-                "key": "CtaBanner",
-                "component": "CtaBanner"
+                "component": "ResearchPageContent"
               }
             ]
           },
@@ -150,12 +146,12 @@
                 "component": "PageBanner"
               },
               {
-                "key": "BlogSection",
-                "component": "BlogSection"
+                "key": "Blog",
+                "component": "Blog"
               },
               {
-                "key": "ScrollReveal",
-                "component": "ScrollReveal"
+                "key": "CtaBanner",
+                "component": "CtaBanner"
               }
             ]
           },
@@ -166,12 +162,8 @@
                 "component": "PageBanner"
               },
               {
-                "key": "FaqTitle",
-                "component": "SectionHeader"
-              },
-              {
-                "key": "FaqAccordion",
-                "component": "ScrollReveal"
+                "key": "Faq",
+                "component": "FaqSection"
               },
               {
                 "key": "CtaBanner",
@@ -186,12 +178,8 @@
                 "component": "PageBanner"
               },
               {
-                "key": "ContactTitle",
-                "component": "SectionHeader"
-              },
-              {
-                "key": "ContactContent",
-                "component": "ScrollReveal"
+                "key": "Contact",
+                "component": "ContactSection"
               }
             ]
           },
@@ -202,12 +190,8 @@
                 "component": "PageBanner"
               },
               {
-                "key": "LegalTitle",
-                "component": "SectionHeader"
-              },
-              {
-                "key": "LegalContent",
-                "component": "ScrollReveal"
+                "key": "Legal",
+                "component": "Privacy"
               }
             ]
           },
@@ -218,24 +202,8 @@
                 "component": "PageBanner"
               },
               {
-                "key": "LegalTitle",
-                "component": "SectionHeader"
-              },
-              {
-                "key": "LegalContent",
-                "component": "ScrollReveal"
-              }
-            ]
-          },
-          "sitemap": {
-            "components": [
-              {
-                "key": "PageBanner",
-                "component": "PageBanner"
-              },
-              {
-                "key": "SitemapGrid",
-                "component": "ScrollReveal"
+                "key": "Legal",
+                "component": "Terms"
               }
             ]
           },
@@ -246,16 +214,132 @@
                 "component": "PageBanner"
               },
               {
-                "key": "FacilitiesTitle",
-                "component": "SectionHeader"
-              },
-              {
-                "key": "FacilitiesGrid",
-                "component": "ScrollReveal"
+                "key": "Facilities",
+                "component": "Facilities"
               },
               {
                 "key": "CtaBanner",
                 "component": "CtaBanner"
+              }
+            ]
+          },
+          "choose": {
+            "components": [
+              {
+                "key": "PageBanner",
+                "component": "PageBanner"
+              },
+              {
+                "key": "WhyChooseUs",
+                "component": "Choose"
+              },
+              {
+                "key": "CtaBanner",
+                "component": "CtaBanner"
+              }
+            ]
+          },
+          "mission": {
+            "components": [
+              {
+                "key": "PageBanner",
+                "component": "PageBanner"
+              },
+              {
+                "key": "MissionVision",
+                "component": "MissionVision"
+              },
+              {
+                "key": "CtaBanner",
+                "component": "CtaBanner"
+              }
+            ]
+          },
+          "career": {
+            "components": [
+              {
+                "key": "PageBanner",
+                "component": "PageBanner"
+              },
+              {
+                "key": "Career",
+                "component": "Career"
+              }
+            ]
+          },
+          "enquiry": {
+            "components": [
+              {
+                "key": "PageBanner",
+                "component": "PageBanner"
+              },
+              {
+                "key": "Enquiry",
+                "component": "Enquiry"
+              },
+              {
+                "key": "CtaBanner",
+                "component": "CtaBanner"
+              }
+            ]
+          },
+          "testimonial": {
+            "components": [
+              {
+                "key": "PageBanner",
+                "component": "PageBanner"
+              },
+              {
+                "key": "Testimonial",
+                "component": "Testimonial"
+              },
+              {
+                "key": "CtaBanner",
+                "component": "CtaBanner"
+              }
+            ]
+          },
+          "thankyou": {
+            "components": [
+              {
+                "key": "ThankYou",
+                "component": "ThankYou"
+              }
+            ]
+          },
+          "blogs/[slug]": {
+            "components": [
+              {
+                "key": "BlogDetail",
+                "component": "BlogDetail"
+              }
+            ]
+          },
+          "career/[slug]": {
+            "components": [
+              {
+                "key": "CareerDetail",
+                "component": "CareerDetail"
+              }
+            ]
+          },
+          "service/[slug]": {
+            "components": [
+              {
+                "key": "ServiceDetail",
+                "component": "ServiceDetail"
+              }
+            ]
+          },
+          "facilities/[slug]": {
+            "components": [
+              {
+                "key": "PageBanner",
+                "component": "PageBanner"
+              },
+              {
+                "key": "FacilityDetail",
+                "component": "FacilityDetail"
               }
             ]
           }
@@ -383,17 +467,17 @@
               "title": "Contact Us",
               "address": {
                 "icon": "map-pin",
-                "value": "123 Healthcare Avenue, New Delhi, India"
+                "value": "123 Pipe Street, New York, USA"
               },
               "phone": {
                 "icon": "phone",
-                "value": "+91 98765 43210",
-                "href": "tel:+919876543210"
+                "value": "+1 0000 0000",
+                "href": "tel:+1 0000 0000"
               },
               "email": {
                 "icon": "mail",
-                "value": "info@medivanta.com",
-                "href": "mailto:info@medivanta.com"
+                "value": "info@example.com",
+                "href": "mailto:info@example.com"
               }
             },
             "socialTitle": "Follow Us",
@@ -549,13 +633,13 @@
               "bgImage": "/img5.webp"
             },
             "mission": {
-              "eyebrow": "ABOUT US",
+              "eyebrow": "ABOUT OUR MISSION",
               "title": "Our Mission",
               "description": "At MediVanta, our mission is to deliver compassionate, accessible and high-quality healthcare through patient-centered services, modern medical practices and a dedicated team of healthcare professionals. We strive to make every patient feel valued, supported and cared for at every step of their health journey.",
               "image": "/img8.webp",
               "imageAlt": "Healthcare professionals providing compassionate medical care",
               "buttonText": "LEARN MORE",
-              "buttonLink": "/about-us",
+              "buttonLink": "/mission",
               "icon": "heart-pulse"
             },
             "vision": {
@@ -737,8 +821,8 @@
               "allServicesTitle": "All Services",
               "contactCard": {
                 "title": "Contact Us",
-                "phoneLabel": "+91 98765 43210",
-                "phoneHref": "tel:+919876543210",
+                "phoneLabel": "+1 0000 0000",
+                "phoneHref": "tel:+1 0000 0000",
                 "description": "We are here to help you choose the right care."
               },
               "adviceCard": {
@@ -1006,23 +1090,23 @@
               {
                 "icon": "phone",
                 "title": "Call Us",
-                "value": "+91 98765 43210",
+                "value": "+1 0000 0000",
                 "detail": "Mon - Sat, 9AM - 6PM",
-                "href": "tel:+919876543210"
+                "href": "tel:+1 0000 0000"
               },
               {
                 "icon": "mail",
                 "title": "Email Us",
-                "value": "info@medivanta.com",
+                "value": "info@example.com",
                 "detail": "We reply within 24hrs",
-                "href": "mailto:info@medivanta.com"
+                "href": "mailto:info@example.com"
               },
               {
                 "icon": "map-pin",
                 "title": "Visit Us",
-                "value": "123 Healthcare Avenue, New Delhi, India",
-                "detail": "New Delhi, India",
-                "href": "https://maps.google.com/?q=123%20Healthcare%20Avenue%2C%20New%20Delhi%2C%20India"
+                "value": "123 Pipe Street, New York, USA",
+                "detail": "New York, USA",
+                "href": "https://maps.google.com/?q=350+Fifth+Avenue,+New+York,+NY+10118,+USA"
               }
             ],
             "form": {
@@ -1706,7 +1790,7 @@
               "fields": {
                 "fullName": { "label": "Full name", "placeholder": "Your name" },
                 "email": { "label": "Email", "placeholder": "you@email.com" },
-                "phone": { "label": "Phone", "placeholder": "+91" }
+                "phone": { "label": "Phone", "placeholder": "+1" }
               },
               "resumeLabel": "Upload your resume (PDF, DOC or DOCX)",
               "coverLetterLabel": "Cover letter",

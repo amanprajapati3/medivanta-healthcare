@@ -110,7 +110,7 @@ export default function Choose({ showButton = true }: { showButton?: boolean }) 
                   <div className="flex h-12 w-12 items-center justify-center rounded-xl border border-[#C9DAFB] bg-[#F3F8FF] text-[#2F6BFF] transition-all duration-300 group-hover:scale-110 group-hover:border-[#1D6BFF] group-hover:bg-[#1D6BFF] group-hover:text-white">
                     <MedicalIcon name={feature.icon} className="h-6 w-6" />
                   </div>
-                  <span className="mt-3 text-[15px] font-semibold leading-snug text-[#0B2A6F]">
+                  <span className="mt-3 font-heading text-[15px] font-semibold leading-snug text-[#0B2A6F]">
                     {feature.title}
                   </span>
                 </div>

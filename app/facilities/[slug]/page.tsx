@@ -3,6 +3,8 @@ import { site } from "@/data";
 import Breadcrumb from "../../component/common/Breadcrumb";
 import FacilityDetail from "../../component/section/details/FacilityDetail";
 
+export const instant = false;
+
 export function generateStaticParams() {
   return site.facilities.categories.map((facility) => ({
     slug: facility.slug.replace(/^.*\//, ""),

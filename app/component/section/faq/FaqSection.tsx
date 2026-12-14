@@ -70,7 +70,7 @@ export default function FaqSection() {
                         }`}
                       />
                       <span
-                        className={`flex-1 text-[14px] font-bold transition-colors duration-300 sm:text-[15px] ${
+                        className={`flex-1 font-heading text-[14px] font-bold transition-colors duration-300 sm:text-[15px] ${
                           isOpen ? "text-white" : "text-[#153365]"
                         }`}
                       >

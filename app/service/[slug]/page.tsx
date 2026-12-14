@@ -2,6 +2,8 @@ import { notFound } from "next/navigation";
 import { site } from "@/data";
 import ServiceDetail from "../../component/section/details/ServiceDetail";
 
+export const instant = false;
+
 export function generateStaticParams() {
   return site.service.services.map((service) => ({
     slug: service.slug.replace(/^\/+/, ""),

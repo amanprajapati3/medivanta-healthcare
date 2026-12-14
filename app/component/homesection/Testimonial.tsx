@@ -177,7 +177,7 @@ export default function Testimonial({
                           className="h-[52px] w-[52px] rounded-full object-cover ring-2 ring-[#DCE9FF]"
                         />
                         <div className="flex flex-col">
-                          <span className="text-[16px] font-bold text-[#0B2A6F]">
+                          <span className="font-heading text-[16px] font-bold text-[#0B2A6F]">
                             {t.name}
                           </span>
                           <span className="text-[14px] text-slate-500">
