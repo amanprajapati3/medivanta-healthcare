@@ -1,8 +1,6 @@
-
-"use client";
+﻿"use client";
 import Image from "next/image";
-import Link from "next/link";
-import { ArrowRight } from "lucide-react";
+import { CheckCircle2 } from "lucide-react";
 import { MedicalMissionVisionData, SectionProps, site } from "@/data";
 import ScrollReveal from "../../common/ScrollReveal";
 
@@ -18,7 +16,7 @@ export default function MissionVision({
       id="mission-vision"
       className={`relative w-full overflow-hidden bg-white py-8 md:py-12 ${className}`}
     >
-      <div className={`mx-auto max-w-[1300px] space-y-12 px-4 sm:space-y-16 sm:px-6 lg:space-y-20 lg:px-8 ${contentClassName}`}>
+      <div className={`mx-auto max-w-[1300px] space-y-12 px-4 sm:space-y-10 sm:px-6  lg:px-8 ${contentClassName}`}>
 
         {/* Mission */}
         <div className="grid grid-cols-1  gap-9 md:grid-cols-2 md:gap-10 lg:gap-16">
@@ -38,13 +36,21 @@ export default function MissionVision({
                 {content.mission.description}
               </p>
 
-              <Link
-                href={content.mission.buttonLink}
-                className="group mt-7 inline-flex items-center gap-3 rounded-full bg-[#1D6BFF] px-7 py-3.5 text-[13px] font-bold tracking-wide text-white shadow-[0_8px_20px_rgba(242,155,56,0.22)] transition-all duration-300 hover:-translate-y-1 hover:bg-[#102F65] hover:shadow-lg"
-              >
-                {content.mission.buttonText}
-                <ArrowRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
-              </Link>
+              <ul className="mt-2 space-y-0">
+                {content.mission.points.map((point) => (
+                  <li
+                    key={point}
+                    className="group flex items-start gap-3 rounded-xl px-1 py-1 transition-all duration-300 hover:translate-x-1 hover:bg-[#EEF4FF]"
+                  >
+                    <span className=" flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#E6EFFF] text-[#1D6BFF] transition-all duration-300 group-hover:bg-[#1D6BFF] group-hover:text-white group-hover:shadow-[0_6px_14px_rgba(29,107,255,0.28)]">
+                      <CheckCircle2 className="h-5 w-5" />
+                    </span>
+                    <span className="text-[14px] mt-1 leading-[1.75] font-semibold text-slate-600 transition-colors duration-300 group-hover:text-[#102344] sm:text-[15px]">
+                      {point}
+                    </span>
+                  </li>
+                ))}
+              </ul>
             </div>
           </ScrollReveal>
 
@@ -69,7 +75,7 @@ export default function MissionVision({
 
         {/* Vision */}
         <div className="grid grid-cols-1 items-center gap-9 md:grid-cols-2 md:gap-10 lg:gap-16">
-          <ScrollReveal direction="left" distance={35} duration={650}>
+          <ScrollReveal direction="left" distance={35} duration={650} className="order-2 md:order-1">
             <div className="relative mx-auto grid w-full max-w-[530px] grid-cols-2 grid-rows-2 gap-3 sm:gap-4">
 
               {/* First image */}
@@ -110,7 +116,7 @@ export default function MissionVision({
             </div>
           </ScrollReveal>
 
-          <ScrollReveal direction="right" distance={35} duration={650} delay={100}>
+          <ScrollReveal direction="right" distance={35} duration={650} delay={100} className="order-1 md:order-2">
             <div className="max-w-[480px]">
               <span className="text-[12px] font-bold uppercase tracking-[2px] text-[#1D6BFF]">
                 {content.vision.eyebrow}
@@ -126,13 +132,21 @@ export default function MissionVision({
                 {content.vision.description}
               </p>
 
-              <Link
-                href={content.vision.buttonLink}
-                className="group mt-7 inline-flex items-center gap-3 rounded-full bg-[#1D6BFF] px-7 py-3.5 text-[13px] font-bold tracking-wide text-white shadow-[0_8px_20px_rgba(242,155,56,0.22)] transition-all duration-300 hover:-translate-y-1 hover:bg-[#102F65] hover:shadow-lg"
-              >
-                {content.vision.buttonText}
-                <ArrowRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
-              </Link>
+              <ul className="mt-2 space-y-0">
+                {content.vision.points.map((point) => (
+                  <li
+                    key={point}
+                    className="group flex items-start gap-3 rounded-xl px-1 py-1 transition-all duration-300 hover:translate-x-1 hover:bg-[#EEF4FF]"
+                  >
+                    <span className="mt-0.5 flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#E6EFFF] text-[#1D6BFF] transition-all duration-300 group-hover:bg-[#1D6BFF] group-hover:text-white group-hover:shadow-[0_6px_14px_rgba(29,107,255,0.28)]">
+                      <CheckCircle2 className="h-5 w-6" />
+                    </span>
+                    <span className="text-[14px] mt-1 leading-[1.75] text-slate-600 font-semibold transition-colors duration-300 group-hover:text-[#102344] sm:text-[16px]">
+                      {point}
+                    </span>
+                  </li>
+                ))}
+              </ul>
             </div>
           </ScrollReveal>
         </div>

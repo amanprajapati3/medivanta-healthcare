@@ -638,8 +638,12 @@
               "description": "At MediVanta, our mission is to deliver compassionate, accessible and high-quality healthcare through patient-centered services, modern medical practices and a dedicated team of healthcare professionals. We strive to make every patient feel valued, supported and cared for at every step of their health journey.",
               "image": "/img8.webp",
               "imageAlt": "Healthcare professionals providing compassionate medical care",
-              "buttonText": "LEARN MORE",
-              "buttonLink": "/mission",
+              "points": [
+                "Patient-centered care with compassion and respect",
+                "Accessible, reliable healthcare for every individual",
+                "Modern medical practices backed by expert teams",
+                "Support and guidance at every step of the journey"
+              ],
               "icon": "heart-pulse"
             },
             "vision": {
@@ -660,8 +664,12 @@
                   "alt": "Healthcare professional providing patient support"
                 }
               ],
-              "buttonText": "LEARN MORE",
-              "buttonLink": "/about-us",
+              "points": [
+                "Quality healthcare made accessible to all communities",
+                "Advanced treatments driven by innovation and research",
+                "Preventive care that builds healthier futures",
+                "Lasting impact through excellence and compassion"
+              ],
               "icon": "eye"
             }
           }
@@ -854,7 +862,7 @@
             "description": "We combine advanced technology, expertise and a patient-first approach to deliver the best healthcare experience.",
             "button": {
               "label": "Discover More",
-              "href": "/about-us",
+              "href": "/choose",
               "icon": "arrow-right"
             },
             "sideImage": "/img6.webp",
