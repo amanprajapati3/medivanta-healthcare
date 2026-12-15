@@ -181,7 +181,7 @@ export default function Header() {
                     role="menu"
                     className="pointer-events-none invisible absolute left-0 top-full z-50 min-w-[235px] translate-y-2 opacity-0 transition-all duration-200 ease-out group-hover/nav:pointer-events-auto group-hover/nav:visible group-hover/nav:translate-y-0 group-hover/nav:opacity-100 group-focus-within/nav:pointer-events-auto group-focus-within/nav:visible group-focus-within/nav:translate-y-0 group-focus-within/nav:opacity-100"
                   >
-                    <div className="mt-2 overflow-hidden rounded-2xl border border-[#DCE9FF] bg-white p-2 shadow-[0_18px_40px_rgba(11,42,111,0.22)]">
+                    <div className={`mt-2 overflow-y-auto rounded-2xl border border-[#DCE9FF] bg-white p-2 shadow-[0_18px_40px_rgba(11,42,111,0.22)] ${item.children!.length > 5 ? "max-h-[280px]" : ""}`}>
                       {item.children!.map((child) => {
                         const childActive = isPathActive(child.href);
                         return (
@@ -322,7 +322,7 @@ export default function Header() {
                     }`}
                   >
                     <div className="overflow-hidden">
-                      <div className="space-y-1 px-3 pb-3 pt-1">
+                      <div className={`space-y-1 overflow-y-auto px-3 pb-3 pt-1 ${item.children!.length > 5 ? "max-h-[240px]" : ""}`}>
                         {item.children!.map((child) => {
                           const childActive = isPathActive(child.href);
                           return (

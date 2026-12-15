@@ -49,6 +49,8 @@ export type MedicalEnquiryData = typeof sec.Enquiry.variants.MedicalEnquiry1;
 export type MedicalCareerData = typeof sec.Career.variants.MedicalCareer1;
 export type MedicalThankYouData = typeof sec.ThankYou.variants.MedicalThankYou1;
 export type MedicalLegalData = typeof sec.Legal.variants.Privacy;
+export type MedicalAppointmentData =
+  typeof sec.Appointment.variants.MedicalAppointment1;
 
 const sec = siteData.MedicalIndustries.sections;
 
@@ -75,6 +77,7 @@ export const site = {
   thankYou: sec.ThankYou.variants.MedicalThankYou1,
   privacy: sec.Legal.variants.Privacy,
   terms: sec.Legal.variants.Terms,
+  appointment: sec.Appointment.variants.MedicalAppointment1,
 };
 
 export default siteData;

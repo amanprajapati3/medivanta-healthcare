@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight, Check, Clock3, Phone } from "lucide-react";
+import { ArrowRight, Check, Clock3, Phone, Sparkles } from "lucide-react";
 import { site } from "@/data";
 import Breadcrumb from "../../common/Breadcrumb";
 import ScrollReveal from "../../common/ScrollReveal";
@@ -100,6 +100,91 @@ export default function ServiceDetail({
                 </ScrollReveal>
               ))}
             </div>
+
+            {detail.process?.length > 0 && (
+              <>
+                <ScrollReveal direction="up" delay={80} distance={20} duration={500}>
+                  <h3 className="mt-10 text-2xl font-extrabold text-[#0B2A6F]">
+                    {content.processTitle || "How It Works"}
+                  </h3>
+                  <p className="mt-2 max-w-3xl text-base leading-7 text-slate-600">
+                    {content.processDescription}
+                  </p>
+                </ScrollReveal>
+                <div className="mt-5 grid gap-4 sm:grid-cols-2">
+                  {detail.process.map((step, index) => (
+                    <ScrollReveal
+                      key={step.title}
+                      direction="up"
+                      delay={index * 70}
+                      distance={20}
+                      duration={500}
+                    >
+                      <div className="group relative h-full overflow-hidden rounded-2xl border border-[#E3EBF8] bg-white p-5 shadow-[0_8px_24px_rgba(11,42,111,0.06)] transition-all duration-300 hover:-translate-y-1.5 hover:border-[#BBD3FF] hover:shadow-[0_16px_34px_rgba(29,107,255,0.14)]">
+                        <div className="flex items-start gap-4">
+                          <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-[#1D6BFF] text-sm font-extrabold text-white shadow-[0_8px_18px_rgba(29,107,255,0.25)]">
+                            {String(index + 1).padStart(2, "0")}
+                          </span>
+                          <div className="min-w-0">
+                            <h4 className="text-base font-bold text-[#0B2A6F] transition-colors group-hover:text-[#1D6BFF]">
+                              {step.title}
+                            </h4>
+                            <p className="mt-1.5 text-sm leading-6 text-slate-500">
+                              {step.description}
+                            </p>
+                          </div>
+                        </div>
+                      </div>
+                    </ScrollReveal>
+                  ))}
+                </div>
+              </>
+            )}
+
+            {detail.products?.length > 0 && (
+              <>
+                <ScrollReveal direction="up" delay={80} distance={20} duration={500}>
+                  <h3 className="mt-10 text-2xl font-extrabold text-[#0B2A6F]">
+                    {content.productsTitle || "Pharmaceutical Products"}
+                  </h3>
+                  <p className="mt-2 max-w-3xl text-base leading-7 text-slate-600">
+                    {content.productsDescription}
+                  </p>
+                </ScrollReveal>
+                <div className="mt-5 grid gap-4 sm:grid-cols-2">
+                  {detail.products.map((product, index) => (
+                    <ScrollReveal
+                      key={product.name}
+                      direction="up"
+                      delay={index * 70}
+                      distance={20}
+                      duration={500}
+                    >
+                      <div className="group flex h-full gap-4 rounded-2xl border border-[#E3EBF8] bg-white p-5 shadow-[0_8px_24px_rgba(11,42,111,0.06)] transition-all duration-300 hover:-translate-y-1.5 hover:border-[#BBD3FF] hover:shadow-[0_16px_34px_rgba(29,107,255,0.14)]">
+                        <span className="mt-0.5 flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-[#EAF2FF] text-[#1D6BFF] transition-colors duration-300 group-hover:bg-[#1D6BFF] group-hover:text-white">
+                          <Sparkles className="h-5 w-5" />
+                        </span>
+                        <div className="min-w-0">
+                          <div className="flex flex-wrap items-center gap-2">
+                            <h4 className="text-base font-bold text-[#0B2A6F] transition-colors group-hover:text-[#1D6BFF]">
+                              {product.name}
+                            </h4>
+                            {product.tag && (
+                              <span className="rounded-full bg-[#EDF4FF] px-2.5 py-0.5 text-[11px] font-bold uppercase tracking-wide text-[#1D6BFF]">
+                                {product.tag}
+                              </span>
+                            )}
+                          </div>
+                          <p className="mt-1.5 text-sm leading-6 text-slate-500">
+                            {product.description}
+                          </p>
+                        </div>
+                      </div>
+                    </ScrollReveal>
+                  ))}
+                </div>
+              </>
+            )}
           </article>
 
           <aside className="space-y-4 lg:sticky lg:top-24 lg:self-start">

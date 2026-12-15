@@ -15,6 +15,7 @@ export default function TeamPage() {
         bgImage={data.breadcrumb.bgImage}
       />
       <Team />
+      
       <CtaBanner/>
     </>
   );

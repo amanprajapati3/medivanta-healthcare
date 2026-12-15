@@ -63,12 +63,20 @@ export default function CareerDetail({
             <ScrollReveal direction="up" delay={80} distance={20} duration={500}>
               <section className="mt-6">
                 <h3 className="text-lg font-extrabold text-[#0B2A6F]">{site.career.detailLabels.overview}</h3>
-                <p className="mt-2 text-base leading-7 text-slate-600 sm:text-lg">
+                <p className="mt-2 text-base leading-7 text-slate-600 ">
                   {detail.overview}
                 </p>
               </section>
             </ScrollReveal>
-            <ScrollReveal direction="up" delay={140} distance={20} duration={500}>
+            <ScrollReveal direction="up" delay={120} distance={20} duration={500}>
+              <section className="mt-5">
+                <h3 className="text-lg font-extrabold text-[#0B2A6F]">{site.career.detailLabels.description}</h3>
+                <p className="mt-2 text-base leading-7 text-slate-600 ">
+                  {detail.description}
+                </p>
+              </section>
+            </ScrollReveal>
+            <ScrollReveal direction="up" delay={160} distance={20} duration={500}>
               <section className="mt-5">
                 <h3 className="text-lg font-extrabold text-[#0B2A6F]">
                   {site.career.detailLabels.responsibilities}

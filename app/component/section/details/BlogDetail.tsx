@@ -4,6 +4,7 @@ import { ArrowRight, CalendarDays, Clock3, UserRound } from "lucide-react";
 import { site } from "@/data";
 import Breadcrumb from "../../common/Breadcrumb";
 import ScrollReveal from "../../common/ScrollReveal";
+import CtaBanner from "../../common/CtaBanner";
 
 type Post = (typeof site.blog.posts)[number];
 type PostDetails = (typeof site.blog.details)[number];
@@ -134,6 +135,7 @@ export default function BlogDetail({
           </aside>
         </div>
       </main>
+      <CtaBanner/>
     </>
   );
 }

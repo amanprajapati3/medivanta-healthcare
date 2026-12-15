@@ -2,6 +2,7 @@
 import Breadcrumb from "../component/common/Breadcrumb";
 import Choose from "../component/homesection/choose";
 import CtaBanner from "../component/common/CtaBanner";
+import Stats from "../component/homesection/Stats";
 
 export default function ChoosePage() {
   const data = site.whyChooseUs;
@@ -15,6 +16,9 @@ export default function ChoosePage() {
         bgImage={data.breadcrumb.bgImage}
       />
       <Choose showButton={false} />
+      <div className="mt-16">
+        <Stats />
+      </div>      
       <CtaBanner />
     </>
   );

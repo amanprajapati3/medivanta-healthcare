@@ -4,6 +4,7 @@ import About from "../component/homesection/About";
 import CtaBanner from "../component/common/CtaBanner";
 import Stats from "../component/homesection/Stats";
 import Choose from "../component/homesection/choose";
+import Team from "../component/section/team/Team";
 
 export default function AboutUsPage() {
   const data = site.aboutPage;
@@ -21,6 +22,7 @@ export default function AboutUsPage() {
         <Stats />
       </div>
       <Choose showButton={false}/>
+      <Team/>
       <CtaBanner />
     </>
   );

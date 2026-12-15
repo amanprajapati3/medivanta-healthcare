@@ -365,7 +365,7 @@
                 "mobileNav": "Menu"
               },
               "ctaButton": {
-                "label": "Book Appointment",
+                "label": "Contact Us",
                 "href": "/contact-us",
                 "icon": "arrow-right"
               }
@@ -395,7 +395,29 @@
               },
               {
                 "label": "Services",
-                "href": "/service"
+                "href": "/service",
+                "children": [
+                  {
+                    "href": "/service/general-healthcare",
+                    "label": "General Healthcare"
+                  },
+                  {
+                    "href": "/service/pharmaceutical-products",
+                    "label": "Pharmaceutical Products"
+                  },
+                  {
+                    "href": "/service/advanced-research",
+                    "label": "Advanced Research"
+                  },
+                  {
+                    "href": "/service/diagnostics-testing",
+                    "label": "Diagnostics & Testing"
+                  },
+                  {
+                    "href": "/service/emergency-care",
+                    "label": "Emergency Care"
+                  }
+                ]
               },
               {
                 "label": "Facilities",
@@ -424,8 +446,8 @@
                 "title": "Quick Links",
                 "links": [
                   {
-                    "label": "Home",
-                    "href": "/"
+                    "label": "Faq",
+                    "href": "/faq"
                   },
                   {
                     "label": "Testimonial",
@@ -438,27 +460,43 @@
                   {
                     "label": "Gallery",
                     "href": "/gallery"
-                  }
-                ]
-              },
-              {
-                "title": "Resources",
-                "links": [
-                  {
-                    "label": "Career",
-                    "href": "/career"
                   },
                   {
                     "label": "Enquiry",
                     "href": "/enquiry"
                   },
                   {
-                    "label": "Faq",
-                    "href": "/faq"
+                    "label": "Career",
+                    "href": "/career"
+                  }
+                ]
+              },
+              {
+                "title": "Services",
+                "links": [
+                  {
+                    "href": "/service/general-healthcare",
+                    "label": "General Healthcare"
                   },
                   {
-                    "label": "Thank You",
-                    "href": "/thankyou"
+                    "href": "/service/pharmaceutical-products",
+                    "label": "Pharmaceutical Products"
+                  },
+                  {
+                    "href": "/service/advanced-research",
+                    "label": "Advanced Research"
+                  },
+                  {
+                    "href": "/service/diagnostics-testing",
+                    "label": "Diagnostics & Testing"
+                  },
+                  {
+                    "href": "/service/emergency-care",
+                    "label": "Emergency Care"
+                  },
+                  {
+                    "href": "/service/telemedicine",
+                    "label": "Telemedicine"
                   }
                 ]
               }
@@ -467,7 +505,7 @@
               "title": "Contact Us",
               "address": {
                 "icon": "map-pin",
-                "value": "123 Pipe Street, New York, USA"
+                "value": "1234 Pipe Street, New York, USA"
               },
               "phone": {
                 "icon": "phone",
@@ -503,7 +541,7 @@
                 "href": "https://www.youtube.com/"
               }
             ],
-            "copyright": "© 2025 MediVanta. All rights reserved. Powered by",
+            "copyright": "Â© 2025 MediVanta. All rights reserved. Powered by",
             "suffix": "Lestow",
             "href": "https://www.lestow.com",
             "legalLinks": [
@@ -526,11 +564,11 @@
               "badge": "Trusted Healthcare Partner",
               "title": "Live Healthier,",
               "highlightedTitle": "Live Better",
-              "desc": "Quality healthcare, innovative solutions and compassionate care – all under one roof.",
+              "desc": "Quality healthcare, innovative solutions and compassionate care â€“ all under one roof.",
               "buttons": [
                 {
-                  "label": "Get Started",
-                  "href": "/contact-us",
+                  "label": "Book Appointment",
+                  "href": "/appointment",
                   "variant": "primary",
                   "icon": "arrow-right"
                 },
@@ -745,81 +783,513 @@
               {
                 "id": "general-healthcare",
                 "image": "/img1.webp",
-                "highlights": ["Experienced primary-care doctors", "Personalized care plans", "Preventive screenings", "Convenient follow-up visits"],
+                "highlights": [
+                  "Experienced primary-care doctors",
+                  "Personalized care plans",
+                  "Preventive screenings",
+                  "Convenient follow-up visits"
+                ],
                 "offers": [
-                  { "title": "Health check-ups", "description": "Routine assessments tailored to your age, health history and goals." },
-                  { "title": "Consultations", "description": "One-to-one guidance from compassionate healthcare professionals." },
-                  { "title": "Preventive care", "description": "Practical screening and wellness plans to help you stay ahead." }
+                  {
+                    "title": "Health check-ups",
+                    "description": "Routine assessments tailored to your age, health history and goals."
+                  },
+                  {
+                    "title": "Consultations",
+                    "description": "One-to-one guidance from compassionate healthcare professionals."
+                  },
+                  {
+                    "title": "Preventive care",
+                    "description": "Practical screening and wellness plans to help you stay ahead."
+                  }
+                ],
+                "process": [
+                  {
+                    "title": "Book Your Visit",
+                    "description": "Schedule an appointment online or by phone at a time that works best for you."
+                  },
+                  {
+                    "title": "Consultation & Checkup",
+                    "description": "Our doctor listens to your concerns, reviews your history, and performs a thorough assessment."
+                  },
+                  {
+                    "title": "Personalized Care Plan",
+                    "description": "You receive a clear treatment plan with practical guidance tailored to your health needs."
+                  },
+                  {
+                    "title": "Follow-up & Support",
+                    "description": "We stay connected with timely follow-ups to track progress and keep you healthy."
+                  }
+                ],
+                "products": [
+                  {
+                    "name": "Daily Multivitamin Tablets",
+                    "tag": "Wellness",
+                    "description": "Balanced essential vitamins to support everyday health and immunity."
+                  },
+                  {
+                    "name": "Digital Thermometer",
+                    "tag": "Home Care",
+                    "description": "Quick and accurate temperature readings for reliable home monitoring."
+                  },
+                  {
+                    "name": "Pain Relief Gel",
+                    "tag": "Relief",
+                    "description": "Fast-acting topical relief for minor aches, sprains, and muscle pain."
+                  },
+                  {
+                    "name": "Immunity Booster Syrup",
+                    "tag": "Immunity",
+                    "description": "Nutrient-rich formula that helps strengthen the body’s natural defenses."
+                  }
                 ]
               },
               {
                 "id": "pharmaceutical-products",
                 "image": "/img2.webp",
-                "highlights": ["Quality-assured medicines", "Carefully selected suppliers", "Clear product guidance", "Reliable access to essentials"],
+                "highlights": [
+                  "Quality-assured medicines",
+                  "Carefully selected suppliers",
+                  "Clear product guidance",
+                  "Reliable access to essentials"
+                ],
                 "offers": [
-                  { "title": "Prescription support", "description": "Help understanding prescriptions and accessing the medicines you need." },
-                  { "title": "Quality products", "description": "Products sourced with patient safety and quality standards in mind." },
-                  { "title": "Medication guidance", "description": "Clear information to help you use medicines as directed by your clinician." }
+                  {
+                    "title": "Prescription support",
+                    "description": "Help understanding prescriptions and accessing the medicines you need."
+                  },
+                  {
+                    "title": "Quality products",
+                    "description": "Products sourced with patient safety and quality standards in mind."
+                  },
+                  {
+                    "title": "Medication guidance",
+                    "description": "Clear information to help you use medicines as directed by your clinician."
+                  }
+                ],
+                "process": [
+                  {
+                    "title": "Share Your Requirement",
+                    "description": "Bring your prescription or tell us the product you need assistance with."
+                  },
+                  {
+                    "title": "Product Verification",
+                    "description": "Our pharmacists verify authenticity, dosage, and suitability for your needs."
+                  },
+                  {
+                    "title": "Safe Dispensing",
+                    "description": "Medicines are packed safely with clear usage and storage instructions."
+                  },
+                  {
+                    "title": "After-Care Guidance",
+                    "description": "Get friendly guidance on usage, refills, and safe medication practices."
+                  }
+                ],
+                "products": [
+                  {
+                    "name": "Antibiotic Capsules",
+                    "tag": "Prescription",
+                    "description": "Quality-assured antibiotics dispensed responsibly against valid prescriptions."
+                  },
+                  {
+                    "name": "Cough & Cold Syrup",
+                    "tag": "OTC",
+                    "description": "Soothing relief for common cough, cold, and throat irritation symptoms."
+                  },
+                  {
+                    "name": "Antiseptic Solution",
+                    "tag": "First Aid",
+                    "description": "Trusted antiseptic for wound cleaning and everyday first-aid protection."
+                  },
+                  {
+                    "name": "Vitamin D3 Supplements",
+                    "tag": "Supplements",
+                    "description": "Supports bone strength, immunity, and overall daily wellness."
+                  }
                 ]
               },
               {
                 "id": "advanced-research",
                 "image": "/img13.webp",
-                "highlights": ["Modern research facilities", "Collaborative clinical teams", "Ethical study practices", "Evidence-led innovation"],
+                "highlights": [
+                  "Modern research facilities",
+                  "Collaborative clinical teams",
+                  "Ethical study practices",
+                  "Evidence-led innovation"
+                ],
                 "offers": [
-                  { "title": "Clinical studies", "description": "Research designed to evaluate promising treatments responsibly." },
-                  { "title": "Scientific collaboration", "description": "Multidisciplinary teams working together on meaningful discoveries." },
-                  { "title": "Research insights", "description": "Turning reliable evidence into better-informed healthcare decisions." }
+                  {
+                    "title": "Clinical studies",
+                    "description": "Research designed to evaluate promising treatments responsibly."
+                  },
+                  {
+                    "title": "Scientific collaboration",
+                    "description": "Multidisciplinary teams working together on meaningful discoveries."
+                  },
+                  {
+                    "title": "Research insights",
+                    "description": "Turning reliable evidence into better-informed healthcare decisions."
+                  }
+                ],
+                "process": [
+                  {
+                    "title": "Research Consultation",
+                    "description": "We discuss your study goals and define the right research approach and scope."
+                  },
+                  {
+                    "title": "Protocol & Planning",
+                    "description": "Our team builds a clear, ethical research plan with measurable milestones."
+                  },
+                  {
+                    "title": "Analysis & Development",
+                    "description": "Experts conduct rigorous analysis using modern tools and validated methods."
+                  },
+                  {
+                    "title": "Reporting & Review",
+                    "description": "You receive transparent findings with actionable insights and documentation."
+                  }
+                ],
+                "products": [
+                  {
+                    "name": "Lab Reagent Kits",
+                    "tag": "Research",
+                    "description": "High-quality reagents formulated for consistent and reliable lab results."
+                  },
+                  {
+                    "name": "Clinical Sample Containers",
+                    "tag": "Lab Use",
+                    "description": "Sterile, leak-proof containers for safe sample collection and transport."
+                  },
+                  {
+                    "name": "Research-Grade Supplements",
+                    "tag": "Support",
+                    "description": "Standardized formulations used to support controlled clinical studies."
+                  },
+                  {
+                    "name": "Protective Lab Supplies",
+                    "tag": "Safety",
+                    "description": "Essential safety consumables to maintain clean and compliant lab work."
+                  }
                 ]
               },
               {
                 "id": "diagnostics-testing",
                 "image": "/img11.webp",
-                "highlights": ["Modern diagnostic equipment", "Careful sample handling", "Timely, clear results", "Patient-focused support"],
+                "highlights": [
+                  "Modern diagnostic equipment",
+                  "Careful sample handling",
+                  "Timely, clear results",
+                  "Patient-focused support"
+                ],
                 "offers": [
-                  { "title": "Laboratory testing", "description": "A broad range of tests to support your clinician's assessment." },
-                  { "title": "Diagnostic imaging", "description": "Imaging services that help care teams understand your health." },
-                  { "title": "Results support", "description": "Straightforward guidance on receiving and discussing your results." }
+                  {
+                    "title": "Laboratory testing",
+                    "description": "A broad range of tests to support your clinician's assessment."
+                  },
+                  {
+                    "title": "Diagnostic imaging",
+                    "description": "Imaging services that help care teams understand your health."
+                  },
+                  {
+                    "title": "Results support",
+                    "description": "Straightforward guidance on receiving and discussing your results."
+                  }
+                ],
+                "process": [
+                  {
+                    "title": "Test Booking",
+                    "description": "Choose the required test and book a convenient slot with minimal waiting."
+                  },
+                  {
+                    "title": "Safe Sample Collection",
+                    "description": "Our trained team collects samples hygienically with patient comfort in mind."
+                  },
+                  {
+                    "title": "Accurate Lab Analysis",
+                    "description": "Samples are processed using modern equipment for precise, dependable results."
+                  },
+                  {
+                    "title": "Fast Report Delivery",
+                    "description": "Receive clear reports quickly, with guidance on the next steps if needed."
+                  }
+                ],
+                "products": [
+                  {
+                    "name": "Blood Glucose Test Strips",
+                    "tag": "Testing",
+                    "description": "Accurate strips for convenient daily blood sugar monitoring at home."
+                  },
+                  {
+                    "name": "Urine Test Kit",
+                    "tag": "Diagnostics",
+                    "description": "Simple kit for quick preliminary screening and routine health checks."
+                  },
+                  {
+                    "name": "Pregnancy Test Kit",
+                    "tag": "Self Test",
+                    "description": "Reliable, easy-to-use kit for fast and private results at home."
+                  },
+                  {
+                    "name": "Cholesterol Monitor Kit",
+                    "tag": "Monitoring",
+                    "description": "Helps track cholesterol levels to support heart-health management."
+                  }
                 ]
               },
               {
                 "id": "emergency-care",
                 "image": "/img3.webp",
-                "highlights": ["24-hour emergency response", "Rapid initial assessment", "Experienced clinical teams", "Coordinated follow-up care"],
+                "highlights": [
+                  "24-hour emergency response",
+                  "Rapid initial assessment",
+                  "Experienced clinical teams",
+                  "Coordinated follow-up care"
+                ],
                 "offers": [
-                  { "title": "Urgent assessment", "description": "Prompt evaluation to help determine the right next step in care." },
-                  { "title": "Emergency stabilization", "description": "Immediate clinical support for patients with urgent medical needs." },
-                  { "title": "Care coordination", "description": "Connected support across diagnostics, specialists and follow-up." }
+                  {
+                    "title": "Urgent assessment",
+                    "description": "Prompt evaluation to help determine the right next step in care."
+                  },
+                  {
+                    "title": "Emergency stabilization",
+                    "description": "Immediate clinical support for patients with urgent medical needs."
+                  },
+                  {
+                    "title": "Care coordination",
+                    "description": "Connected support across diagnostics, specialists and follow-up."
+                  }
+                ],
+                "process": [
+                  {
+                    "title": "Immediate Response",
+                    "description": "Contact our emergency line for rapid guidance and priority support."
+                  },
+                  {
+                    "title": "Rapid Triage",
+                    "description": "On arrival, our team quickly assesses the condition to prioritize critical care."
+                  },
+                  {
+                    "title": "Stabilization & Treatment",
+                    "description": "Experienced clinicians provide prompt treatment to stabilize and manage the emergency."
+                  },
+                  {
+                    "title": "Monitoring & Next Steps",
+                    "description": "We monitor recovery closely and guide admission or follow-up care as needed."
+                  }
+                ],
+                "products": [
+                  {
+                    "name": "Emergency First Aid Kit",
+                    "tag": "Emergency",
+                    "description": "Comprehensive kit stocked for quick response to common medical emergencies."
+                  },
+                  {
+                    "name": "Portable Oxygen Canister",
+                    "tag": "Critical Care",
+                    "description": "Compact oxygen support for immediate breathing assistance when needed."
+                  },
+                  {
+                    "name": "Antiseptic Wound Dressings",
+                    "tag": "First Aid",
+                    "description": "Sterile dressings to protect wounds and reduce infection risk."
+                  },
+                  {
+                    "name": "Pain Relief Spray",
+                    "tag": "Relief",
+                    "description": "Fast-acting spray for immediate relief from sprains and minor injuries."
+                  }
                 ]
               },
               {
                 "id": "preventive-wellness",
                 "image": "/img10.webp",
-                "highlights": ["Individual wellness planning", "Age-appropriate screenings", "Healthy-lifestyle coaching", "Ongoing progress reviews"],
+                "highlights": [
+                  "Individual wellness planning",
+                  "Age-appropriate screenings",
+                  "Healthy-lifestyle coaching",
+                  "Ongoing progress reviews"
+                ],
                 "offers": [
-                  { "title": "Wellness assessments", "description": "Understand your health priorities and plan achievable next steps." },
-                  { "title": "Screening programs", "description": "Evidence-informed screening recommendations for every life stage." },
-                  { "title": "Lifestyle guidance", "description": "Support for building sustainable nutrition, movement and sleep habits." }
+                  {
+                    "title": "Wellness assessments",
+                    "description": "Understand your health priorities and plan achievable next steps."
+                  },
+                  {
+                    "title": "Screening programs",
+                    "description": "Evidence-informed screening recommendations for every life stage."
+                  },
+                  {
+                    "title": "Lifestyle guidance",
+                    "description": "Support for building sustainable nutrition, movement and sleep habits."
+                  }
+                ],
+                "process": [
+                  {
+                    "title": "Wellness Assessment",
+                    "description": "We understand your lifestyle, goals, and health risks through a simple assessment."
+                  },
+                  {
+                    "title": "Screening & Evaluation",
+                    "description": "Essential screenings help identify risks early and build a clear health picture."
+                  },
+                  {
+                    "title": "Custom Wellness Plan",
+                    "description": "Receive a practical plan covering nutrition, activity, and preventive care."
+                  },
+                  {
+                    "title": "Progress Tracking",
+                    "description": "Regular check-ins help you stay on track and maintain long-term wellness."
+                  }
+                ],
+                "products": [
+                  {
+                    "name": "Omega-3 Capsules",
+                    "tag": "Wellness",
+                    "description": "Supports heart, brain, and joint health as part of a balanced routine."
+                  },
+                  {
+                    "name": "Protein Nutrition Powder",
+                    "tag": "Nutrition",
+                    "description": "Daily nutrition support for strength, energy, and active lifestyles."
+                  },
+                  {
+                    "name": "Herbal Green Tea",
+                    "tag": "Lifestyle",
+                    "description": "A refreshing blend to support metabolism and everyday wellness."
+                  },
+                  {
+                    "name": "Calcium + Vitamin D Tablets",
+                    "tag": "Bone Health",
+                    "description": "Helps maintain strong bones and healthy daily calcium levels."
+                  }
                 ]
               },
               {
                 "id": "surgical-care",
                 "image": "/img6.webp",
-                "highlights": ["Skilled surgical specialists", "Modern operating facilities", "Personalized pre-op guidance", "Recovery-focused follow-up"],
+                "highlights": [
+                  "Skilled surgical specialists",
+                  "Modern operating facilities",
+                  "Personalized pre-op guidance",
+                  "Recovery-focused follow-up"
+                ],
                 "offers": [
-                  { "title": "Surgical consultations", "description": "Discuss treatment options and prepare for the procedure ahead." },
-                  { "title": "Modern procedures", "description": "Care delivered by experienced teams using current clinical practices." },
-                  { "title": "Recovery planning", "description": "Clear aftercare guidance to support a safe, confident recovery." }
+                  {
+                    "title": "Surgical consultations",
+                    "description": "Discuss treatment options and prepare for the procedure ahead."
+                  },
+                  {
+                    "title": "Modern procedures",
+                    "description": "Care delivered by experienced teams using current clinical practices."
+                  },
+                  {
+                    "title": "Recovery planning",
+                    "description": "Clear aftercare guidance to support a safe, confident recovery."
+                  }
+                ],
+                "process": [
+                  {
+                    "title": "Surgical Consultation",
+                    "description": "Meet the surgeon to review your condition, options, and expected outcomes."
+                  },
+                  {
+                    "title": "Pre-Operative Preparation",
+                    "description": "We complete necessary tests and clear guidance so you feel ready and informed."
+                  },
+                  {
+                    "title": "Safe Surgical Procedure",
+                    "description": "Your procedure is performed with strict safety protocols and expert care."
+                  },
+                  {
+                    "title": "Recovery & Follow-up",
+                    "description": "Structured post-op care and follow-ups support a smooth, confident recovery."
+                  }
+                ],
+                "products": [
+                  {
+                    "name": "Post-Surgery Wound Care Kit",
+                    "tag": "Post-Op",
+                    "description": "Sterile essentials to keep surgical wounds clean and protected at home."
+                  },
+                  {
+                    "name": "Compression Support Bandage",
+                    "tag": "Recovery",
+                    "description": "Comfortable support to reduce swelling and aid healing after procedures."
+                  },
+                  {
+                    "name": "Prescribed Pain Relievers",
+                    "tag": "Prescription",
+                    "description": "Doctor-recommended pain management medicines for comfortable recovery."
+                  },
+                  {
+                    "name": "Scar Care Gel",
+                    "tag": "Healing",
+                    "description": "Gentle gel that supports skin healing and helps minimize scar appearance."
+                  }
                 ]
               },
               {
                 "id": "telemedicine",
                 "image": "/img14.webp",
-                "highlights": ["Secure virtual appointments", "Convenient access from home", "Experienced clinicians", "Clear next-step guidance"],
+                "highlights": [
+                  "Secure virtual appointments",
+                  "Convenient access from home",
+                  "Experienced clinicians",
+                  "Clear next-step guidance"
+                ],
                 "offers": [
-                  { "title": "Virtual consultations", "description": "Connect with a clinician without travelling to the clinic." },
-                  { "title": "Follow-up visits", "description": "Convenient check-ins to review progress and care plans." },
-                  { "title": "Care navigation", "description": "Get help understanding referrals, prescriptions and next steps." }
+                  {
+                    "title": "Virtual consultations",
+                    "description": "Connect with a clinician without travelling to the clinic."
+                  },
+                  {
+                    "title": "Follow-up visits",
+                    "description": "Convenient check-ins to review progress and care plans."
+                  },
+                  {
+                    "title": "Care navigation",
+                    "description": "Get help understanding referrals, prescriptions and next steps."
+                  }
+                ],
+                "process": [
+                  {
+                    "title": "Book an Online Slot",
+                    "description": "Pick a convenient time and book your virtual consultation in minutes."
+                  },
+                  {
+                    "title": "Secure Video Consultation",
+                    "description": "Connect with your doctor through a private, easy-to-use video call."
+                  },
+                  {
+                    "title": "Digital Prescription & Advice",
+                    "description": "Receive a clear diagnosis, e-prescription, and care advice during the call."
+                  },
+                  {
+                    "title": "Remote Follow-up",
+                    "description": "Schedule follow-ups online to review progress without leaving home."
+                  }
+                ],
+                "products": [
+                  {
+                    "name": "Digital Thermometer",
+                    "tag": "Home Care",
+                    "description": "Essential device for sharing accurate temperature readings during consults."
+                  },
+                  {
+                    "name": "Blood Pressure Monitor",
+                    "tag": "Monitoring",
+                    "description": "Track and share BP readings easily with your doctor from home."
+                  },
+                  {
+                    "name": "Pulse Oximeter",
+                    "tag": "Monitoring",
+                    "description": "Quick oxygen and pulse checks to support remote health assessments."
+                  },
+                  {
+                    "name": "Vitamin C Tablets",
+                    "tag": "Immunity",
+                    "description": "Daily immune support recommended for general wellness and recovery."
+                  }
                 ]
               }
             ],
@@ -838,7 +1308,11 @@
                 "description": "Talk to our healthcare team and find the support that is right for you.",
                 "buttonLabel": "Book an appointment",
                 "buttonHref": "/contact-us"
-              }
+              },
+              "processTitle": "How It Works",
+              "processDescription": "A simple, patient-friendly process designed to give you the right care at every step.",
+              "productsTitle": "Pharmaceutical Products",
+              "productsDescription": "Trusted medicines and healthcare products that support safe, effective treatment and recovery."
             },
             "breadcrumb": {
               "title": "Our Services",
@@ -969,11 +1443,26 @@
                 "title": "Our Research Process",
                 "description": "From discovery to real-world impact, our research follows a rigorous process.",
                 "steps": [
-                  { "icon": "search", "label": "Discovery" },
-                  { "icon": "flask-conical", "label": "Laboratory Testing" },
-                  { "icon": "users", "label": "Clinical Trials" },
-                  { "icon": "shield-check", "label": "Validation" },
-                  { "icon": "heart-pulse", "label": "Medical Application" }
+                  {
+                    "icon": "search",
+                    "label": "Discovery"
+                  },
+                  {
+                    "icon": "flask-conical",
+                    "label": "Laboratory Testing"
+                  },
+                  {
+                    "icon": "users",
+                    "label": "Clinical Trials"
+                  },
+                  {
+                    "icon": "shield-check",
+                    "label": "Validation"
+                  },
+                  {
+                    "icon": "heart-pulse",
+                    "label": "Medical Application"
+                  }
                 ]
               },
               "facilities": {
@@ -1017,6 +1506,72 @@
                     "platform": "linkedin",
                     "href": "https://www.linkedin.com/"
                   }
+                ],
+                "designation": "Senior Cardiologist",
+                "experienceBadge": "15+ Years Experience",
+                "about": [
+                  "Dr. Rajesh Sharma is a senior cardiologist with over 15 years of experience in diagnosing and treating complex heart conditions. He is known for his patient-first approach, combining advanced cardiac care with clear guidance that helps patients feel confident at every step.",
+                  "He specializes in preventive cardiology, interventional procedures, and long-term heart health management. His commitment to evidence-based treatment and compassionate care has earned the trust of thousands of patients and families."
+                ],
+                "skills": [
+                  {
+                    "label": "Cardiac Diagnosis",
+                    "value": 96
+                  },
+                  {
+                    "label": "Interventional Procedures",
+                    "value": 92
+                  },
+                  {
+                    "label": "Patient Care",
+                    "value": 98
+                  },
+                  {
+                    "label": "Preventive Cardiology",
+                    "value": 90
+                  }
+                ],
+                "experience": [
+                  {
+                    "year": "2018 - Present",
+                    "title": "Senior Cardiologist",
+                    "place": "Medivanta Healthcare, New Delhi",
+                    "text": "Leading the cardiology department and performing advanced cardiac procedures with a focus on patient safety and outcomes."
+                  },
+                  {
+                    "year": "2012 - 2018",
+                    "title": "Consultant Cardiologist",
+                    "place": "City Heart Institute",
+                    "text": "Managed critical cardiac cases and introduced preventive heart health programs for at-risk communities."
+                  },
+                  {
+                    "year": "2009 - 2012",
+                    "title": "Resident Cardiologist",
+                    "place": "National Medical Center",
+                    "text": "Completed specialized training in interventional cardiology and emergency cardiac care."
+                  }
+                ],
+                "achievements": [
+                  {
+                    "year": "2023",
+                    "title": "Best Cardiologist Award",
+                    "text": "National Healthcare Excellence"
+                  },
+                  {
+                    "year": "2020",
+                    "title": "Research Excellence",
+                    "text": "Indian Heart Journal"
+                  },
+                  {
+                    "year": "2017",
+                    "title": "Patient Choice Honor",
+                    "text": "City Medical Forum"
+                  },
+                  {
+                    "year": "2014",
+                    "title": "Gold Medalist",
+                    "text": "Advanced Cardiology Training"
+                  }
                 ]
               },
               {
@@ -1036,6 +1591,72 @@
                   {
                     "platform": "linkedin",
                     "href": "https://www.linkedin.com/"
+                  }
+                ],
+                "designation": "Senior Neurologist",
+                "experienceBadge": "12+ Years Experience",
+                "about": [
+                  "Dr. Priya Mehta is a highly skilled neurologist dedicated to treating disorders of the brain, spine, and nervous system. With 12 years of clinical experience, she brings precision, empathy, and modern neurological care to every patient she treats.",
+                  "Her work focuses on early diagnosis, personalized treatment plans, and long-term neurological wellness. She believes in empowering patients through education and compassionate support throughout their recovery journey."
+                ],
+                "skills": [
+                  {
+                    "label": "Neurological Diagnosis",
+                    "value": 95
+                  },
+                  {
+                    "label": "Stroke Management",
+                    "value": 93
+                  },
+                  {
+                    "label": "Patient Counseling",
+                    "value": 97
+                  },
+                  {
+                    "label": "Neuro Rehabilitation",
+                    "value": 89
+                  }
+                ],
+                "experience": [
+                  {
+                    "year": "2019 - Present",
+                    "title": "Senior Neurologist",
+                    "place": "Medivanta Healthcare, New Delhi",
+                    "text": "Heading neurological services and managing complex cases including stroke, epilepsy, and movement disorders."
+                  },
+                  {
+                    "year": "2014 - 2019",
+                    "title": "Neurology Consultant",
+                    "place": "Metro Neuro Care",
+                    "text": "Provided specialized care for neurodegenerative conditions and led patient rehabilitation initiatives."
+                  },
+                  {
+                    "year": "2011 - 2014",
+                    "title": "Neurology Resident",
+                    "place": "Allied Medical College",
+                    "text": "Trained in advanced neuroimaging, emergency neurology, and clinical research methods."
+                  }
+                ],
+                "achievements": [
+                  {
+                    "year": "2022",
+                    "title": "Neurology Excellence Award",
+                    "text": "Medical Science Council"
+                  },
+                  {
+                    "year": "2019",
+                    "title": "Clinical Research Honor",
+                    "text": "Neuro Care Association"
+                  },
+                  {
+                    "year": "2016",
+                    "title": "Young Achiever Award",
+                    "text": "National Health Summit"
+                  },
+                  {
+                    "year": "2013",
+                    "title": "Academic Distinction",
+                    "text": "Neurology Board"
                   }
                 ]
               },
@@ -1057,6 +1678,72 @@
                     "platform": "linkedin",
                     "href": "https://www.linkedin.com/"
                   }
+                ],
+                "designation": "Orthopedic Surgeon",
+                "experienceBadge": "14+ Years Experience",
+                "about": [
+                  "Dr. Amit Verma is an experienced orthopedic surgeon specializing in joint care, sports injuries, and minimally invasive procedures. With 14 years of practice, he helps patients regain mobility and return to an active, pain-free life.",
+                  "He combines surgical expertise with modern rehabilitation planning to deliver complete musculoskeletal care. His calm manner and clear communication make him a trusted choice for patients of all ages."
+                ],
+                "skills": [
+                  {
+                    "label": "Joint Replacement",
+                    "value": 94
+                  },
+                  {
+                    "label": "Sports Injury Care",
+                    "value": 91
+                  },
+                  {
+                    "label": "Minimally Invasive Surgery",
+                    "value": 93
+                  },
+                  {
+                    "label": "Rehabilitation Planning",
+                    "value": 96
+                  }
+                ],
+                "experience": [
+                  {
+                    "year": "2017 - Present",
+                    "title": "Orthopedic Surgeon",
+                    "place": "Medivanta Healthcare, New Delhi",
+                    "text": "Performing advanced orthopedic surgeries and leading joint replacement and trauma care programs."
+                  },
+                  {
+                    "year": "2012 - 2017",
+                    "title": "Orthopedic Consultant",
+                    "place": "Prime Bone & Joint Center",
+                    "text": "Treated complex fractures and sports injuries with a focus on fast, safe recovery."
+                  },
+                  {
+                    "year": "2009 - 2012",
+                    "title": "Orthopedic Resident",
+                    "place": "Regional Medical Hospital",
+                    "text": "Gained hands-on expertise in trauma surgery, arthroscopy, and post-operative care."
+                  }
+                ],
+                "achievements": [
+                  {
+                    "year": "2024",
+                    "title": "Surgical Excellence Award",
+                    "text": "Orthopedic Society of India"
+                  },
+                  {
+                    "year": "2021",
+                    "title": "Best Trauma Specialist",
+                    "text": "Healthcare Leadership Forum"
+                  },
+                  {
+                    "year": "2018",
+                    "title": "Innovation in Care",
+                    "text": "National Ortho Summit"
+                  },
+                  {
+                    "year": "2015",
+                    "title": "Service Recognition",
+                    "text": "City Medical Board"
+                  }
                 ]
               },
               {
@@ -1077,6 +1764,416 @@
                     "platform": "linkedin",
                     "href": "https://www.linkedin.com/"
                   }
+                ],
+                "designation": "Consultant Pediatrician",
+                "experienceBadge": "10+ Years Experience",
+                "about": [
+                  "Dr. Neha Kapoor is a caring pediatrician devoted to the health and well-being of children from infancy through adolescence. With 10 years of experience, she provides gentle, thorough care that supports healthy growth and development.",
+                  "She is passionate about preventive child healthcare, parent education, and creating a friendly environment where children feel safe. Her warm approach helps families build lasting confidence in their child’s health journey."
+                ],
+                "skills": [
+                  {
+                    "label": "Child Healthcare",
+                    "value": 98
+                  },
+                  {
+                    "label": "Preventive Pediatrics",
+                    "value": 95
+                  },
+                  {
+                    "label": "Parent Counseling",
+                    "value": 97
+                  },
+                  {
+                    "label": "Developmental Care",
+                    "value": 92
+                  }
+                ],
+                "experience": [
+                  {
+                    "year": "2020 - Present",
+                    "title": "Consultant Pediatrician",
+                    "place": "Medivanta Healthcare, New Delhi",
+                    "text": "Providing comprehensive pediatric care including wellness checkups, vaccinations, and developmental monitoring."
+                  },
+                  {
+                    "year": "2016 - 2020",
+                    "title": "Pediatric Specialist",
+                    "place": "Little Care Children’s Hospital",
+                    "text": "Managed pediatric emergencies and chronic conditions with a family-centered care approach."
+                  },
+                  {
+                    "year": "2013 - 2016",
+                    "title": "Pediatric Resident",
+                    "place": "Sunrise Medical College",
+                    "text": "Completed training in neonatal care, pediatric nutrition, and childhood disease management."
+                  }
+                ],
+                "achievements": [
+                  {
+                    "year": "2023",
+                    "title": "Trusted Pediatrician Award",
+                    "text": "Parent Care Community"
+                  },
+                  {
+                    "year": "2021",
+                    "title": "Child Wellness Champion",
+                    "text": "Health & Family Foundation"
+                  },
+                  {
+                    "year": "2018",
+                    "title": "Excellence in Pediatrics",
+                    "text": "State Medical Association"
+                  },
+                  {
+                    "year": "2016",
+                    "title": "Young Doctor Honor",
+                    "text": "Medical Graduates Forum"
+                  }
+                ]
+              },
+              {
+                "slug": "sanjay-kulkarni",
+                "name": "Dr. Sanjay Kulkarni",
+                "specialty": "Dermatologist",
+                "image": "/people/person-5.webp",
+                "socialLinks": [
+                  {
+                    "platform": "facebook",
+                    "href": "https://www.facebook.com/"
+                  },
+                  {
+                    "platform": "twitter",
+                    "href": "https://x.com/"
+                  },
+                  {
+                    "platform": "linkedin",
+                    "href": "https://www.linkedin.com/"
+                  }
+                ],
+                "designation": "Senior Dermatologist",
+                "experienceBadge": "11+ Years Experience",
+                "about": [
+                  "Dr. Sanjay Kulkarni is a senior dermatologist with over 11 years of experience in treating skin, hair, and nail conditions. He combines clinical expertise with a gentle, patient-friendly approach to help people feel comfortable and confident in their skin.",
+                  "From everyday skin concerns to advanced cosmetic and medical dermatology, he focuses on accurate diagnosis and personalized treatment plans. His goal is to deliver healthy, lasting results through safe and evidence-based care."
+                ],
+                "skills": [
+                  {
+                    "label": "Clinical Dermatology",
+                    "value": 96
+                  },
+                  {
+                    "label": "Cosmetic Procedures",
+                    "value": 91
+                  },
+                  {
+                    "label": "Patient Counseling",
+                    "value": 97
+                  },
+                  {
+                    "label": "Skin Diagnostics",
+                    "value": 93
+                  }
+                ],
+                "experience": [
+                  {
+                    "year": "2019 - Present",
+                    "title": "Senior Dermatologist",
+                    "place": "Medivanta Healthcare, New Delhi",
+                    "text": "Leading dermatology services and providing advanced treatment for complex skin and hair conditions."
+                  },
+                  {
+                    "year": "2014 - 2019",
+                    "title": "Dermatology Consultant",
+                    "place": "ClearSkin Clinic",
+                    "text": "Managed medical and cosmetic dermatology cases with a focus on safe, effective outcomes."
+                  },
+                  {
+                    "year": "2012 - 2014",
+                    "title": "Dermatology Resident",
+                    "place": "City Medical College",
+                    "text": "Trained in clinical dermatology, dermatoscopy, and procedural skin treatments."
+                  }
+                ],
+                "achievements": [
+                  {
+                    "year": "2023",
+                    "title": "Excellence in Dermatology",
+                    "text": "National Skin Care Forum"
+                  },
+                  {
+                    "year": "2020",
+                    "title": "Best Clinical Practice",
+                    "text": "Dermatology Association of India"
+                  },
+                  {
+                    "year": "2017",
+                    "title": "Patient Trust Award",
+                    "text": "City Health Awards"
+                  },
+                  {
+                    "year": "2015",
+                    "title": "Academic Merit",
+                    "text": "Medical Sciences Board"
+                  }
+                ]
+              },
+              {
+                "slug": "ananya-rao",
+                "name": "Dr. Ananya Rao",
+                "specialty": "Gynecologist",
+                "image": "/people/person-6.webp",
+                "socialLinks": [
+                  {
+                    "platform": "facebook",
+                    "href": "https://www.facebook.com/"
+                  },
+                  {
+                    "platform": "twitter",
+                    "href": "https://x.com/"
+                  },
+                  {
+                    "platform": "linkedin",
+                    "href": "https://www.linkedin.com/"
+                  }
+                ],
+                "designation": "Consultant Gynecologist",
+                "experienceBadge": "13+ Years Experience",
+                "about": [
+                  "Dr. Ananya Rao is a compassionate gynecologist with 13 years of experience supporting women’s health at every stage of life. She provides thoughtful, confidential care and ensures her patients feel heard, respected, and well informed.",
+                  "Her expertise spans preventive care, maternity support, and minimally invasive gynecological treatments. She is dedicated to empowering women with the right guidance and medical care for long-term wellness."
+                ],
+                "skills": [
+                  {
+                    "label": "Women's Health Care",
+                    "value": 98
+                  },
+                  {
+                    "label": "Maternity Support",
+                    "value": 94
+                  },
+                  {
+                    "label": "Minimally Invasive Care",
+                    "value": 90
+                  },
+                  {
+                    "label": "Patient Counseling",
+                    "value": 97
+                  }
+                ],
+                "experience": [
+                  {
+                    "year": "2018 - Present",
+                    "title": "Consultant Gynecologist",
+                    "place": "Medivanta Healthcare, New Delhi",
+                    "text": "Providing comprehensive gynecological and maternity care with a patient-centered approach."
+                  },
+                  {
+                    "year": "2013 - 2018",
+                    "title": "Gynecology Specialist",
+                    "place": "Women's Wellness Center",
+                    "text": "Handled routine and high-risk cases while promoting preventive women’s health programs."
+                  },
+                  {
+                    "year": "2010 - 2013",
+                    "title": "Resident Gynecologist",
+                    "place": "Regional Medical Institute",
+                    "text": "Completed advanced training in obstetrics, gynecology, and maternal care."
+                  }
+                ],
+                "achievements": [
+                  {
+                    "year": "2024",
+                    "title": "Women's Care Excellence",
+                    "text": "National Health Council"
+                  },
+                  {
+                    "year": "2021",
+                    "title": "Compassion in Care Award",
+                    "text": "City Medical Forum"
+                  },
+                  {
+                    "year": "2018",
+                    "title": "Clinical Leadership",
+                    "text": "Obstetrics & Gynecology Society"
+                  },
+                  {
+                    "year": "2014",
+                    "title": "Gold Medalist",
+                    "text": "Medical University"
+                  }
+                ]
+              },
+              {
+                "slug": "vikram-singh",
+                "name": "Dr. Vikram Singh",
+                "specialty": "General Physician",
+                "image": "/people/person-1.webp",
+                "socialLinks": [
+                  {
+                    "platform": "facebook",
+                    "href": "https://www.facebook.com/"
+                  },
+                  {
+                    "platform": "twitter",
+                    "href": "https://x.com/"
+                  },
+                  {
+                    "platform": "linkedin",
+                    "href": "https://www.linkedin.com/"
+                  }
+                ],
+                "designation": "Senior General Physician",
+                "experienceBadge": "16+ Years Experience",
+                "about": [
+                  "Dr. Vikram Singh is a trusted general physician with 16 years of experience in primary and preventive healthcare. He is known for his thorough assessments and practical guidance that help patients manage their health with confidence.",
+                  "He treats a wide range of acute and chronic conditions and focuses on early detection, lifestyle management, and long-term wellness. His approachable nature makes him a reliable first point of care for individuals and families."
+                ],
+                "skills": [
+                  {
+                    "label": "Primary Care",
+                    "value": 97
+                  },
+                  {
+                    "label": "Chronic Disease Management",
+                    "value": 94
+                  },
+                  {
+                    "label": "Preventive Health",
+                    "value": 95
+                  },
+                  {
+                    "label": "Patient Communication",
+                    "value": 98
+                  }
+                ],
+                "experience": [
+                  {
+                    "year": "2016 - Present",
+                    "title": "Senior General Physician",
+                    "place": "Medivanta Healthcare, New Delhi",
+                    "text": "Leading primary care services and coordinating comprehensive treatment plans for diverse patient needs."
+                  },
+                  {
+                    "year": "2011 - 2016",
+                    "title": "Consultant Physician",
+                    "place": "Community Health Center",
+                    "text": "Provided preventive and acute care with a strong focus on community health outcomes."
+                  },
+                  {
+                    "year": "2008 - 2011",
+                    "title": "Medical Officer",
+                    "place": "District General Hospital",
+                    "text": "Built a strong foundation in internal medicine, emergency response, and patient care."
+                  }
+                ],
+                "achievements": [
+                  {
+                    "year": "2022",
+                    "title": "Trusted Physician Award",
+                    "text": "Community Health Alliance"
+                  },
+                  {
+                    "year": "2019",
+                    "title": "Excellence in Primary Care",
+                    "text": "State Medical Board"
+                  },
+                  {
+                    "year": "2016",
+                    "title": "Service Excellence Honor",
+                    "text": "City Healthcare Forum"
+                  },
+                  {
+                    "year": "2012",
+                    "title": "Best Medical Officer",
+                    "text": "District Health Authority"
+                  }
+                ]
+              },
+              {
+                "slug": "meera-joshi",
+                "name": "Dr. Meera Joshi",
+                "specialty": "Radiologist",
+                "image": "/people/person-3.webp",
+                "socialLinks": [
+                  {
+                    "platform": "facebook",
+                    "href": "https://www.facebook.com/"
+                  },
+                  {
+                    "platform": "twitter",
+                    "href": "https://x.com/"
+                  },
+                  {
+                    "platform": "linkedin",
+                    "href": "https://www.linkedin.com/"
+                  }
+                ],
+                "designation": "Consultant Radiologist",
+                "experienceBadge": "9+ Years Experience",
+                "about": [
+                  "Dr. Meera Joshi is a detail-oriented radiologist with 9 years of experience in medical imaging and diagnostic reporting. She plays a vital role in accurate diagnosis by delivering clear, timely insights that support effective treatment decisions.",
+                  "Her expertise includes advanced imaging techniques and collaborative case review with clinical teams. She is committed to precision, safety, and using technology to improve patient outcomes."
+                ],
+                "skills": [
+                  {
+                    "label": "Diagnostic Imaging",
+                    "value": 96
+                  },
+                  {
+                    "label": "CT & MRI Reporting",
+                    "value": 94
+                  },
+                  {
+                    "label": "Clinical Collaboration",
+                    "value": 92
+                  },
+                  {
+                    "label": "Patient Safety",
+                    "value": 98
+                  }
+                ],
+                "experience": [
+                  {
+                    "year": "2020 - Present",
+                    "title": "Consultant Radiologist",
+                    "place": "Medivanta Healthcare, New Delhi",
+                    "text": "Overseeing diagnostic imaging services and delivering precise reports for complex clinical cases."
+                  },
+                  {
+                    "year": "2016 - 2020",
+                    "title": "Radiology Specialist",
+                    "place": "Advanced Imaging Center",
+                    "text": "Handled high-volume CT, MRI, and ultrasound diagnostics with a focus on accuracy and speed."
+                  },
+                  {
+                    "year": "2014 - 2016",
+                    "title": "Radiology Resident",
+                    "place": "National Medical Institute",
+                    "text": "Trained in modern imaging modalities, radiation safety, and diagnostic protocols."
+                  }
+                ],
+                "achievements": [
+                  {
+                    "year": "2023",
+                    "title": "Diagnostic Excellence Award",
+                    "text": "Radiology Society of India"
+                  },
+                  {
+                    "year": "2021",
+                    "title": "Innovation in Imaging",
+                    "text": "Healthcare Tech Forum"
+                  },
+                  {
+                    "year": "2019",
+                    "title": "Rising Star in Radiology",
+                    "text": "National Medical Summit"
+                  },
+                  {
+                    "year": "2017",
+                    "title": "Academic Distinction",
+                    "text": "Radiology Board"
+                  }
                 ]
               }
             ],
@@ -1084,6 +2181,17 @@
               "title": "Meet Our Expert Team",
               "current": "Team",
               "bgImage": "/img5.webp"
+            },
+            "detailContent": {
+              "aboutLabel": "About Doctor",
+              "skillsTitle": "Professional Skills",
+              "experienceTitle": "Work Experience",
+              "achievementsTitle": "Awards & Achievements",
+              "achievementsSubtitle": "Recognized for excellence in patient care and medical innovation.",
+              "otherMembersTitle": "Meet Other Team Members",
+              "otherMembersSubtitle": "Dedicated specialists working together for your health.",
+              "contactLabel": "Book Appointment",
+              "contactHref": "/appointment"
             }
           }
         }
@@ -1093,7 +2201,7 @@
           "MedicalContact1": {
             "title": "Get in Touch With Us",
             "badge": "Contact Us",
-            "description": "We're here to help. Whether you have a question about our services, products, or anything else — feel free to reach out!",
+            "description": "We're here to help. Whether you have a question about our services, products, or anything else â€” feel free to reach out!",
             "contactItems": [
               {
                 "icon": "phone",
@@ -1198,11 +2306,26 @@
             "title": "Explore Our Healthcare",
             "description": "Take a look inside our facilities, research spaces, and the people dedicated to your health.",
             "categories": [
-              { "id": "all", "label": "All" },
-              { "id": "hospital", "label": "Hospital" },
-              { "id": "research", "label": "Research" },
-              { "id": "pharmaceutical", "label": "Pharmaceutical" },
-              { "id": "events", "label": "Events" }
+              {
+                "id": "all",
+                "label": "All"
+              },
+              {
+                "id": "hospital",
+                "label": "Hospital"
+              },
+              {
+                "id": "research",
+                "label": "Research"
+              },
+              {
+                "id": "pharmaceutical",
+                "label": "Pharmaceutical"
+              },
+              {
+                "id": "events",
+                "label": "Events"
+              }
             ],
             "images": [
               {
@@ -1399,11 +2522,26 @@
                 "category": "Health Tips",
                 "intro": "Small, consistent food choices can support your body's natural defenses. A varied, balanced diet gives your body the nutrients it needs to function at its best.",
                 "sections": [
-                  { "title": "Eat a balanced, colourful diet", "body": "Include a variety of vegetables, fruits, whole grains and protein sources. Different colours often provide different beneficial nutrients." },
-                  { "title": "Choose nourishing whole foods", "body": "Beans, nuts, seeds and minimally processed foods can add useful fibre and nutrients to everyday meals." },
-                  { "title": "Stay active every day", "body": "Regular movement supports overall wellbeing. Choose activities you enjoy and build them gradually into your routine." },
-                  { "title": "Sleep seven to eight hours", "body": "A steady sleep routine helps your body rest and recover. Keep a consistent bedtime where possible." },
-                  { "title": "Keep regular check-ups", "body": "A healthcare professional can help you make nutrition choices that fit your needs, especially if you have a medical condition." }
+                  {
+                    "title": "Eat a balanced, colourful diet",
+                    "body": "Include a variety of vegetables, fruits, whole grains and protein sources. Different colours often provide different beneficial nutrients."
+                  },
+                  {
+                    "title": "Choose nourishing whole foods",
+                    "body": "Beans, nuts, seeds and minimally processed foods can add useful fibre and nutrients to everyday meals."
+                  },
+                  {
+                    "title": "Stay active every day",
+                    "body": "Regular movement supports overall wellbeing. Choose activities you enjoy and build them gradually into your routine."
+                  },
+                  {
+                    "title": "Sleep seven to eight hours",
+                    "body": "A steady sleep routine helps your body rest and recover. Keep a consistent bedtime where possible."
+                  },
+                  {
+                    "title": "Keep regular check-ups",
+                    "body": "A healthcare professional can help you make nutrition choices that fit your needs, especially if you have a medical condition."
+                  }
                 ],
                 "quote": "Health is built one good habit at a time."
               },
@@ -1414,11 +2552,26 @@
                 "category": "Heart Care",
                 "intro": "Movement does not need to be complicated to support heart health. Start with activities that fit your routine and build consistency at a comfortable pace.",
                 "sections": [
-                  { "title": "Begin with a brisk walk", "body": "Walking is easy to adapt to your schedule. Start with a manageable duration and gradually increase it as you feel comfortable." },
-                  { "title": "Try cycling or swimming", "body": "Low-impact aerobic activities can make it easier to stay active while being gentle on your joints." },
-                  { "title": "Add light strength exercises", "body": "Simple body-weight movements can complement aerobic activity. Ask a clinician before starting if you have health concerns." },
-                  { "title": "Build activity into your day", "body": "Short movement breaks, taking the stairs and active errands all contribute to a more active routine." },
-                  { "title": "Listen to your body", "body": "Stop and seek medical advice if you experience chest pain, unusual breathlessness or dizziness during exercise." }
+                  {
+                    "title": "Begin with a brisk walk",
+                    "body": "Walking is easy to adapt to your schedule. Start with a manageable duration and gradually increase it as you feel comfortable."
+                  },
+                  {
+                    "title": "Try cycling or swimming",
+                    "body": "Low-impact aerobic activities can make it easier to stay active while being gentle on your joints."
+                  },
+                  {
+                    "title": "Add light strength exercises",
+                    "body": "Simple body-weight movements can complement aerobic activity. Ask a clinician before starting if you have health concerns."
+                  },
+                  {
+                    "title": "Build activity into your day",
+                    "body": "Short movement breaks, taking the stairs and active errands all contribute to a more active routine."
+                  },
+                  {
+                    "title": "Listen to your body",
+                    "body": "Stop and seek medical advice if you experience chest pain, unusual breathlessness or dizziness during exercise."
+                  }
                 ],
                 "quote": "A little more movement today can support a healthier tomorrow."
               },
@@ -1429,11 +2582,26 @@
                 "category": "Medicines",
                 "intro": "Generic medicines contain the same active ingredient as their brand-name equivalents and are reviewed for quality, safety and effectiveness by the relevant regulators.",
                 "sections": [
-                  { "title": "The active ingredient matters", "body": "The active ingredient is the part of a medicine that produces its intended effect. Your pharmacist can help you compare products." },
-                  { "title": "Quality standards still apply", "body": "Approved generic medicines must meet applicable standards for identity, strength, quality and performance." },
-                  { "title": "Appearance may be different", "body": "A generic product can have a different colour, shape or packaging while containing the same active ingredient." },
-                  { "title": "Ask before changing medicines", "body": "Some medicines need special consideration. Speak with your doctor or pharmacist before changing how you take a prescription." },
-                  { "title": "Use medicines as directed", "body": "Follow the label and your clinician's instructions, and ask a healthcare professional if anything is unclear." }
+                  {
+                    "title": "The active ingredient matters",
+                    "body": "The active ingredient is the part of a medicine that produces its intended effect. Your pharmacist can help you compare products."
+                  },
+                  {
+                    "title": "Quality standards still apply",
+                    "body": "Approved generic medicines must meet applicable standards for identity, strength, quality and performance."
+                  },
+                  {
+                    "title": "Appearance may be different",
+                    "body": "A generic product can have a different colour, shape or packaging while containing the same active ingredient."
+                  },
+                  {
+                    "title": "Ask before changing medicines",
+                    "body": "Some medicines need special consideration. Speak with your doctor or pharmacist before changing how you take a prescription."
+                  },
+                  {
+                    "title": "Use medicines as directed",
+                    "body": "Follow the label and your clinician's instructions, and ask a healthcare professional if anything is unclear."
+                  }
                 ],
                 "quote": "When in doubt, your pharmacist is a trusted source of medicine information."
               },
@@ -1444,11 +2612,26 @@
                 "category": "Wellbeing",
                 "intro": "Stress is a normal response to life's demands, but small, supportive routines can help you manage difficult moments and protect your overall wellbeing.",
                 "sections": [
-                  { "title": "Pause and breathe", "body": "Slow breathing and brief mindfulness breaks can help you feel more grounded during a busy day." },
-                  { "title": "Protect time for rest", "body": "Make room for regular sleep, breaks and activities that help you recharge." },
-                  { "title": "Stay connected", "body": "Talking with someone you trust can make challenges feel more manageable and help you feel supported." },
-                  { "title": "Take one step at a time", "body": "Breaking a difficult task into smaller actions can reduce overwhelm and make progress easier to see." },
-                  { "title": "Reach out for support", "body": "If stress is persistent or affecting daily life, a qualified healthcare professional can help you explore support options." }
+                  {
+                    "title": "Pause and breathe",
+                    "body": "Slow breathing and brief mindfulness breaks can help you feel more grounded during a busy day."
+                  },
+                  {
+                    "title": "Protect time for rest",
+                    "body": "Make room for regular sleep, breaks and activities that help you recharge."
+                  },
+                  {
+                    "title": "Stay connected",
+                    "body": "Talking with someone you trust can make challenges feel more manageable and help you feel supported."
+                  },
+                  {
+                    "title": "Take one step at a time",
+                    "body": "Breaking a difficult task into smaller actions can reduce overwhelm and make progress easier to see."
+                  },
+                  {
+                    "title": "Reach out for support",
+                    "body": "If stress is persistent or affecting daily life, a qualified healthcare professional can help you explore support options."
+                  }
                 ],
                 "quote": "Asking for support is a positive step toward feeling better."
               },
@@ -1459,11 +2642,26 @@
                 "category": "Health Tips",
                 "intro": "Regular health check-ups give you and your healthcare team a chance to review your wellbeing, discuss concerns and make informed decisions about preventive care.",
                 "sections": [
-                  { "title": "Get to know your health history", "body": "Share changes in your health, medicines and family history so your clinician can give relevant guidance." },
-                  { "title": "Discuss recommended screenings", "body": "Screening needs vary by age, health history and other factors. Ask which checks are appropriate for you." },
-                  { "title": "Bring your questions", "body": "Writing down questions before your visit can help you make the most of your appointment." },
-                  { "title": "Review medicines together", "body": "A medication review can help clarify how and when to take medicines and identify questions for your care team." },
-                  { "title": "Plan your next steps", "body": "Before leaving, confirm any follow-up, test results or lifestyle recommendations with your healthcare professional." }
+                  {
+                    "title": "Get to know your health history",
+                    "body": "Share changes in your health, medicines and family history so your clinician can give relevant guidance."
+                  },
+                  {
+                    "title": "Discuss recommended screenings",
+                    "body": "Screening needs vary by age, health history and other factors. Ask which checks are appropriate for you."
+                  },
+                  {
+                    "title": "Bring your questions",
+                    "body": "Writing down questions before your visit can help you make the most of your appointment."
+                  },
+                  {
+                    "title": "Review medicines together",
+                    "body": "A medication review can help clarify how and when to take medicines and identify questions for your care team."
+                  },
+                  {
+                    "title": "Plan your next steps",
+                    "body": "Before leaving, confirm any follow-up, test results or lifestyle recommendations with your healthcare professional."
+                  }
                 ],
                 "quote": "A conversation today can help you plan for a healthier future."
               },
@@ -1474,11 +2672,26 @@
                 "category": "Nutrition",
                 "intro": "Water helps your body carry out essential functions. Your hydration needs can change with activity, weather and health, so make drinking regularly part of your day.",
                 "sections": [
-                  { "title": "Keep water within reach", "body": "Having a reusable bottle nearby can make it easier to remember to drink throughout the day." },
-                  { "title": "Pair water with daily routines", "body": "A glass of water with meals or after a walk can help turn hydration into a simple habit." },
-                  { "title": "Choose water-rich foods", "body": "Many fruits and vegetables contribute to fluid intake while adding variety to meals." },
-                  { "title": "Adjust for your day", "body": "Hot weather and physical activity may increase fluid needs. Follow any fluid guidance from your clinician." },
-                  { "title": "Ask for personal advice", "body": "Some health conditions require specific fluid limits or recommendations. Check with your healthcare professional if unsure." }
+                  {
+                    "title": "Keep water within reach",
+                    "body": "Having a reusable bottle nearby can make it easier to remember to drink throughout the day."
+                  },
+                  {
+                    "title": "Pair water with daily routines",
+                    "body": "A glass of water with meals or after a walk can help turn hydration into a simple habit."
+                  },
+                  {
+                    "title": "Choose water-rich foods",
+                    "body": "Many fruits and vegetables contribute to fluid intake while adding variety to meals."
+                  },
+                  {
+                    "title": "Adjust for your day",
+                    "body": "Hot weather and physical activity may increase fluid needs. Follow any fluid guidance from your clinician."
+                  },
+                  {
+                    "title": "Ask for personal advice",
+                    "body": "Some health conditions require specific fluid limits or recommendations. Check with your healthcare professional if unsure."
+                  }
                 ],
                 "quote": "Simple hydration habits can make a meaningful difference to your daily wellbeing."
               }
@@ -1521,7 +2734,10 @@
             "description": "Discover our modern healthcare facilities and advanced medical infrastructure, thoughtfully designed to support accurate diagnosis, effective treatment and comfortable patient experiences.",
             "homeCount": 4,
             "exploreLabel": "Explore Facility",
-            "galleryImages": ["/img7.webp", "/img8.webp"],
+            "galleryImages": [
+              "/img7.webp",
+              "/img8.webp"
+            ],
             "detailActions": {
               "enquireLabel": "Enquire now",
               "enquireHref": "/contact-us",
@@ -1599,81 +2815,521 @@
               {
                 "id": "advanced-diagnostic-imaging",
                 "badge": "Diagnostic Imaging",
-                "features": ["Digital imaging systems", "Comfortable patient preparation", "Experienced imaging team"],
+                "features": [
+                  "Digital imaging systems",
+                  "Comfortable patient preparation",
+                  "Experienced imaging team"
+                ],
                 "tabs": [
-                  { "label": "Overview", "description": "Modern imaging services help clinicians investigate health concerns and plan appropriate care.", "specs": [["Facility", "Diagnostic imaging suite"], ["Support", "Qualified imaging professionals"], ["Access", "By appointment or clinical referral"]] },
-                  { "label": "Equipment", "description": "Imaging equipment is maintained to support reliable examinations and a comfortable patient experience.", "specs": [["Technology", "Digital imaging systems"], ["Quality", "Routine equipment checks"], ["Results", "Reviewed by qualified clinicians"]] },
-                  { "label": "Patient care", "description": "Our team explains each step and helps patients feel informed before, during and after their visit.", "specs": [["Preparation", "Clear appointment guidance"], ["Comfort", "Patient-centred assistance"], ["Follow-up", "Results shared with your care team"]] }
+                  {
+                    "label": "Overview",
+                    "description": "Modern imaging services help clinicians investigate health concerns and plan appropriate care.",
+                    "specs": [
+                      [
+                        "Facility",
+                        "Diagnostic imaging suite"
+                      ],
+                      [
+                        "Support",
+                        "Qualified imaging professionals"
+                      ],
+                      [
+                        "Access",
+                        "By appointment or clinical referral"
+                      ]
+                    ]
+                  },
+                  {
+                    "label": "Equipment",
+                    "description": "Imaging equipment is maintained to support reliable examinations and a comfortable patient experience.",
+                    "specs": [
+                      [
+                        "Technology",
+                        "Digital imaging systems"
+                      ],
+                      [
+                        "Quality",
+                        "Routine equipment checks"
+                      ],
+                      [
+                        "Results",
+                        "Reviewed by qualified clinicians"
+                      ]
+                    ]
+                  },
+                  {
+                    "label": "Patient care",
+                    "description": "Our team explains each step and helps patients feel informed before, during and after their visit.",
+                    "specs": [
+                      [
+                        "Preparation",
+                        "Clear appointment guidance"
+                      ],
+                      [
+                        "Comfort",
+                        "Patient-centred assistance"
+                      ],
+                      [
+                        "Follow-up",
+                        "Results shared with your care team"
+                      ]
+                    ]
+                  }
                 ]
               },
               {
                 "id": "intensive-care-unit",
                 "badge": "Critical Care",
-                "features": ["Continuous patient monitoring", "Specialist-led clinical care", "Coordinated family updates"],
+                "features": [
+                  "Continuous patient monitoring",
+                  "Specialist-led clinical care",
+                  "Coordinated family updates"
+                ],
                 "tabs": [
-                  { "label": "Overview", "description": "A specialist environment for patients who need close observation and advanced clinical support.", "specs": [["Facility", "Intensive care unit"], ["Care", "Dedicated critical-care team"], ["Monitoring", "Continuous clinical observation"]] },
-                  { "label": "Equipment", "description": "Modern monitoring and life-support equipment helps the care team respond to changing patient needs.", "specs": [["Monitoring", "Bedside patient monitoring"], ["Support", "Advanced clinical equipment"], ["Readiness", "Regular safety checks"]] },
-                  { "label": "Patient care", "description": "Care is coordinated across specialists, nurses and families, with communication tailored to each situation.", "specs": [["Team", "Multidisciplinary specialists"], ["Updates", "Family communication"], ["Planning", "Individual care plans"]] }
+                  {
+                    "label": "Overview",
+                    "description": "A specialist environment for patients who need close observation and advanced clinical support.",
+                    "specs": [
+                      [
+                        "Facility",
+                        "Intensive care unit"
+                      ],
+                      [
+                        "Care",
+                        "Dedicated critical-care team"
+                      ],
+                      [
+                        "Monitoring",
+                        "Continuous clinical observation"
+                      ]
+                    ]
+                  },
+                  {
+                    "label": "Equipment",
+                    "description": "Modern monitoring and life-support equipment helps the care team respond to changing patient needs.",
+                    "specs": [
+                      [
+                        "Monitoring",
+                        "Bedside patient monitoring"
+                      ],
+                      [
+                        "Support",
+                        "Advanced clinical equipment"
+                      ],
+                      [
+                        "Readiness",
+                        "Regular safety checks"
+                      ]
+                    ]
+                  },
+                  {
+                    "label": "Patient care",
+                    "description": "Care is coordinated across specialists, nurses and families, with communication tailored to each situation.",
+                    "specs": [
+                      [
+                        "Team",
+                        "Multidisciplinary specialists"
+                      ],
+                      [
+                        "Updates",
+                        "Family communication"
+                      ],
+                      [
+                        "Planning",
+                        "Individual care plans"
+                      ]
+                    ]
+                  }
                 ]
               },
               {
                 "id": "operation-theatres",
                 "badge": "Surgical Care",
-                "features": ["Modern operating rooms", "Strict infection-control practices", "Experienced surgical teams"],
+                "features": [
+                  "Modern operating rooms",
+                  "Strict infection-control practices",
+                  "Experienced surgical teams"
+                ],
                 "tabs": [
-                  { "label": "Overview", "description": "Purpose-built operating theatres support a range of procedures in a carefully controlled setting.", "specs": [["Facility", "Modern operating theatres"], ["Teams", "Experienced surgical staff"], ["Planning", "Coordinated pre-operative care"]] },
-                  { "label": "Equipment", "description": "Surgical equipment is selected and maintained to support safe, precise procedures.", "specs": [["Technology", "Procedure-ready equipment"], ["Standards", "Routine equipment checks"], ["Safety", "Clinical protocols followed"]] },
-                  { "label": "Patient care", "description": "Patients receive clear preparation information and coordinated support throughout their surgical journey.", "specs": [["Before surgery", "Pre-operative assessment"], ["During care", "Specialist-led support"], ["After surgery", "Recovery and follow-up planning"]] }
+                  {
+                    "label": "Overview",
+                    "description": "Purpose-built operating theatres support a range of procedures in a carefully controlled setting.",
+                    "specs": [
+                      [
+                        "Facility",
+                        "Modern operating theatres"
+                      ],
+                      [
+                        "Teams",
+                        "Experienced surgical staff"
+                      ],
+                      [
+                        "Planning",
+                        "Coordinated pre-operative care"
+                      ]
+                    ]
+                  },
+                  {
+                    "label": "Equipment",
+                    "description": "Surgical equipment is selected and maintained to support safe, precise procedures.",
+                    "specs": [
+                      [
+                        "Technology",
+                        "Procedure-ready equipment"
+                      ],
+                      [
+                        "Standards",
+                        "Routine equipment checks"
+                      ],
+                      [
+                        "Safety",
+                        "Clinical protocols followed"
+                      ]
+                    ]
+                  },
+                  {
+                    "label": "Patient care",
+                    "description": "Patients receive clear preparation information and coordinated support throughout their surgical journey.",
+                    "specs": [
+                      [
+                        "Before surgery",
+                        "Pre-operative assessment"
+                      ],
+                      [
+                        "During care",
+                        "Specialist-led support"
+                      ],
+                      [
+                        "After surgery",
+                        "Recovery and follow-up planning"
+                      ]
+                    ]
+                  }
                 ]
               },
               {
                 "id": "clinical-laboratory",
                 "badge": "Laboratory Services",
-                "features": ["Modern diagnostic analysers", "Careful sample handling", "Quality-focused procedures"],
+                "features": [
+                  "Modern diagnostic analysers",
+                  "Careful sample handling",
+                  "Quality-focused procedures"
+                ],
                 "tabs": [
-                  { "label": "Overview", "description": "The clinical laboratory supports diagnosis and treatment planning with a range of medical investigations.", "specs": [["Facility", "Clinical testing laboratory"], ["Services", "Routine diagnostic tests"], ["Quality", "Documented testing processes"]] },
-                  { "label": "Equipment", "description": "Laboratory instruments are maintained and checked to support consistent, reliable testing.", "specs": [["Technology", "Modern laboratory analysers"], ["Handling", "Tracked sample workflow"], ["Review", "Qualified laboratory staff"]] },
-                  { "label": "Patient care", "description": "Clear instructions and efficient sample collection help make testing straightforward for patients.", "specs": [["Preparation", "Test-specific guidance"], ["Collection", "Trained collection team"], ["Results", "Communicated through your clinician"]] }
+                  {
+                    "label": "Overview",
+                    "description": "The clinical laboratory supports diagnosis and treatment planning with a range of medical investigations.",
+                    "specs": [
+                      [
+                        "Facility",
+                        "Clinical testing laboratory"
+                      ],
+                      [
+                        "Services",
+                        "Routine diagnostic tests"
+                      ],
+                      [
+                        "Quality",
+                        "Documented testing processes"
+                      ]
+                    ]
+                  },
+                  {
+                    "label": "Equipment",
+                    "description": "Laboratory instruments are maintained and checked to support consistent, reliable testing.",
+                    "specs": [
+                      [
+                        "Technology",
+                        "Modern laboratory analysers"
+                      ],
+                      [
+                        "Handling",
+                        "Tracked sample workflow"
+                      ],
+                      [
+                        "Review",
+                        "Qualified laboratory staff"
+                      ]
+                    ]
+                  },
+                  {
+                    "label": "Patient care",
+                    "description": "Clear instructions and efficient sample collection help make testing straightforward for patients.",
+                    "specs": [
+                      [
+                        "Preparation",
+                        "Test-specific guidance"
+                      ],
+                      [
+                        "Collection",
+                        "Trained collection team"
+                      ],
+                      [
+                        "Results",
+                        "Communicated through your clinician"
+                      ]
+                    ]
+                  }
                 ]
               },
               {
                 "id": "emergency-care",
                 "badge": "Emergency Services",
-                "features": ["Rapid initial assessment", "Round-the-clock clinical response", "Coordinated specialist support"],
+                "features": [
+                  "Rapid initial assessment",
+                  "Round-the-clock clinical response",
+                  "Coordinated specialist support"
+                ],
                 "tabs": [
-                  { "label": "Overview", "description": "Emergency services provide prompt assessment and appropriate care for urgent medical needs.", "specs": [["Availability", "24-hour emergency response"], ["Assessment", "Initial clinical triage"], ["Coordination", "Access to specialist support"]] },
-                  { "label": "Equipment", "description": "Emergency teams have access to essential clinical equipment to assess and stabilize patients.", "specs": [["Readiness", "Emergency response equipment"], ["Monitoring", "Clinical observation tools"], ["Safety", "Routine readiness checks"]] },
-                  { "label": "Patient care", "description": "Care teams prioritize urgent needs and keep patients and families informed as care progresses.", "specs": [["Response", "Prompt assessment"], ["Team", "Experienced clinicians"], ["Next steps", "Referral and follow-up coordination"]] }
+                  {
+                    "label": "Overview",
+                    "description": "Emergency services provide prompt assessment and appropriate care for urgent medical needs.",
+                    "specs": [
+                      [
+                        "Availability",
+                        "24-hour emergency response"
+                      ],
+                      [
+                        "Assessment",
+                        "Initial clinical triage"
+                      ],
+                      [
+                        "Coordination",
+                        "Access to specialist support"
+                      ]
+                    ]
+                  },
+                  {
+                    "label": "Equipment",
+                    "description": "Emergency teams have access to essential clinical equipment to assess and stabilize patients.",
+                    "specs": [
+                      [
+                        "Readiness",
+                        "Emergency response equipment"
+                      ],
+                      [
+                        "Monitoring",
+                        "Clinical observation tools"
+                      ],
+                      [
+                        "Safety",
+                        "Routine readiness checks"
+                      ]
+                    ]
+                  },
+                  {
+                    "label": "Patient care",
+                    "description": "Care teams prioritize urgent needs and keep patients and families informed as care progresses.",
+                    "specs": [
+                      [
+                        "Response",
+                        "Prompt assessment"
+                      ],
+                      [
+                        "Team",
+                        "Experienced clinicians"
+                      ],
+                      [
+                        "Next steps",
+                        "Referral and follow-up coordination"
+                      ]
+                    ]
+                  }
                 ]
               },
               {
                 "id": "patient-rooms",
                 "badge": "Inpatient Care",
-                "features": ["Comfortable private spaces", "Accessible patient support", "Clean and welcoming environment"],
+                "features": [
+                  "Comfortable private spaces",
+                  "Accessible patient support",
+                  "Clean and welcoming environment"
+                ],
                 "tabs": [
-                  { "label": "Overview", "description": "Patient rooms provide a calm, supportive place to rest while receiving hospital care.", "specs": [["Facility", "Comfortable inpatient rooms"], ["Environment", "Clean and quiet spaces"], ["Support", "Care team available on the ward"]] },
-                  { "label": "Amenities", "description": "Thoughtful room features help patients and visitors feel more comfortable during a stay.", "specs": [["Room", "Comfort-focused furnishings"], ["Access", "Patient-friendly layout"], ["Visitors", "Guidance from ward staff"]] },
-                  { "label": "Patient care", "description": "Ward teams coordinate daily care and help patients understand their treatment and recovery plan.", "specs": [["Care", "Nursing and clinical support"], ["Planning", "Individual inpatient care"], ["Discharge", "Transition and follow-up guidance"]] }
+                  {
+                    "label": "Overview",
+                    "description": "Patient rooms provide a calm, supportive place to rest while receiving hospital care.",
+                    "specs": [
+                      [
+                        "Facility",
+                        "Comfortable inpatient rooms"
+                      ],
+                      [
+                        "Environment",
+                        "Clean and quiet spaces"
+                      ],
+                      [
+                        "Support",
+                        "Care team available on the ward"
+                      ]
+                    ]
+                  },
+                  {
+                    "label": "Amenities",
+                    "description": "Thoughtful room features help patients and visitors feel more comfortable during a stay.",
+                    "specs": [
+                      [
+                        "Room",
+                        "Comfort-focused furnishings"
+                      ],
+                      [
+                        "Access",
+                        "Patient-friendly layout"
+                      ],
+                      [
+                        "Visitors",
+                        "Guidance from ward staff"
+                      ]
+                    ]
+                  },
+                  {
+                    "label": "Patient care",
+                    "description": "Ward teams coordinate daily care and help patients understand their treatment and recovery plan.",
+                    "specs": [
+                      [
+                        "Care",
+                        "Nursing and clinical support"
+                      ],
+                      [
+                        "Planning",
+                        "Individual inpatient care"
+                      ],
+                      [
+                        "Discharge",
+                        "Transition and follow-up guidance"
+                      ]
+                    ]
+                  }
                 ]
               },
               {
                 "id": "hospital-pharmacy",
                 "badge": "Pharmacy Services",
-                "features": ["Prescribed medicine access", "Pharmacist guidance", "Safe medication handling"],
+                "features": [
+                  "Prescribed medicine access",
+                  "Pharmacist guidance",
+                  "Safe medication handling"
+                ],
                 "tabs": [
-                  { "label": "Overview", "description": "The hospital pharmacy supports patients and care teams with prescribed medicines and medication information.", "specs": [["Facility", "On-site hospital pharmacy"], ["Support", "Qualified pharmacy staff"], ["Access", "Prescription-led dispensing"]] },
-                  { "label": "Services", "description": "Pharmacy services help ensure medicines are prepared and dispensed according to clinical instructions.", "specs": [["Dispensing", "Prescription medicines"], ["Review", "Medication checks"], ["Information", "Clear usage guidance"]] },
-                  { "label": "Patient care", "description": "Patients can ask the pharmacy team questions about safe medicine use and their prescriptions.", "specs": [["Guidance", "Pharmacist consultations"], ["Safety", "Use medicines as directed"], ["Coordination", "Support for care teams"]] }
+                  {
+                    "label": "Overview",
+                    "description": "The hospital pharmacy supports patients and care teams with prescribed medicines and medication information.",
+                    "specs": [
+                      [
+                        "Facility",
+                        "On-site hospital pharmacy"
+                      ],
+                      [
+                        "Support",
+                        "Qualified pharmacy staff"
+                      ],
+                      [
+                        "Access",
+                        "Prescription-led dispensing"
+                      ]
+                    ]
+                  },
+                  {
+                    "label": "Services",
+                    "description": "Pharmacy services help ensure medicines are prepared and dispensed according to clinical instructions.",
+                    "specs": [
+                      [
+                        "Dispensing",
+                        "Prescription medicines"
+                      ],
+                      [
+                        "Review",
+                        "Medication checks"
+                      ],
+                      [
+                        "Information",
+                        "Clear usage guidance"
+                      ]
+                    ]
+                  },
+                  {
+                    "label": "Patient care",
+                    "description": "Patients can ask the pharmacy team questions about safe medicine use and their prescriptions.",
+                    "specs": [
+                      [
+                        "Guidance",
+                        "Pharmacist consultations"
+                      ],
+                      [
+                        "Safety",
+                        "Use medicines as directed"
+                      ],
+                      [
+                        "Coordination",
+                        "Support for care teams"
+                      ]
+                    ]
+                  }
                 ]
               },
               {
                 "id": "rehabilitation-physiotherapy",
                 "badge": "Rehabilitation Care",
-                "features": ["Purpose-built therapy spaces", "Individual recovery programs", "Progress-focused clinical support"],
+                "features": [
+                  "Purpose-built therapy spaces",
+                  "Individual recovery programs",
+                  "Progress-focused clinical support"
+                ],
                 "tabs": [
-                  { "label": "Overview", "description": "Rehabilitation services help patients work toward improved movement, strength and everyday independence.", "specs": [["Facility", "Rehabilitation and physiotherapy"], ["Programs", "Individual therapy plans"], ["Focus", "Functional recovery goals"]] },
-                  { "label": "Equipment", "description": "Therapy spaces include equipment to support supervised exercises and progressive rehabilitation.", "specs": [["Space", "Dedicated therapy area"], ["Equipment", "Rehabilitation exercise tools"], ["Support", "Clinician-supervised sessions"]] },
-                  { "label": "Patient care", "description": "Therapists work with patients to set realistic goals and adapt exercises as recovery progresses.", "specs": [["Assessment", "Personalized evaluation"], ["Planning", "Goal-based therapy"], ["Progress", "Regular plan reviews"]] }
+                  {
+                    "label": "Overview",
+                    "description": "Rehabilitation services help patients work toward improved movement, strength and everyday independence.",
+                    "specs": [
+                      [
+                        "Facility",
+                        "Rehabilitation and physiotherapy"
+                      ],
+                      [
+                        "Programs",
+                        "Individual therapy plans"
+                      ],
+                      [
+                        "Focus",
+                        "Functional recovery goals"
+                      ]
+                    ]
+                  },
+                  {
+                    "label": "Equipment",
+                    "description": "Therapy spaces include equipment to support supervised exercises and progressive rehabilitation.",
+                    "specs": [
+                      [
+                        "Space",
+                        "Dedicated therapy area"
+                      ],
+                      [
+                        "Equipment",
+                        "Rehabilitation exercise tools"
+                      ],
+                      [
+                        "Support",
+                        "Clinician-supervised sessions"
+                      ]
+                    ]
+                  },
+                  {
+                    "label": "Patient care",
+                    "description": "Therapists work with patients to set realistic goals and adapt exercises as recovery progresses.",
+                    "specs": [
+                      [
+                        "Assessment",
+                        "Personalized evaluation"
+                      ],
+                      [
+                        "Planning",
+                        "Goal-based therapy"
+                      ],
+                      [
+                        "Progress",
+                        "Regular plan reviews"
+                      ]
+                    ]
+                  }
                 ]
               }
             ],
@@ -1790,15 +3446,25 @@
               "overview": "Overview",
               "responsibilities": "Key responsibilities",
               "requirements": "Requirements",
-              "experienceSuffix": " Experience"
+              "experienceSuffix": " Experience",
+              "description": "Job description"
             },
             "applicationForm": {
               "title": "Apply for this job",
               "recipient": "info@medivanta.com",
               "fields": {
-                "fullName": { "label": "Full name", "placeholder": "Your name" },
-                "email": { "label": "Email", "placeholder": "you@email.com" },
-                "phone": { "label": "Phone", "placeholder": "+1" }
+                "fullName": {
+                  "label": "Full name",
+                  "placeholder": "Your name"
+                },
+                "email": {
+                  "label": "Email",
+                  "placeholder": "you@email.com"
+                },
+                "phone": {
+                  "label": "Phone",
+                  "placeholder": "+1"
+                }
               },
               "resumeLabel": "Upload your resume (PDF, DOC or DOCX)",
               "coverLetterLabel": "Cover letter",
@@ -1807,7 +3473,12 @@
               "successMessage": "Your email app should open with the application details. Please attach your resume before sending.",
               "note": "Submitting opens your email app; attach your selected resume to the message before sending."
             },
-            "filters": ["All", "Research", "Pharma", "Support"],
+            "filters": [
+              "All",
+              "Research",
+              "Pharma",
+              "Support"
+            ],
             "jobs": [
               {
                 "id": "clinical-research-associate",
@@ -1874,38 +3545,92 @@
               {
                 "id": "clinical-research-associate",
                 "overview": "Join our research team to run clinical studies that bring safe, effective medicines to patients faster.",
-                "responsibilities": ["Monitor clinical trial sites and ensure protocol compliance.", "Prepare and review study documentation and reports.", "Coordinate with investigators and internal teams."],
-                "requirements": ["Degree in life sciences, pharmacy or a related field.", "3-5 years of clinical research experience.", "Strong communication and analytical skills."]
+                "responsibilities": [
+                  "Monitor clinical trial sites and ensure protocol compliance.",
+                  "Prepare and review study documentation and reports.",
+                  "Coordinate with investigators and internal teams."
+                ],
+                "requirements": [
+                  "Degree in life sciences, pharmacy or a related field.",
+                  "3-5 years of clinical research experience.",
+                  "Strong communication and analytical skills."
+                ],
+                "description": "As a Clinical Research Associate at MediVanta, you will be at the heart of our clinical programs, helping turn promising research into safe, effective treatments for patients. You will work closely with investigators, research coordinators, and cross-functional teams to ensure every study is conducted ethically, accurately, and on schedule. This role is ideal for a detail-driven professional who cares about quality, compliance, and making a real impact in healthcare."
               },
               {
                 "id": "pharmacist",
                 "overview": "Support safe, informed medicine use by providing accurate dispensing and thoughtful guidance to patients and care teams.",
-                "responsibilities": ["Review prescriptions and dispense medicines accurately.", "Advise patients on safe use, storage and possible interactions.", "Maintain pharmacy records and support inventory quality."],
-                "requirements": ["Degree in Pharmacy and current professional registration.", "1-3 years of pharmacy experience.", "Strong attention to detail and patient communication."]
+                "responsibilities": [
+                  "Review prescriptions and dispense medicines accurately.",
+                  "Advise patients on safe use, storage and possible interactions.",
+                  "Maintain pharmacy records and support inventory quality."
+                ],
+                "requirements": [
+                  "Degree in Pharmacy and current professional registration.",
+                  "1-3 years of pharmacy experience.",
+                  "Strong attention to detail and patient communication."
+                ],
+                "description": "As a Pharmacist at MediVanta, you will play a key role in patient care by ensuring medicines are dispensed safely, accurately, and with the right guidance. You will support patients and healthcare teams with clear information on dosage, interactions, and proper use of medications. This role suits a responsible, patient-focused professional who values accuracy, trust, and compassionate service."
               },
               {
                 "id": "lab-technician",
                 "overview": "Help deliver dependable diagnostic results by preparing samples and supporting daily laboratory testing workflows.",
-                "responsibilities": ["Receive, label and prepare patient samples carefully.", "Operate laboratory equipment according to procedures.", "Record results and maintain a clean, organized work area."],
-                "requirements": ["Diploma or degree in medical laboratory technology.", "1-2 years of laboratory experience preferred.", "Careful documentation and quality-control habits."]
+                "responsibilities": [
+                  "Receive, label and prepare patient samples carefully.",
+                  "Operate laboratory equipment according to procedures.",
+                  "Record results and maintain a clean, organized work area."
+                ],
+                "requirements": [
+                  "Diploma or degree in medical laboratory technology.",
+                  "1-2 years of laboratory experience preferred.",
+                  "Careful documentation and quality-control habits."
+                ],
+                "description": "As a Lab Technician at MediVanta, you will support accurate diagnosis by performing reliable laboratory tests and maintaining high standards of quality and safety. You will handle samples, operate lab equipment, and ensure results are delivered on time to support clinical decisions. This role is a great fit for someone who is precise, organized, and committed to dependable healthcare services."
               },
               {
                 "id": "quality-analyst",
                 "overview": "Help maintain high product and process standards through careful analysis, documentation and continuous improvement.",
-                "responsibilities": ["Review quality records and identify process deviations.", "Support audits, investigations and corrective actions.", "Prepare clear reports for internal quality reviews."],
-                "requirements": ["Degree in pharmacy, chemistry or a related discipline.", "2-4 years of quality or regulated-industry experience.", "Strong analytical and documentation skills."]
+                "responsibilities": [
+                  "Review quality records and identify process deviations.",
+                  "Support audits, investigations and corrective actions.",
+                  "Prepare clear reports for internal quality reviews."
+                ],
+                "requirements": [
+                  "Degree in pharmacy, chemistry or a related discipline.",
+                  "2-4 years of quality or regulated-industry experience.",
+                  "Strong analytical and documentation skills."
+                ],
+                "description": "As a Quality Analyst at MediVanta, you will help protect patient safety by ensuring our pharmaceutical products meet strict quality and regulatory standards. You will review processes, perform audits, and support continuous improvement across production and documentation. This role is perfect for a meticulous professional who takes pride in compliance, consistency, and product excellence."
               },
               {
                 "id": "customer-care-executive",
                 "overview": "Make every interaction helpful by guiding patients to the right information, services and next steps.",
-                "responsibilities": ["Respond to patient questions by phone and email.", "Coordinate appointments and route enquiries to the right team.", "Maintain accurate interaction records and follow up promptly."],
-                "requirements": ["Excellent spoken and written communication.", "1-2 years of customer support experience.", "Empathetic, organized and comfortable using digital tools."]
+                "responsibilities": [
+                  "Respond to patient questions by phone and email.",
+                  "Coordinate appointments and route enquiries to the right team.",
+                  "Maintain accurate interaction records and follow up promptly."
+                ],
+                "requirements": [
+                  "Excellent spoken and written communication.",
+                  "1-2 years of customer support experience.",
+                  "Empathetic, organized and comfortable using digital tools."
+                ],
+                "description": "As a Customer Care Executive at MediVanta, you will be the friendly voice that helps patients and customers get the support they need. You will handle inquiries, resolve concerns, and guide people to the right information and services with empathy and professionalism. This role is ideal for a strong communicator who enjoys helping others and creating a positive experience."
               },
               {
                 "id": "medical-representative",
                 "overview": "Build trusted professional relationships and share clear, accurate information about our healthcare products and services.",
-                "responsibilities": ["Develop professional relationships across an assigned territory.", "Present product information accurately and responsibly.", "Plan visits and report market feedback to internal teams."],
-                "requirements": ["Degree in life sciences, pharmacy or a related field.", "2-3 years of medical sales experience preferred.", "Strong presentation, planning and relationship-building skills."]
+                "responsibilities": [
+                  "Develop professional relationships across an assigned territory.",
+                  "Present product information accurately and responsibly.",
+                  "Plan visits and report market feedback to internal teams."
+                ],
+                "requirements": [
+                  "Degree in life sciences, pharmacy or a related field.",
+                  "2-3 years of medical sales experience preferred.",
+                  "Strong presentation, planning and relationship-building skills."
+                ],
+                "description": "As a Medical Representative at MediVanta, you will build trusted relationships with healthcare professionals and share accurate information about our products. You will represent our brand in the field, understand customer needs, and help expand access to quality healthcare solutions. This role suits an energetic, people-oriented professional with a passion for healthcare and growth."
               }
             ]
           }
@@ -2054,6 +3779,155 @@
                 "description": "We may update these terms from time to time, and continued use of the site means you accept the revised terms."
               }
             ]
+          }
+        }
+      },
+      "Appointment": {
+        "variants": {
+          "MedicalAppointment1": {
+            "badge": "Book Appointment",
+            "title": "Schedule Your Visit With Our Experts",
+            "description": "Book a convenient appointment with our trusted medical specialists. Share a few details and our care team will confirm your visit quickly.",
+            "highlights": [
+              {
+                "id": "easy-booking",
+                "title": "Easy & Quick Booking",
+                "description": "Choose your preferred doctor, date, and time in just a few simple steps."
+              },
+              {
+                "id": "expert-doctors",
+                "title": "Trusted Medical Experts",
+                "description": "Get care from experienced specialists dedicated to your health and comfort."
+              },
+              {
+                "id": "personal-care",
+                "title": "Personalized Care",
+                "description": "We review your details in advance so your visit is smooth and well prepared."
+              }
+            ],
+            "infoCard": {
+              "title": "Need Help Booking?",
+              "phoneLabel": "+1 0000 0000",
+              "phoneHref": "tel:+100000000",
+              "note": "Our support team is available Mon - Sat, 9:00 AM - 6:00 PM to assist you."
+            },
+            "form": {
+              "heading": "Appointment Request Form",
+              "fields": {
+                "fullName": {
+                  "label": "Full Name",
+                  "placeholder": "Enter your full name",
+                  "required": true
+                },
+                "email": {
+                  "label": "Email Address",
+                  "placeholder": "Enter your email address",
+                  "required": true
+                },
+                "phone": {
+                  "label": "Phone Number",
+                  "placeholder": "Enter your phone number",
+                  "required": true
+                },
+                "dob": {
+                  "label": "Date of Birth",
+                  "placeholder": "",
+                  "required": true
+                },
+                "gender": {
+                  "label": "Gender",
+                  "placeholder": "Select gender",
+                  "required": true,
+                  "options": [
+                    "Male",
+                    "Female",
+                    "Other",
+                    "Prefer not to say"
+                  ]
+                },
+                "department": {
+                  "label": "Department",
+                  "placeholder": "Select department",
+                  "required": true,
+                  "options": [
+                    "General Medicine",
+                    "Cardiology",
+                    "Neurology",
+                    "Orthopedics",
+                    "Pediatrics",
+                    "Diagnostics"
+                  ]
+                },
+                "doctor": {
+                  "label": "Preferred Doctor",
+                  "placeholder": "Select doctor",
+                  "required": false,
+                  "options": [
+                    "Any Available Doctor",
+                    "Dr. Rajesh Sharma",
+                    "Dr. Priya Mehta",
+                    "Dr. Amit Verma",
+                    "Dr. Neha Kapoor",
+                    "Dr. Sanjay Kulkarni",
+                    "Dr. Ananya Rao",
+                    "Dr. Vikram Singh",
+                    "Dr. Meera Joshi"
+                  ]
+                },
+                "date": {
+                  "label": "Preferred Date",
+                  "placeholder": "",
+                  "required": true
+                },
+                "time": {
+                  "label": "Preferred Time",
+                  "placeholder": "Select time slot",
+                  "required": true,
+                  "options": [
+                    "09:00 AM - 10:00 AM",
+                    "10:00 AM - 11:00 AM",
+                    "11:00 AM - 12:00 PM",
+                    "12:00 PM - 01:00 PM",
+                    "02:00 PM - 03:00 PM",
+                    "03:00 PM - 04:00 PM",
+                    "04:00 PM - 05:00 PM",
+                    "05:00 PM - 06:00 PM"
+                  ]
+                },
+                "visitType": {
+                  "label": "Visit Type",
+                  "placeholder": "Select visit type",
+                  "required": true,
+                  "options": [
+                    "New Consultation",
+                    "Follow-up Visit",
+                    "Routine Checkup",
+                    "Report Review"
+                  ]
+                },
+                "message": {
+                  "label": "Reason for Visit / Notes",
+                  "placeholder": "Briefly describe your concern or any notes for the doctor",
+                  "required": false
+                }
+              },
+              "agreement": {
+                "prefix": "I agree to the",
+                "termsLabel": "Terms & Conditions",
+                "termsHref": "/terms",
+                "connector": "and",
+                "privacyLabel": "Privacy Policy",
+                "privacyHref": "/privacy-policy"
+              },
+              "submitLabel": "Book Appointment",
+              "agreementError": "Please agree to the Terms & Conditions and Privacy Policy before submitting.",
+              "successMessage": "Your appointment request has been received. Our team will contact you shortly to confirm."
+            },
+            "breadcrumb": {
+              "title": "Book Appointment",
+              "current": "Book Appointment",
+              "bgImage": "/img5.webp"
+            }
           }
         }
       }

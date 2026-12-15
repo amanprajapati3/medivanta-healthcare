@@ -6,6 +6,7 @@ import { useState } from "react";
 import { ArrowRight, Check, MessageCircle, Plus } from "lucide-react";
 import { site } from "@/data";
 import ScrollReveal from "../../common/ScrollReveal";
+import CtaBanner from "../../common/CtaBanner";
 
 type Facility = (typeof site.facilities.categories)[number];
 type FacilityDetails = (typeof site.facilities.details)[number];
@@ -31,6 +32,7 @@ export default function FacilityDetail({
   ).slice(0, 3);
 
   return (
+    <>
     <main className="bg-[#F3F7FE] py-8 sm:py-12">
         <div className="mx-auto max-w-[1300px] px-4 sm:px-6 lg:px-8">
           <div className="grid gap-8 lg:grid-cols-2 lg:items-center">
@@ -188,5 +190,7 @@ export default function FacilityDetail({
           </div>
         </div>
     </main>
+    <CtaBanner/>
+    </>
   );
 }

@@ -18,7 +18,7 @@ export default function GallerySection() {
       ? data.images
       : data.images.filter((image) => image.category === activeCategory);
   const selectedImage =
-    selectedIndex === null ? null : visibleImages[selectedIndex] ?? null;
+    selectedIndex === null ? null : (visibleImages[selectedIndex] ?? null);
 
   const updateMobileSlideIndex = useCallback(() => {
     const track = mobileTrackRef.current;
@@ -247,61 +247,106 @@ export default function GallerySection() {
         </div>
       </div>
 
+      {/* Minimalist Lightbox Modal */}
       {selectedImage && selectedIndex !== null && (
-        <div className="fixed inset-0 z-[100] flex items-center justify-center p-3 sm:p-6">
-          <button
-            type="button"
-            className="absolute inset-0 h-full w-full cursor-default bg-[#06132E]/90 backdrop-blur-sm"
-            aria-label="Close gallery image"
-            onClick={() => setSelectedIndex(null)}
-          />
-          <div
-            role="dialog"
-            aria-modal="true"
-            aria-label={selectedImage.alt}
-            className="relative z-10 w-full max-w-[1000px] overflow-hidden rounded-[20px] border border-white/15 bg-[#0A1D43] p-3 shadow-[0_25px_80px_rgba(0,0,0,0.45)] sm:p-4"
-          >
-            <div className="relative h-[58vh] min-h-[260px] max-h-[690px] w-full overflow-hidden rounded-[14px] bg-[#06132E] sm:h-[70vh]">
-              <Image
-                src={selectedImage.src}
-                alt={selectedImage.alt}
-                fill
-                sizes="(max-width: 1024px) 95vw, 1000px"
-                className="object-contain"
-                priority
-              />
+        <div
+          role="dialog"
+          aria-modal="true"
+          aria-label={selectedImage.alt}
+          onClick={() => setSelectedIndex(null)}
+          className="fixed inset-0 z-[100] flex flex-col justify-center bg-[#050D1F]/92 p-4 backdrop-blur-md sm:p-6"
+        >
+          {/* Center Stage: Prev Arrow + Image Column (with Top Bar & Caption) + Next Arrow */}
+          <div className="mx-auto flex w-full max-w-[1140px] items-center justify-center gap-3 sm:gap-5">
+            {visibleImages.length > 1 && (
               <button
                 type="button"
-                autoFocus
-                onClick={() => setSelectedIndex(null)}
-                aria-label="Close image viewer"
-                className="absolute right-3 top-3 flex h-11 w-11 items-center justify-center rounded-full bg-[#06132E]/70 text-white ring-1 ring-white/30 transition-all hover:scale-105 hover:bg-white hover:text-[#0B2A6F]"
-              >
-                <X aria-hidden="true" className="h-6 w-6" />
-              </button>
-              <button
-                type="button"
-                onClick={() => showImage(-1)}
+                onClick={(e) => {
+                  e.stopPropagation();
+                  showImage(-1);
+                }}
                 aria-label="Previous image"
-                className="absolute left-3 top-1/2 flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full bg-[#06132E]/70 text-white ring-1 ring-white/30 transition-all hover:scale-105 hover:bg-white hover:text-[#0B2A6F] sm:left-5 sm:h-12 sm:w-12"
+                className="hidden h-11 w-11 shrink-0 cursor-pointer items-center justify-center rounded-full bg-white/10 text-white transition-all hover:scale-105 hover:bg-white hover:text-[#0B2A6F] sm:flex"
               >
                 <ChevronLeft aria-hidden="true" className="h-6 w-6" />
               </button>
+            )}
+
+            {/* Image + Top Controls + Caption aligned to the exact same width */}
+            <div
+              onClick={(e) => e.stopPropagation()}
+              className="flex w-full max-w-[960px] flex-col gap-2.5"
+            >
+              {/* Top Bar right above the image */}
+              <div className="flex items-center justify-between">
+                <span className="rounded-full bg-white/10 px-3 py-1 text-xs font-medium tracking-wider text-white/80">
+                  {selectedIndex + 1} / {visibleImages.length}
+                </span>
+
+                <button
+                  type="button"
+                  autoFocus
+                  onClick={() => setSelectedIndex(null)}
+                  aria-label="Close image viewer"
+                  className="flex h-9 w-9 cursor-pointer items-center justify-center rounded-full bg-white/10 text-white/90 transition-colors hover:bg-white hover:text-[#0B2A6F]"
+                >
+                  <X aria-hidden="true" className="h-5 w-5" />
+                </button>
+              </div>
+
+              {/* Image */}
+              <div className="relative h-[58vh] w-full sm:h-[70vh]">
+                <Image
+                  src={selectedImage.src}
+                  alt={selectedImage.alt}
+                  fill
+                  sizes="(max-width: 1024px) 95vw, 960px"
+                  className="rounded-xl object-contain drop-shadow-[0_20px_50px_rgba(0,0,0,0.6)]"
+                  priority
+                />
+              </div>
+
+              {/* Caption */}
+              <p className="pt-1 text-center text-[14px] font-medium text-white/95 sm:text-[15px]">
+                {selectedImage.alt}
+              </p>
+
+              {/* Mobile-only Prev/Next controls */}
+              {visibleImages.length > 1 && (
+                <div className="mt-1 flex items-center justify-center gap-3 sm:hidden">
+                  <button
+                    type="button"
+                    onClick={() => showImage(-1)}
+                    aria-label="Previous image"
+                    className="flex h-9 w-12 items-center justify-center rounded-full bg-white/10 text-white active:bg-white active:text-[#0B2A6F]"
+                  >
+                    <ChevronLeft aria-hidden="true" className="h-5 w-5" />
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => showImage(1)}
+                    aria-label="Next image"
+                    className="flex h-9 w-12 items-center justify-center rounded-full bg-white/10 text-white active:bg-white active:text-[#0B2A6F]"
+                  >
+                    <ChevronRight aria-hidden="true" className="h-5 w-5" />
+                  </button>
+                </div>
+              )}
+            </div>
+
+            {visibleImages.length > 1 && (
               <button
                 type="button"
-                onClick={() => showImage(1)}
+                onClick={(e) => {
+                  e.stopPropagation();
+                  showImage(1);
+                }}
                 aria-label="Next image"
-                className="absolute right-3 top-1/2 flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full bg-[#06132E]/70 text-white ring-1 ring-white/30 transition-all hover:scale-105 hover:bg-white hover:text-[#0B2A6F] sm:right-5 sm:h-12 sm:w-12"
+                className="hidden h-11 w-11 shrink-0 cursor-pointer items-center justify-center rounded-full bg-white/10 text-white transition-all hover:scale-105 hover:bg-white hover:text-[#0B2A6F] sm:flex"
               >
                 <ChevronRight aria-hidden="true" className="h-6 w-6" />
               </button>
-            </div>
-            <p className="px-2 pb-1 pt-3 text-center text-[13px] font-medium text-white/90 sm:text-[15px]">
-              {selectedImage.alt}
-              <span className="ml-2 text-white/60">
-                {selectedIndex + 1} / {visibleImages.length}
-              </span>
-            </p>
+            )}
           </div>
         </div>
       )}

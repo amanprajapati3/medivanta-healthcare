@@ -9,6 +9,10 @@ const nextConfig: NextConfig = {
   partialPrefetching: true,
   turbopack: {
     rules: {
+      "*.json": {
+        loaders: [require.resolve("./scripts/json-with-bom-loader.cjs")],
+        as: "*.js",
+      },
       "*.css": {
         loaders: ["@tailwindcss/turbopack"],
         as: "*.css",
