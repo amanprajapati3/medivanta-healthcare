@@ -1,4 +1,4 @@
-{
+﻿{
   "MedicalIndustries": {
     "templateComponents": {
       "template-1": {
@@ -2720,7 +2720,7 @@
             "decorIcon": "heart-pulse",
             "button": {
               "label": "Book an Appointment",
-              "href": "/contact-us",
+              "href": "/appointment",
               "icon": "arrow-right"
             }
           }
